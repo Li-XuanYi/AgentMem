@@ -13,6 +13,10 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+See the [current research plan](docs/research.md) for the proposed MemGPT
+comparison and the [compression checks](experiments/protection/) for a
+controlled study of how to retain future action differences.
+
 The new studies ask how an agent can change the state it remembers to
 measure credit for an earlier task. The core package uses Python's standard
 library. Run the simulations after installing `python -m pip install -e ".[studies]"`.
