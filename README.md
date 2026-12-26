@@ -11,6 +11,23 @@ budget counts items. The [historical experiments](experiments/archive/)
 cover memory reorganization, delayed credit and changing representations.
 They run separately from the baseline and require the optional studies extra.
 
+## Research programs
+
+The new studies ask how an agent can change the state it remembers to
+measure credit for an earlier task. The core package uses Python's standard
+library. Run the simulations after installing `python -m pip install -e ".[studies]"`.
+
+| Program | Observable feedback | What the agent constructs |
+| --- | --- | --- |
+| [Paired trajectories](experiments/join/) | Delayed reward with a hit flag | A state machine and a policy for comparing future effects |
+| [Across versions](experiments/relay/) | Only the terminal outcomes | Relative credits and a stopping rule for later measurements |
+| [State splitting](experiments/bridge/) | Three outcomes with two independent pair sources | Additional states that can identify a retired task's credit |
+
+See the [equal-budget controls](experiments/join/MATCHED.md) and
+[one-bit sensitivity analysis](experiments/relay/BUDGET.md). These are
+finite controlled experiments. Simulated job counts, exact-moment runs
+and real database calls are distinguished in the study notes.
+
 ## Run locally
 
 Use Python 3.11 or newer in a virtual environment.
@@ -18,6 +35,7 @@ Use Python 3.11 or newer in a virtual environment.
 ```sh
 git clone https://github.com/Li-XuanYi/AgentMem.git
 cd AgentMem
+git switch research/memory-credit
 python -m venv .venv
 ```
 
