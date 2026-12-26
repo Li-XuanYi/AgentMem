@@ -5,10 +5,11 @@
 AgentMem studies how long-running agents can use delayed feedback to decide
 what to remember across tasks under a fixed memory budget.
 
-The initial release provides a small, dependency-free recency baseline. It
+The package includes a small, dependency-free recency baseline. It
 retains the latest observations in memory and evicts the oldest first. The
-budget counts items. Learned credit assignment and cross-session persistence
-are research goals.
+budget counts items. The [historical experiments](experiments/archive/)
+cover memory reorganization, delayed credit and changing representations.
+They run separately from the baseline and require the optional studies extra.
 
 ## Run locally
 
