@@ -22,11 +22,18 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Paired trajectories](experiments/join/) | Delayed reward with a hit flag | A state machine and a policy for comparing future effects |
 | [Across versions](experiments/relay/) | Only the terminal outcomes | Relative credits and a stopping rule for later measurements |
 | [State splitting](experiments/bridge/) | Three outcomes with two independent pair sources | Additional states that can identify a retired task's credit |
+| [Late queries](experiments/recode/) | A pending decision and later tool observations | A one-bit update that supports an entire class of future targets |
+| [Pending scores](experiments/settle/) | An interruptible older score and new delayed effects | A stochastic writer and a decoder that share one slot |
 
 See the [equal-budget controls](experiments/join/MATCHED.md) and
 [one-bit sensitivity analysis](experiments/relay/BUDGET.md). These are
 finite controlled experiments. Simulated job counts, exact-moment runs
 and real database calls are distinguished in the study notes.
+
+For the latest experiments start with [the capacity theorem](experiments/settle/METHOD.md)
+and [the SQLite example](experiments/settle/). A pending scalar score
+is preserved in expectation. Exact preservation of individual scores is
+a different resource requirement.
 
 ## Run locally
 

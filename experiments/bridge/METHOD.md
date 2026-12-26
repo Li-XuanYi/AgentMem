@@ -95,8 +95,11 @@ f(hxy)=D_{child(h,x)} y with distinct positive D at most one. Different
 ordered edges yield distinct centered suffixes. The complexity of finding
 the smallest lossless refinement thus includes ordinary
 [odd cycle transversal](https://arxiv.org/abs/2409.00245).
-The graph problem and the [two-source topology](https://arxiv.org/abs/1112.4502)
-are established. The proposed result connects the protected writer to the
+The equivalence of vertex splitting and odd cycle transversal on simple
+graphs is an existing result of [Gaikwad et al., Theorem 5.1 and
+Corollary 5.3](https://arxiv.org/html/2510.26938v1#S5). The
+[two-source topology](https://arxiv.org/abs/1112.4502) is also established.
+The proposed result connects the protected writer to the
 attainable credit signal and returns an executable policy for each budget.
 
 In the extreme case f(xy)=αy the local writer discards x. Its loop forces
@@ -104,6 +107,8 @@ zero signal at width one. Retain x with one extra state and choose y=xV
 with x=U. This gives signal α, while every local future credit is unchanged.
 This example is also implementable with a one-bit register. Splitting has
 a distinct cost model when the protected writer already has many states.
+The two leaf responses must also stay aligned. If one flips sign, q² is
+replaced by a negative product and the inferred orientation reverses.
 
 ## Nonadjacent contacts and free placement
 
