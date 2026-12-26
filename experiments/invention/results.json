@@ -1,0 +1,357 @@
+{
+  "snapshot": [
+    {
+      "depth": 1,
+      "seed": 0,
+      "learned": [
+        0,
+        1
+      ],
+      "program_bytes": 323,
+      "pilot": 42,
+      "induction": 1430,
+      "rows": 84,
+      "columns": 3,
+      "longest": 5
+    },
+    {
+      "depth": 1,
+      "seed": 1,
+      "learned": [
+        0,
+        1
+      ],
+      "program_bytes": 323,
+      "pilot": 53,
+      "induction": 1430,
+      "rows": 84,
+      "columns": 3,
+      "longest": 5
+    },
+    {
+      "depth": 1,
+      "seed": 2,
+      "learned": [
+        0,
+        1
+      ],
+      "program_bytes": 323,
+      "pilot": 52,
+      "induction": 1430,
+      "rows": 84,
+      "columns": 3,
+      "longest": 5
+    },
+    {
+      "depth": 2,
+      "seed": 0,
+      "learned": [
+        0,
+        1,
+        2
+      ],
+      "program_bytes": 946,
+      "pilot": 138,
+      "induction": 4553,
+      "rows": 91,
+      "columns": 10,
+      "longest": 19
+    },
+    {
+      "depth": 2,
+      "seed": 1,
+      "learned": [
+        0,
+        1,
+        2
+      ],
+      "program_bytes": 946,
+      "pilot": 129,
+      "induction": 4553,
+      "rows": 91,
+      "columns": 10,
+      "longest": 19
+    },
+    {
+      "depth": 2,
+      "seed": 2,
+      "learned": [
+        0,
+        1,
+        2
+      ],
+      "program_bytes": 946,
+      "pilot": 153,
+      "induction": 4553,
+      "rows": 91,
+      "columns": 10,
+      "longest": 21
+    },
+    {
+      "depth": 3,
+      "seed": 0,
+      "learned": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "program_bytes": 2130,
+      "pilot": 243,
+      "induction": 15620,
+      "rows": 122,
+      "columns": 41,
+      "longest": 90,
+      "late": {
+        "round_trips": 204,
+        "checkpoint_bytes": 88,
+        "trials": 12,
+        "correct": 12,
+        "without_capture": 6,
+        "signed_gain_sum": 6,
+        "partial_bytes": 138,
+        "ambiguous": 12,
+        "verified_substitutes": 84,
+        "same_effect": 12,
+        "partial": 12,
+        "resolved": 12,
+        "identical_old_pairs": 6
+      }
+    },
+    {
+      "depth": 3,
+      "seed": 1,
+      "learned": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "program_bytes": 2130,
+      "pilot": 258,
+      "induction": 15620,
+      "rows": 122,
+      "columns": 41,
+      "longest": 94,
+      "late": {
+        "round_trips": 204,
+        "checkpoint_bytes": 88,
+        "trials": 12,
+        "correct": 12,
+        "without_capture": 6,
+        "signed_gain_sum": 6,
+        "partial_bytes": 138,
+        "ambiguous": 12,
+        "verified_substitutes": 84,
+        "same_effect": 12,
+        "partial": 12,
+        "resolved": 12,
+        "identical_old_pairs": 6
+      }
+    },
+    {
+      "depth": 3,
+      "seed": 2,
+      "learned": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "program_bytes": 2130,
+      "pilot": 357,
+      "induction": 15620,
+      "rows": 122,
+      "columns": 41,
+      "longest": 93,
+      "late": {
+        "round_trips": 204,
+        "checkpoint_bytes": 88,
+        "trials": 12,
+        "correct": 12,
+        "without_capture": 6,
+        "signed_gain_sum": 6,
+        "partial_bytes": 138,
+        "ambiguous": 12,
+        "verified_substitutes": 84,
+        "same_effect": 12,
+        "partial": 12,
+        "resolved": 12,
+        "identical_old_pairs": 6
+      }
+    },
+    {
+      "depth": 4,
+      "seed": 0,
+      "learned": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "program_bytes": 4123,
+      "pilot": 768,
+      "induction": 105334,
+      "rows": 287,
+      "columns": 206,
+      "longest": 504
+    },
+    {
+      "depth": 4,
+      "seed": 1,
+      "learned": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "program_bytes": 4124,
+      "pilot": 1037,
+      "induction": 105334,
+      "rows": 287,
+      "columns": 206,
+      "longest": 516
+    },
+    {
+      "depth": 4,
+      "seed": 2,
+      "learned": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "program_bytes": 4120,
+      "pilot": 1054,
+      "induction": 105334,
+      "rows": 287,
+      "columns": 206,
+      "longest": 520
+    }
+  ],
+  "noisy": [
+    [
+      1,
+      0,
+      "unverified access assignment"
+    ],
+    [
+      1,
+      1,
+      "unverified access assignment"
+    ],
+    [
+      1,
+      2,
+      "zero reset required"
+    ],
+    [
+      15,
+      0,
+      "matched"
+    ],
+    [
+      15,
+      1,
+      "disagreement between access and derivative discovery"
+    ],
+    [
+      15,
+      2,
+      "matched"
+    ],
+    [
+      41,
+      0,
+      "matched"
+    ],
+    [
+      41,
+      1,
+      "matched"
+    ],
+    [
+      41,
+      2,
+      "matched"
+    ]
+  ],
+  "permissions": {
+    "train_n": 4,
+    "test_n": 8,
+    "prefixes": 256,
+    "length": 1024,
+    "delay": 1024,
+    "branches": 48,
+    "streams": 2,
+    "runs": [
+      {
+        "seed": 0,
+        "arities": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "trials": 18948,
+        "program_bytes": 1431,
+        "state_bits": 73,
+        "state_bytes": 10,
+        "queries": 240,
+        "positive": 106,
+        "errors": 0,
+        "all_correct": true,
+        "drop_unary_errors": {
+          "1": 23,
+          "2": 5
+        }
+      },
+      {
+        "seed": 1,
+        "arities": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "trials": 18948,
+        "program_bytes": 1431,
+        "state_bits": 73,
+        "state_bytes": 10,
+        "queries": 240,
+        "positive": 109,
+        "errors": 0,
+        "all_correct": true,
+        "drop_unary_errors": {
+          "1": 17,
+          "2": 8
+        }
+      },
+      {
+        "seed": 2,
+        "arities": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "trials": 18948,
+        "program_bytes": 1431,
+        "state_bits": 73,
+        "state_bytes": 10,
+        "queries": 240,
+        "positive": 114,
+        "errors": 0,
+        "all_correct": true,
+        "drop_unary_errors": {
+          "1": 9,
+          "2": 4
+        }
+      }
+    ],
+    "all_correct": true
+  }
+}

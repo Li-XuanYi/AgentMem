@@ -1,5 +1,7 @@
 # 在压缩前保护后续决策需要的区别
 
+新增研究分支探索[如何发现现有表示的缺陷，以及旧原文删除后还能补装哪些检验](ideas/live-credit.md)。这两项是独立的机制研究，保留原有回执对照与基线计划。
+
 **第一步选 [MemGPT](https://arxiv.org/abs/2310.08560) 做经典开源主基线。** 研究问题是让通用工具 Agent 在同一长任务里保住只出现一次的条件。以前的任务提供训练信用，部署时只迁移“遇到什么区别该怎样写、用什么后续检验”。[协作讨论](https://github.com/Li-XuanYi/AgentMem/issues/1) · [前一版定位方案](ideas/first-decision-collapse.md) · [代码与复现](../experiments/protection/)
 
 ## XLC 协作更新 · 原文能回查时，该保护什么？
