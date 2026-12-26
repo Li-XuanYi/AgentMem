@@ -1,0 +1,5 @@
+# Legacy experiments write these beside their scripts when run directly.
+/*.json
+/cut_test.md
+/.archive-test-*/
+/results/
