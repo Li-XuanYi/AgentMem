@@ -1,0 +1,50 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.secrets/
+credentials*.json
+
+# Python, build products and test caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local experiments and agent state
+data/
+artifacts/
+checkpoints/
+logs/
+outputs/
+runs/
+traces/
+wandb/
+*.log
+*.sqlite*
+*.db
+*.jsonl
+*.safetensors
+*.pt
+*.pkl
+
+# Workstation files
+.aris/
+.codegraph/
+.cursor/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
