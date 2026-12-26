@@ -128,10 +128,12 @@ def calibrate(sim, pair):
             "compiled": compile_program(table, (0,), cap=3, prefer_reads=True)}
 
 
-def evaluate(sim, pair, program, method, channel, cap=512):
+def evaluate(sim, pair, program, method, channel, cap=512, *, cases=SCENARIOS):
     # One snapshot boundary. No uncharged order ID is supplied to the policy.
+    if channel not in ("current", "missing", "silent_stale"):
+        raise ValueError(channel)
     totals = Counter()
-    for case in SCENARIOS:
+    for case in cases:
         db, event, goal = sim.setup(pair, case)
         memory = write(event, (0, 1, 2), cap, method, program)
         if memory is None:
