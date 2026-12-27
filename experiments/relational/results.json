@@ -1,0 +1,416 @@
+{
+  "closure": [
+    {
+      "tests": 1,
+      "scores": 48,
+      "repair": false
+    },
+    {
+      "tests": 2,
+      "scores": 80,
+      "repair": true
+    },
+    {
+      "tests": 4,
+      "scores": 144,
+      "repair": false
+    },
+    {
+      "tests": 16,
+      "scores": 752,
+      "repair": false
+    }
+  ],
+  "transfer": [
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 3.630429290524262e-14,
+      "factor_bytes": 2592,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 4,
+      "jobs": 40,
+      "events": 4096,
+      "drift": false,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 4,
+      "extra_pairs": 0,
+      "budget": 6,
+      "old_pair_scores": 820,
+      "skew_baseline": 6,
+      "queries": 6,
+      "passed_lift": true,
+      "initial_max_error": 5.551115123125783e-16,
+      "held_pairs": 774,
+      "correct": 774,
+      "always_first": 355,
+      "final_max_error": 3.8413716652030416e-14,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 3.7192471324942744e-14,
+      "factor_bytes": 3872,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 7,
+      "jobs": 40,
+      "events": 4096,
+      "drift": false,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 6,
+      "extra_pairs": 0,
+      "budget": 21,
+      "old_pair_scores": 820,
+      "skew_baseline": 21,
+      "queries": 21,
+      "passed_lift": true,
+      "initial_max_error": 4.440892098500626e-16,
+      "held_pairs": 759,
+      "correct": 759,
+      "always_first": 361,
+      "final_max_error": 3.7620948023509015e-14,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 3.019806626980426e-14,
+      "factor_bytes": 3872,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 9,
+      "jobs": 40,
+      "events": 4096,
+      "drift": false,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 6,
+      "extra_pairs": 0,
+      "budget": 30,
+      "old_pair_scores": 820,
+      "skew_baseline": 36,
+      "queries": 30,
+      "passed_lift": true,
+      "initial_max_error": 3.3306690738754696e-15,
+      "held_pairs": 750,
+      "correct": 750,
+      "always_first": 371,
+      "final_max_error": 3.6359804056473877e-14,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 2.853273173286652e-14,
+      "factor_bytes": 3872,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 11,
+      "jobs": 40,
+      "events": 4096,
+      "drift": false,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 6,
+      "extra_pairs": 0,
+      "budget": 35,
+      "old_pair_scores": 820,
+      "skew_baseline": 55,
+      "queries": 35,
+      "passed_lift": true,
+      "initial_max_error": 7.632783294297951e-16,
+      "held_pairs": 745,
+      "correct": 745,
+      "always_first": 386,
+      "final_max_error": 3.186340080674199e-14,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 3.375077994860476e-14,
+      "factor_bytes": 3872,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 12,
+      "jobs": 40,
+      "events": 4096,
+      "drift": false,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 6,
+      "extra_pairs": 0,
+      "budget": 36,
+      "old_pair_scores": 820,
+      "skew_baseline": 66,
+      "queries": 36,
+      "passed_lift": true,
+      "initial_max_error": 8.881784197001252e-16,
+      "held_pairs": 744,
+      "correct": 744,
+      "always_first": 379,
+      "final_max_error": 3.091971123581061e-14,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 414,
+      "factor_error": 1.271866960471191,
+      "factor_bytes": 3872,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 12,
+      "jobs": 40,
+      "events": 4096,
+      "drift": true,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": false,
+      "checks": 0,
+      "extra_pairs": 0,
+      "budget": 36,
+      "old_pair_scores": 820,
+      "skew_baseline": 66,
+      "queries": 36,
+      "passed_lift": true,
+      "initial_max_error": 5.828670879282072e-16,
+      "held_pairs": 744,
+      "correct": 393,
+      "always_first": 389,
+      "final_max_error": 1.2718669604711959,
+      "old_bytes": 12800,
+      "memory_bytes": 25600,
+      "transition_bytes": 128,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    },
+    {
+      "full_pairs": 780,
+      "full_correct": 780,
+      "factor_error": 2.0961010704922955e-13,
+      "factor_bytes": 6144,
+      "seed": 5,
+      "ambient": 12,
+      "old_rank": 12,
+      "jobs": 40,
+      "events": 4096,
+      "drift": true,
+      "program": [
+        [
+          [],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          []
+        ],
+        [
+          [
+            1
+          ],
+          []
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          []
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          []
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          []
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          []
+        ]
+      ],
+      "calibration": 1296,
+      "guarded": true,
+      "checks": 1,
+      "extra_pairs": 36,
+      "budget": 36,
+      "old_pair_scores": 820,
+      "skew_baseline": 66,
+      "queries": 36,
+      "passed_lift": true,
+      "initial_max_error": 5.828670879282072e-16,
+      "held_pairs": 725,
+      "correct": 725,
+      "always_first": 380,
+      "final_max_error": 1.1601830607332886e-13,
+      "old_bytes": 12800,
+      "memory_bytes": 153600,
+      "transition_bytes": 4608,
+      "sandbox_live_bytes": 3840,
+      "sandbox_ops_bytes": 2304
+    }
+  ]
+}

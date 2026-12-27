@@ -38,6 +38,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Pending scores](experiments/settle/) | An interruptible older score and new delayed effects | A stochastic writer and a decoder that share one slot |
 | [One sampled update](experiments/witness/) | One old transition and a randomized terminal feedback bit per job | A memory rule, a retrospective risk bound and a test for missing observations |
 | [When to switch](experiments/switches/) | Signed terminal return averages from active trials | An event-triggered controller and a test of the reward gained by its switches |
+| [Relations between pending jobs](experiments/relational/) | Terminal comparisons on selected pairs, or plan outcomes in a separate retail sandbox | A relation, its update rules and a test for when to query again |
 
 See the [equal-budget controls](experiments/join/MATCHED.md) and
 [one-bit sensitivity analysis](experiments/relay/BUDGET.md). These are

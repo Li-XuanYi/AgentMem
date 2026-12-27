@@ -1,0 +1,134 @@
+[
+  {
+    "sigma": 0.0,
+    "changed": false,
+    "policy": "checked",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 61952,
+    "runs": 16,
+    "queries": 672
+  },
+  {
+    "sigma": 0.0,
+    "changed": false,
+    "policy": "direct",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1152
+  },
+  {
+    "sigma": 0.0,
+    "changed": true,
+    "policy": "checked",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1168
+  },
+  {
+    "sigma": 0.0,
+    "changed": true,
+    "policy": "direct",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1152
+  },
+  {
+    "sigma": 1e-10,
+    "changed": false,
+    "policy": "checked",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 61952,
+    "runs": 16,
+    "queries": 672
+  },
+  {
+    "sigma": 1e-10,
+    "changed": false,
+    "policy": "direct",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1152
+  },
+  {
+    "sigma": 1e-10,
+    "changed": true,
+    "policy": "checked",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1168
+  },
+  {
+    "sigma": 1e-10,
+    "changed": true,
+    "policy": "direct",
+    "refused": 0,
+    "wrong": 0,
+    "decisions": 12480,
+    "factor_bytes": 98304,
+    "runs": 16,
+    "queries": 1152
+  },
+  {
+    "sigma": 1e-06,
+    "changed": false,
+    "policy": "checked",
+    "refused": 16,
+    "wrong": 0,
+    "decisions": 0,
+    "factor_bytes": 0,
+    "runs": 16,
+    "queries": 283
+  },
+  {
+    "sigma": 1e-06,
+    "changed": false,
+    "policy": "direct",
+    "refused": 16,
+    "wrong": 0,
+    "decisions": 0,
+    "factor_bytes": 0,
+    "runs": 16,
+    "queries": 283
+  },
+  {
+    "sigma": 1e-06,
+    "changed": true,
+    "policy": "checked",
+    "refused": 16,
+    "wrong": 0,
+    "decisions": 0,
+    "factor_bytes": 0,
+    "runs": 16,
+    "queries": 283
+  },
+  {
+    "sigma": 1e-06,
+    "changed": true,
+    "policy": "direct",
+    "refused": 16,
+    "wrong": 0,
+    "decisions": 0,
+    "factor_bytes": 0,
+    "runs": 16,
+    "queries": 283
+  }
+]
