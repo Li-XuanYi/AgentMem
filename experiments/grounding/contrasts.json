@@ -1,0 +1,805 @@
+{
+  "counts": {
+    "groups": 15,
+    "records": 39,
+    "contrasts": 24,
+    "different_args": 21,
+    "different_users": 24,
+    "user_diff_before": 21,
+    "same_last_two_users_before": 0,
+    "output_diff_before": 0,
+    "output_diff_after": 20,
+    "first_output_at_arg_call": 19,
+    "rescored": 19,
+    "no_longer_opposite": 1
+  },
+  "pairs": [
+    {
+      "group": 1,
+      "model": "gpt-4o",
+      "domain": "retail",
+      "task_id": 4,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "first_arg_call": null,
+      "first_output_call": null,
+      "first_user_message": 1,
+      "output_tool": null
+    },
+    {
+      "group": 2,
+      "model": "gpt-4o",
+      "domain": "retail",
+      "task_id": 75,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 1,
+      "output_tool": "exchange_delivered_order_items",
+      "arg_tool": "exchange_delivered_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        5,
+        5
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 3,
+      "model": "gpt-4o",
+      "domain": "retail",
+      "task_id": 80,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 5,
+      "first_output_call": 5,
+      "first_user_message": 1,
+      "output_tool": "exchange_delivered_order_items",
+      "arg_tool": "exchange_delivered_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        8,
+        6
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 4,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 4,
+      "trials": [
+        2,
+        4
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": null,
+      "first_output_call": null,
+      "first_user_message": 2,
+      "output_tool": null
+    },
+    {
+      "group": 4,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 4,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": null,
+      "first_output_call": null,
+      "first_user_message": 2,
+      "output_tool": null
+    },
+    {
+      "group": 5,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 7,
+      "trials": [
+        0,
+        4
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 1,
+      "first_output_call": 5,
+      "first_user_message": 2,
+      "output_tool": "get_product_details",
+      "arg_tool": "find_user_id_by_email",
+      "arg_fields": [
+        "email"
+      ],
+      "user_counts_before": [
+        2,
+        2
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 6,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 20,
+      "trials": [
+        0,
+        4
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 10,
+      "first_output_call": 10,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        5,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 6,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 20,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 10,
+      "first_output_call": 10,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        4,
+        5
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 7,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 60,
+      "trials": [
+        0,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 4,
+      "first_output_call": 4,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 7,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 60,
+      "trials": [
+        2,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 4,
+      "first_output_call": 4,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 7,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 60,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 4,
+      "first_output_call": 4,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 8,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 71,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 4,
+      "first_output_call": 4,
+      "first_user_message": 2,
+      "output_tool": "get_product_details",
+      "arg_tool": "get_product_details",
+      "arg_fields": [
+        "product_id"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 9,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 74,
+      "trials": [
+        2,
+        4
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 8,
+      "first_output_call": 8,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "payment_method_id"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 10,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 88,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 2,
+      "output_tool": "cancel_pending_order",
+      "arg_tool": "cancel_pending_order",
+      "arg_fields": [
+        "reason"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 10,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 88,
+      "trials": [
+        2,
+        4
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 2,
+      "output_tool": "cancel_pending_order",
+      "arg_tool": "cancel_pending_order",
+      "arg_fields": [
+        "reason"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 10,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 88,
+      "trials": [
+        2,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 2,
+      "output_tool": "cancel_pending_order",
+      "arg_tool": "cancel_pending_order",
+      "arg_fields": [
+        "reason"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 11,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 96,
+      "trials": [
+        2,
+        6
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "first_arg_call": 7,
+      "first_output_call": null,
+      "first_user_message": 3,
+      "output_tool": null,
+      "arg_tool": "think",
+      "arg_fields": [
+        "thought"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": false
+    },
+    {
+      "group": 12,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 100,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 9,
+      "first_output_call": 9,
+      "first_user_message": 2,
+      "output_tool": "exchange_delivered_order_items",
+      "arg_tool": "exchange_delivered_order_items",
+      "arg_fields": [
+        "item_ids",
+        "new_item_ids"
+      ],
+      "user_counts_before": [
+        6,
+        7
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 13,
+      "model": "sonnet-35-new",
+      "domain": "retail",
+      "task_id": 101,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "first_arg_call": 10,
+      "first_output_call": 10,
+      "first_user_message": 2,
+      "output_tool": "modify_pending_order_items",
+      "arg_tool": "modify_pending_order_items",
+      "arg_fields": [
+        "payment_method_id"
+      ],
+      "user_counts_before": [
+        5,
+        5
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 14,
+      "model": "sonnet-35-new",
+      "domain": "airline",
+      "task_id": 5,
+      "trials": [
+        0,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": null,
+      "first_arg_call": 8,
+      "first_output_call": 8,
+      "first_user_message": 2,
+      "output_tool": "update_reservation_baggages",
+      "arg_tool": "update_reservation_baggages",
+      "arg_fields": [
+        "nonfree_baggages"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 14,
+      "model": "sonnet-35-new",
+      "domain": "airline",
+      "task_id": 5,
+      "trials": [
+        2,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": null,
+      "first_arg_call": 8,
+      "first_output_call": 8,
+      "first_user_message": 2,
+      "output_tool": "update_reservation_baggages",
+      "arg_tool": "update_reservation_baggages",
+      "arg_fields": [
+        "nonfree_baggages"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 14,
+      "model": "sonnet-35-new",
+      "domain": "airline",
+      "task_id": 5,
+      "trials": [
+        4,
+        6
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": null,
+      "first_arg_call": 8,
+      "first_output_call": 8,
+      "first_user_message": 3,
+      "output_tool": "update_reservation_baggages",
+      "arg_tool": "update_reservation_baggages",
+      "arg_fields": [
+        "nonfree_baggages"
+      ],
+      "user_counts_before": [
+        4,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 15,
+      "model": "sonnet-35-new",
+      "domain": "airline",
+      "task_id": 6,
+      "trials": [
+        0,
+        2
+      ],
+      "published": [
+        false,
+        true
+      ],
+      "strict": null,
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 2,
+      "output_tool": "update_reservation_flights",
+      "arg_tool": "update_reservation_flights",
+      "arg_fields": [
+        "flights"
+      ],
+      "user_counts_before": [
+        3,
+        4
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    },
+    {
+      "group": 15,
+      "model": "sonnet-35-new",
+      "domain": "airline",
+      "task_id": 6,
+      "trials": [
+        2,
+        4
+      ],
+      "published": [
+        true,
+        false
+      ],
+      "strict": null,
+      "first_arg_call": 6,
+      "first_output_call": 6,
+      "first_user_message": 2,
+      "output_tool": "update_reservation_flights",
+      "arg_tool": "update_reservation_flights",
+      "arg_fields": [
+        "flights"
+      ],
+      "user_counts_before": [
+        4,
+        3
+      ],
+      "user_diff_before": true,
+      "same_last_user_before": false,
+      "same_last_two_users_before": false,
+      "output_diff_before": false,
+      "output_diff_after": true
+    }
+  ]
+}

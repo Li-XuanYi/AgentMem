@@ -1,0 +1,47 @@
+[
+  {
+    "budget": 0,
+    "events": 4096,
+    "compressions": 256,
+    "queries": 105,
+    "peak": 15,
+    "final": 11,
+    "bound": 15,
+    "single_channel_tight": 5,
+    "errors": 0,
+    "recent_errors": 2,
+    "bytes_basis": 111,
+    "bytes_recent": 110,
+    "bytes_full": 21345
+  },
+  {
+    "budget": 1,
+    "events": 4096,
+    "compressions": 256,
+    "queries": 1050,
+    "peak": 30,
+    "final": 25,
+    "bound": 45,
+    "single_channel_tight": 15,
+    "errors": 0,
+    "recent_errors": 12,
+    "bytes_basis": 194,
+    "bytes_recent": 191,
+    "bytes_full": 21345
+  },
+  {
+    "budget": 2,
+    "events": 4096,
+    "compressions": 256,
+    "queries": 4830,
+    "peak": 54,
+    "final": 46,
+    "bound": 90,
+    "single_channel_tight": 30,
+    "errors": 0,
+    "recent_errors": 10,
+    "bytes_basis": 321,
+    "bytes_recent": 317,
+    "bytes_full": 21345
+  }
+]

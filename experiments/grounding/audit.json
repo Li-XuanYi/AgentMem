@@ -1,0 +1,8068 @@
+{
+  "audit_cost": {
+    "exceptions": 12,
+    "invokes": 54302,
+    "worlds": 29353
+  },
+  "bytes": {
+    "0": {
+      "rules": {
+        "direct": 1143,
+        "legacy": 1012,
+        "ordinary": 557,
+        "shuffle0": 1893,
+        "shuffle1": 1963,
+        "shuffle2": 1805,
+        "shuffle3": 1960,
+        "shuffle4": 1972,
+        "shuffle5": 1909,
+        "shuffle6": 1810,
+        "shuffle7": 1820,
+        "shuffle8": 1795,
+        "shuffle9": 2048,
+        "strict": 1202
+      },
+      "train": 178418
+    },
+    "1": {
+      "rules": {
+        "direct": 1375,
+        "legacy": 1432,
+        "ordinary": 650,
+        "shuffle0": 2529,
+        "shuffle1": 2454,
+        "shuffle2": 2323,
+        "shuffle3": 2372,
+        "shuffle4": 2337,
+        "shuffle5": 2501,
+        "shuffle6": 2486,
+        "shuffle7": 2454,
+        "shuffle8": 2388,
+        "shuffle9": 2594,
+        "strict": 1774
+      },
+      "train": 197655
+    },
+    "2": {
+      "rules": {
+        "direct": 1574,
+        "legacy": 1387,
+        "ordinary": 681,
+        "shuffle0": 2506,
+        "shuffle1": 2616,
+        "shuffle2": 2558,
+        "shuffle3": 2567,
+        "shuffle4": 2610,
+        "shuffle5": 2470,
+        "shuffle6": 2358,
+        "shuffle7": 2516,
+        "shuffle8": 2541,
+        "shuffle9": 2520,
+        "strict": 1758
+      },
+      "train": 210066
+    },
+    "3": {
+      "rules": {
+        "direct": 1471,
+        "legacy": 1399,
+        "ordinary": 619,
+        "shuffle0": 2303,
+        "shuffle1": 2255,
+        "shuffle2": 2309,
+        "shuffle3": 2215,
+        "shuffle4": 2423,
+        "shuffle5": 2244,
+        "shuffle6": 2406,
+        "shuffle7": 2427,
+        "shuffle8": 2155,
+        "shuffle9": 2306,
+        "strict": 1724
+      },
+      "train": 201239
+    },
+    "4": {
+      "rules": {
+        "direct": 1763,
+        "legacy": 1522,
+        "ordinary": 735,
+        "shuffle0": 2241,
+        "shuffle1": 2319,
+        "shuffle2": 2262,
+        "shuffle3": 2207,
+        "shuffle4": 2244,
+        "shuffle5": 2488,
+        "shuffle6": 2420,
+        "shuffle7": 2339,
+        "shuffle8": 2460,
+        "shuffle9": 2244,
+        "strict": 1910
+      },
+      "train": 195176
+    }
+  },
+  "counts": {
+    "missing": 3,
+    "old": 916,
+    "probes": 25672,
+    "published": 915,
+    "repairable": 82,
+    "slots": 2432,
+    "strict": 813,
+    "text_db_fail": 103,
+    "text_pass": 335,
+    "traces": 1380,
+    "with_slot": 828
+  },
+  "flips": {
+    "direct": [
+      [
+        "gpt-4o",
+        80,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        75,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        75,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        100,
+        7,
+        -1
+      ],
+      [
+        "gpt-4o",
+        11,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        106,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        86,
+        6,
+        -1
+      ],
+      [
+        "gpt-4o",
+        107,
+        1,
+        -1
+      ],
+      [
+        "gpt-4o",
+        37,
+        2,
+        -1
+      ],
+      [
+        "gpt-4o",
+        107,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        72,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        97,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        102,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        7,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        107,
+        6,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        3,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        63,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        13,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        3,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        4,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        4,
+        6,
+        -1
+      ]
+    ],
+    "legacy": [
+      [
+        "gpt-4o",
+        15,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        40,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        60,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        15,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        70,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        75,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        35,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        15,
+        7,
+        -1
+      ],
+      [
+        "gpt-4o",
+        11,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        96,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        56,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        101,
+        5,
+        1
+      ],
+      [
+        "sonnet-35-new",
+        111,
+        6,
+        -1
+      ],
+      [
+        "gpt-4o",
+        52,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        107,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        72,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        97,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        97,
+        4,
+        -1
+      ],
+      [
+        "gpt-4o",
+        64,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        44,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        64,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        14,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        14,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        4,
+        6,
+        -1
+      ]
+    ],
+    "ordinary": [
+      [
+        "gpt-4o",
+        15,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        70,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        6,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        15,
+        7,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        7,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        6,
+        -1
+      ],
+      [
+        "gpt-4o",
+        64,
+        0,
+        -1
+      ]
+    ],
+    "strict": [
+      [
+        "gpt-4o",
+        15,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        40,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        15,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        70,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        75,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        110,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        35,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        80,
+        6,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        15,
+        7,
+        -1
+      ],
+      [
+        "gpt-4o",
+        11,
+        3,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        96,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        4,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        91,
+        4,
+        1
+      ],
+      [
+        "sonnet-35-new",
+        11,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        56,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        71,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        101,
+        5,
+        1
+      ],
+      [
+        "gpt-4o",
+        52,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        107,
+        6,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        83,
+        6,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        98,
+        6,
+        -1
+      ],
+      [
+        "gpt-4o",
+        29,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        64,
+        0,
+        -1
+      ],
+      [
+        "gpt-4o",
+        44,
+        1,
+        -1
+      ],
+      [
+        "gpt-4o",
+        64,
+        1,
+        1
+      ],
+      [
+        "gpt-4o",
+        64,
+        3,
+        1
+      ],
+      [
+        "sonnet-35-new",
+        64,
+        0,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        14,
+        1,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        29,
+        2,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        64,
+        3,
+        1
+      ],
+      [
+        "sonnet-35-new",
+        14,
+        5,
+        -1
+      ],
+      [
+        "sonnet-35-new",
+        4,
+        6,
+        -1
+      ]
+    ]
+  },
+  "legacy_discrepancies": [
+    [
+      "sonnet-35-new",
+      111,
+      2
+    ]
+  ],
+  "outcomes": {
+    "both": {
+      "broken": 301,
+      "changed_calls": 601,
+      "changed_slots": 739,
+      "changed_trials": 528,
+      "fixed": 8,
+      "success": 520
+    },
+    "direct": {
+      "broken": 26,
+      "changed_calls": 50,
+      "changed_slots": 51,
+      "changed_trials": 48,
+      "fixed": 0,
+      "success": 787
+    },
+    "disabled": {
+      "broken": 0,
+      "changed_calls": 0,
+      "changed_slots": 0,
+      "changed_trials": 0,
+      "fixed": 0,
+      "success": 813
+    },
+    "full": {
+      "broken": 32,
+      "changed_calls": 77,
+      "changed_slots": 78,
+      "changed_trials": 74,
+      "fixed": 5,
+      "success": 786
+    },
+    "legacy": {
+      "broken": 28,
+      "changed_calls": 59,
+      "changed_slots": 60,
+      "changed_trials": 59,
+      "fixed": 1,
+      "success": 786
+    },
+    "ordinary": {
+      "broken": 11,
+      "changed_calls": 22,
+      "changed_slots": 22,
+      "changed_trials": 21,
+      "fixed": 0,
+      "success": 802
+    },
+    "recent": {
+      "broken": 20,
+      "changed_calls": 43,
+      "changed_slots": 44,
+      "changed_trials": 42,
+      "fixed": 0,
+      "success": 793
+    },
+    "shuffle0": {
+      "broken": 31,
+      "changed_calls": 62,
+      "changed_slots": 63,
+      "changed_trials": 61,
+      "fixed": 0,
+      "success": 782
+    },
+    "shuffle1": {
+      "broken": 23,
+      "changed_calls": 47,
+      "changed_slots": 47,
+      "changed_trials": 45,
+      "fixed": 0,
+      "success": 790
+    },
+    "shuffle2": {
+      "broken": 33,
+      "changed_calls": 65,
+      "changed_slots": 72,
+      "changed_trials": 65,
+      "fixed": 1,
+      "success": 781
+    },
+    "shuffle3": {
+      "broken": 27,
+      "changed_calls": 55,
+      "changed_slots": 57,
+      "changed_trials": 55,
+      "fixed": 0,
+      "success": 786
+    },
+    "shuffle4": {
+      "broken": 31,
+      "changed_calls": 64,
+      "changed_slots": 64,
+      "changed_trials": 62,
+      "fixed": 0,
+      "success": 782
+    },
+    "shuffle5": {
+      "broken": 27,
+      "changed_calls": 47,
+      "changed_slots": 47,
+      "changed_trials": 47,
+      "fixed": 0,
+      "success": 786
+    },
+    "shuffle6": {
+      "broken": 34,
+      "changed_calls": 60,
+      "changed_slots": 60,
+      "changed_trials": 59,
+      "fixed": 0,
+      "success": 779
+    },
+    "shuffle7": {
+      "broken": 34,
+      "changed_calls": 51,
+      "changed_slots": 52,
+      "changed_trials": 51,
+      "fixed": 0,
+      "success": 779
+    },
+    "shuffle8": {
+      "broken": 26,
+      "changed_calls": 56,
+      "changed_slots": 56,
+      "changed_trials": 56,
+      "fixed": 0,
+      "success": 787
+    },
+    "shuffle9": {
+      "broken": 30,
+      "changed_calls": 59,
+      "changed_slots": 59,
+      "changed_trials": 58,
+      "fixed": 0,
+      "success": 783
+    },
+    "strict": {
+      "broken": 32,
+      "changed_calls": 77,
+      "changed_slots": 78,
+      "changed_trials": 74,
+      "fixed": 5,
+      "success": 786
+    },
+    "user": {
+      "broken": 92,
+      "changed_calls": 194,
+      "changed_slots": 219,
+      "changed_trials": 176,
+      "fixed": 4,
+      "success": 725
+    }
+  },
+  "peak": {
+    "basis": [
+      431.5,
+      3319
+    ],
+    "full": [
+      438.0,
+      3450
+    ]
+  },
+  "programs": {
+    "0": {
+      "get_product_details/variants:item_ids.[]": [
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "retain(assistant/s/options.brightness|assistant/n)"
+        ],
+        [
+          "assistant/s",
+          "user/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.backrest height"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/s/options.power source|assistant/n)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/s|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.dial color",
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/s/options.filter type",
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "recover(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.water resistance"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.length|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.resolution|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.room size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.strap material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.water resistance|assistant/n)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant/s|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant|assistant/s/options.battery life)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.dial color)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.filter type)"
+        ],
+        [
+          "retain(user/s/options.water resistance|user)"
+        ],
+        [
+          "retain(user|user)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(user|user/s/options.water resistance)"
+        ],
+        [
+          "user/s/options.battery life"
+        ]
+      ],
+      "get_product_details/variants:new_item_ids.[]": [
+        [
+          "assistant",
+          "assistant/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "user/s/options.material"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.ram"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.water resistance",
+          "user/s"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.power source|assistant)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.water resistance|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.storage"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.brightness",
+          "assistant/s/options.power source"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "user"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant|assistant/s/options.style)"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.design"
+        ],
+        [
+          "assistant/s/options.dial color"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.length"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.power source",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.processor"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.resolution"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)",
+          "user/s"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.storage",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.storage",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.style",
+          "user"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.color"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.battery life)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "recover(user/s|user/s/options.water resistance)"
+        ],
+        [
+          "recover(user|user/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/n",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.size|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/n",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/n",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.capacity|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.capacity)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/n",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.storage"
+        ],
+        [
+          "retain(assistant|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.style)",
+          "user"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.material)"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.water resistance)"
+        ],
+        [
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "user",
+          "user/s/options.material"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "user/s/options.dial color"
+        ],
+        [
+          "user/s/options.filter type"
+        ],
+        [
+          "user/s/options.power source"
+        ],
+        [
+          "user/s/options.processor"
+        ],
+        [
+          "user/s/options.ram"
+        ],
+        [
+          "user/s/options.resolution"
+        ],
+        [
+          "user/s/options.screen size"
+        ],
+        [
+          "user/s/options.strap material"
+        ],
+        [
+          "user/s/options.style"
+        ],
+        [
+          "user/s/options.waterproof"
+        ]
+      ],
+      "get_user_details/payment_methods:payment_method_id": [
+        [
+          "assistant",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/source)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/last_four",
+          "assistant/s/source",
+          "user/s/source"
+        ],
+        [
+          "assistant/s/source",
+          "user/s/brand"
+        ],
+        [
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "retain(assistant/s/brand|assistant)",
+          "retain(assistant|assistant/s/brand)"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant/s/source)",
+          "user"
+        ]
+      ]
+    },
+    "1": {
+      "get_product_details/variants:item_ids.[]": [
+        [
+          "assistant",
+          "retain(assistant/s/options.color|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "recover(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "retain(assistant/s|assistant/n)",
+          "user"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "retain(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.material|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.material|assistant/s/options.color)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.style|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.style|assistant/s/options.color)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.style|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.water resistance|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.size|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "assistant/s/options.backrest height"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "assistant/s/options.color",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "recover(assistant|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "recover(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "recover(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/s/options.brightness|assistant/n)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.dial color",
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "user"
+        ],
+        [
+          "assistant/s/options.features",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.features",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.features",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.pieces",
+          "retain(assistant/s/options.theme|assistant/s/options.pieces)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "user/s/options.storage"
+        ],
+        [
+          "assistant/s/options.room size",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage",
+          "retain(assistant|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.storage|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.storage|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "user/s/options.ram"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.waterproof",
+          "user"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.storage",
+          "assistant/s/options.zoom"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.water resistance"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.ram)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.brightness)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.features|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant/s/options.pieces|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant)",
+          "user/s/options.ram"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.resolution|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)",
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.strap material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.theme|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.type|assistant)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.battery life)",
+          "user"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant|assistant/s/options.dial color)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.ram)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.type)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.waterproof)",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "retain(user/s/options.water resistance|user)"
+        ],
+        [
+          "retain(user|user)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(user|user/s/options.water resistance)"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "user/s/options.filter type"
+        ]
+      ],
+      "get_product_details/variants:new_item_ids.[]": [
+        [
+          "assistant",
+          "assistant/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "assistant/s/options.processor"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.color)"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "retain(user/s/options.color|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "user/s/options.processor"
+        ],
+        [
+          "assistant",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.pieces"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.ram"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user/s/options.waterproof)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.pieces"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.brightness",
+          "assistant/s/options.power source",
+          "retain(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.capacity"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.dial color"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.power source",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.processor",
+          "user/s/options.storage"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.resolution"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.style",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.switch type"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.waterproof",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "assistant/s/options.zoom"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "recover(user/s|user/s/options.water resistance)"
+        ],
+        [
+          "recover(user|user)",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "recover(user|user/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.size|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/n",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.battery life"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/n",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/n",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.pieces)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.theme)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.ram)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.storage"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant|assistant/n)",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.power source"
+        ],
+        [
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.ram)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.screen size)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.style)"
+        ],
+        [
+          "retain(user/s/options.color|user)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.style)"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.water resistance)"
+        ],
+        [
+          "user/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "user/s/options.brightness",
+          "user/s/options.power source"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.ventilation"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "user/s/options.dial color"
+        ],
+        [
+          "user/s/options.filter type"
+        ],
+        [
+          "user/s/options.material"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.storage"
+        ],
+        [
+          "user/s/options.ram"
+        ],
+        [
+          "user/s/options.resolution"
+        ],
+        [
+          "user/s/options.room size"
+        ],
+        [
+          "user/s/options.strap material"
+        ],
+        [
+          "user/s/options.zoom"
+        ]
+      ],
+      "get_user_details/payment_methods:payment_method_id": [
+        [
+          "assistant",
+          "assistant/n",
+          "user"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/brand|assistant)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "assistant",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/source)"
+        ],
+        [
+          "assistant/s/last_four",
+          "assistant/s/source",
+          "user"
+        ],
+        [
+          "assistant/s/last_four",
+          "retain(assistant|assistant/s/source)"
+        ],
+        [
+          "assistant/s/source",
+          "user/s/brand"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant/s/source)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant|assistant/s/brand)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/last_four)",
+          "user"
+        ],
+        [
+          "retain(user/s/brand|user)"
+        ]
+      ]
+    },
+    "2": {
+      "get_product_details/variants:item_ids.[]": [
+        [
+          "assistant",
+          "recover(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/options.color|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant",
+          "retain(user/s/options.size|user)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s",
+          "retain(user|user/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "assistant/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "recover(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "retain(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.material|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.size|user)"
+        ],
+        [
+          "assistant/s",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.backrest height"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "recover(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "recover(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "recover(assistant|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.dial color",
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.features",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.features",
+          "user"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage",
+          "retain(assistant|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "recover(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.color)",
+          "retain(assistant|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.storage|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant)",
+          "retain(assistant/s|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant|assistant/s/options.processor)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "user/s/options.ram"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.waterproof",
+          "user"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.waterproof",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.color)",
+          "recover(assistant/s/options.ram|assistant/s/options.processor)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.ram)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "recover(assistant/s|assistant/s/options.compatibility)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.compatibility|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.features|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant/s/options.length|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.pieces|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.power source|assistant/s/options.color)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.resolution|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)",
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.type|assistant)"
+        ],
+        [
+          "retain(assistant/s|assistant)",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "retain(assistant/s|assistant/n)",
+          "retain(assistant/s|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "retain(assistant|assistant/n)",
+          "retain(assistant|assistant/s/options.resolution)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.compatibility)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.type)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.waterproof)",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "retain(user/s/options.water resistance|user)"
+        ],
+        [
+          "retain(user|user/s/options.water resistance)"
+        ]
+      ],
+      "get_product_details/variants:new_item_ids.[]": [
+        [
+          "assistant",
+          "assistant/n",
+          "retain(user|user)"
+        ],
+        [
+          "assistant",
+          "assistant/s/options.processor"
+        ],
+        [
+          "assistant",
+          "recover(user|user)"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant",
+          "user/s/options.material"
+        ],
+        [
+          "assistant",
+          "user/s/options.processor"
+        ],
+        [
+          "assistant",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.ram"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.power source|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "user"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(user|user/s/options.color)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.design"
+        ],
+        [
+          "assistant/s/options.dial color"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.length"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.resolution"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)",
+          "user"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.storage",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.style",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.switch type"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.color"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "recover(user|user)",
+          "user/s/options.material"
+        ],
+        [
+          "recover(user|user/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.battery life"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.capacity|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.capacity)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/n"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.ram)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.screen size)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.material)"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.style)"
+        ],
+        [
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "user",
+          "user/s/options.material"
+        ],
+        [
+          "user/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "user/s/options.brightness"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.ventilation"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "user/s/options.compatibility"
+        ],
+        [
+          "user/s/options.dial color"
+        ],
+        [
+          "user/s/options.filter type"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.storage"
+        ],
+        [
+          "user/s/options.ram"
+        ],
+        [
+          "user/s/options.resolution"
+        ],
+        [
+          "user/s/options.strap material"
+        ],
+        [
+          "user/s/options.zipper"
+        ]
+      ],
+      "get_user_details/payment_methods:payment_method_id": [
+        [
+          "assistant",
+          "assistant/n",
+          "retain(user|user)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/brand|assistant/s/source)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/source)"
+        ],
+        [
+          "assistant/s/last_four",
+          "assistant/s/source",
+          "user"
+        ],
+        [
+          "assistant/s/last_four",
+          "retain(assistant/s/source|assistant/s/last_four)"
+        ],
+        [
+          "assistant/s/source",
+          "user/s/brand"
+        ],
+        [
+          "retain(assistant/s/brand|assistant)",
+          "retain(assistant|assistant/s/brand)"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant/s/source)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant|assistant/s/last_four)",
+          "user/s/brand"
+        ],
+        [
+          "retain(user/s/brand|user)"
+        ]
+      ]
+    },
+    "3": {
+      "get_product_details/variants:item_ids.[]": [
+        [
+          "assistant",
+          "recover(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/options.color|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s",
+          "retain(user|user/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "retain(assistant/s/options.brightness|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "retain(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.style|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.style|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.water resistance|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.size|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "recover(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.dial color",
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.features",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.features",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.filter type",
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "user/s/options.storage"
+        ],
+        [
+          "assistant/s/options.room size",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage",
+          "retain(assistant|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "recover(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.processor|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.storage|assistant/s/options.color)",
+          "retain(assistant|assistant/s)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant|assistant/s/options.processor)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "user/s/options.ram"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.storage",
+          "assistant/s/options.zoom"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "recover(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "recover(assistant|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.battery life|assistant)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.battery life|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.water resistance"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.color)",
+          "recover(assistant/s/options.ram|assistant/s/options.processor)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.ram)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "recover(assistant/s|assistant/s/options.battery life)",
+          "recover(assistant|assistant/s/options.color)"
+        ],
+        [
+          "recover(assistant/s|assistant/s/options.compatibility)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant/n)",
+          "retain(assistant/s/options.power source|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.compatibility|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.length|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.power source|assistant/s/options.color)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.resolution|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.strap material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.water resistance|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.battery life)",
+          "user"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant|assistant/s/options.compatibility)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.dial color)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.pieces)"
+        ],
+        [
+          "retain(user|user)",
+          "user/s/options.water resistance"
+        ]
+      ],
+      "get_product_details/variants:new_item_ids.[]": [
+        [
+          "assistant",
+          "assistant/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "assistant/s/options.processor"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.color)"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "retain(user/s/options.color|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "user/s/options.material"
+        ],
+        [
+          "assistant",
+          "user/s/options.processor"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.ram"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user/s/options.waterproof)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.brightness",
+          "assistant/s/options.power source",
+          "retain(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant|assistant/s/options.style)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.deck material"
+        ],
+        [
+          "assistant/s/options.design"
+        ],
+        [
+          "assistant/s/options.dial color"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.length"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user"
+        ],
+        [
+          "assistant/s/options.pieces"
+        ],
+        [
+          "assistant/s/options.power source",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.power source",
+          "user/s/options.brightness"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.resolution"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant)",
+          "user"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user|user/s/options.color)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.storage",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.style",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.switch type"
+        ],
+        [
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.waterproof",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "assistant/s/options.zoom"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "recover(user|user)",
+          "user/s/options.material"
+        ],
+        [
+          "recover(user|user/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "recover(user|user/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant)",
+          "user/s/options.battery life"
+        ],
+        [
+          "retain(assistant/n|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/s)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.size|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "user/n",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.power source|assistant/s/options.color)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.water resistance|assistant/n)",
+          "user"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/n",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.storage"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.power source"
+        ],
+        [
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.screen size)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.style)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.water resistance)",
+          "user"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.material)"
+        ],
+        [
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "user",
+          "user/s/options.material"
+        ],
+        [
+          "user/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "user/s/options.brightness",
+          "user/s/options.power source"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "user/s/options.compatibility"
+        ],
+        [
+          "user/s/options.dial color"
+        ],
+        [
+          "user/s/options.filter type"
+        ],
+        [
+          "user/s/options.pieces"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.storage"
+        ],
+        [
+          "user/s/options.ram"
+        ],
+        [
+          "user/s/options.resolution"
+        ],
+        [
+          "user/s/options.zipper"
+        ],
+        [
+          "user/s/options.zoom"
+        ]
+      ],
+      "get_user_details/payment_methods:payment_method_id": [
+        [
+          "assistant",
+          "assistant/n",
+          "retain(user|user)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/brand|assistant/s/source)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/source)"
+        ],
+        [
+          "assistant/s/last_four",
+          "assistant/s/source",
+          "user"
+        ],
+        [
+          "assistant/s/last_four",
+          "user/s/source"
+        ],
+        [
+          "retain(assistant/s/brand|assistant)",
+          "retain(assistant|assistant/s/brand)"
+        ],
+        [
+          "retain(assistant/s/brand|assistant/s/last_four)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant|assistant/s/last_four)",
+          "user/s/brand"
+        ],
+        [
+          "retain(user/s/brand|user)"
+        ]
+      ]
+    },
+    "4": {
+      "get_product_details/variants:item_ids.[]": [
+        [
+          "assistant",
+          "recover(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/options.color|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.color",
+          "recover(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.material",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.size",
+          "retain(assistant/s|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.brightness|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.brightness|assistant/s/options.color)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.material|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.water resistance|assistant/s/options.color)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.size|user)"
+        ],
+        [
+          "assistant/n",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s",
+          "user/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "assistant/s/options.water resistance",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.ram",
+          "recover(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.size",
+          "recover(assistant/s|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.water resistance",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/s|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.battery life"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.dial color",
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.difficulty level",
+          "user"
+        ],
+        [
+          "assistant/s/options.features",
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.features",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.features",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.filter type",
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.pieces",
+          "retain(assistant/s/options.theme|assistant/s/options.pieces)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "user/s/options.storage"
+        ],
+        [
+          "assistant/s/options.resolution",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "assistant/s/options.storage",
+          "retain(assistant|assistant/s/options.ram)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "recover(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.storage|assistant/s/options.color)",
+          "retain(assistant|assistant/s)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.screen size)",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s|assistant/s/options.storage)",
+          "retain(assistant|assistant/s)"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.switch type"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.size",
+          "recover(assistant/s|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.storage",
+          "assistant/s/options.zoom"
+        ],
+        [
+          "assistant/s/options.style",
+          "retain(assistant/n|assistant)"
+        ],
+        [
+          "assistant/s/options.style",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.battery life|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s/options.color|assistant/n)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "retain(assistant/s|assistant/s/options.battery life)"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.water resistance"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.color)",
+          "recover(assistant/s/options.ram|assistant/s/options.processor)"
+        ],
+        [
+          "recover(assistant/s/options.ram|assistant/s/options.ram)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "recover(assistant/s|assistant/s/options.compatibility)"
+        ],
+        [
+          "recover(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s|assistant)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant/s/options.power source)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/n)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.compatibility|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.features|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant/s/options.pieces|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.power source|assistant/s/options.brightness)",
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)",
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)",
+          "retain(assistant/s/options.screen size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.resolution|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.room size|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.color)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)",
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.strap material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.material)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.theme|assistant/n)"
+        ],
+        [
+          "retain(assistant/s/options.type|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.water resistance|assistant/n)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant/s/options.water resistance|assistant/s/options.battery life)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.battery life)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.water resistance"
+        ],
+        [
+          "retain(assistant|assistant/s/options.compatibility)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.dial color)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.features)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.filter type)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.type)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(user/s/options.water resistance|user)"
+        ],
+        [
+          "retain(user|user/s/options.water resistance)"
+        ]
+      ],
+      "get_product_details/variants:new_item_ids.[]": [
+        [
+          "assistant",
+          "assistant/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "assistant/s/options.processor"
+        ],
+        [
+          "assistant",
+          "assistant/s/options.ram",
+          "assistant/s/options.storage"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.color)"
+        ],
+        [
+          "assistant",
+          "recover(user|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "retain(user/s/options.color|user/s/options.size)"
+        ],
+        [
+          "assistant",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant",
+          "user/s/options.material"
+        ],
+        [
+          "assistant",
+          "user/s/options.processor"
+        ],
+        [
+          "assistant",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.pieces"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.ram"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.theme"
+        ],
+        [
+          "assistant/n",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant)"
+        ],
+        [
+          "assistant/n",
+          "recover(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s/options.water resistance|assistant/n)"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/n",
+          "retain(user/s/options.waterproof|user)"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.pieces"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.ventilation"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.water resistance"
+        ],
+        [
+          "assistant/n",
+          "user/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(assistant|assistant/s/options.water resistance)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "retain(user|user)"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s"
+        ],
+        [
+          "assistant/s/options.battery life",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.capacity",
+          "user"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.color",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.color",
+          "retain(assistant/n|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.color",
+          "user/s/options.style"
+        ],
+        [
+          "assistant/s/options.compartment"
+        ],
+        [
+          "assistant/s/options.compatibility"
+        ],
+        [
+          "assistant/s/options.dial color"
+        ],
+        [
+          "assistant/s/options.difficulty level"
+        ],
+        [
+          "assistant/s/options.features"
+        ],
+        [
+          "assistant/s/options.filter type"
+        ],
+        [
+          "assistant/s/options.kit size"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.style"
+        ],
+        [
+          "assistant/s/options.material",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant)"
+        ],
+        [
+          "assistant/s/options.material",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.material",
+          "user"
+        ],
+        [
+          "assistant/s/options.piece count"
+        ],
+        [
+          "assistant/s/options.power source",
+          "retain(assistant|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.power source",
+          "user/s/options.brightness"
+        ],
+        [
+          "assistant/s/options.processor",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.processor",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.ram",
+          "assistant/s/options.storage",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.color|assistant)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant/s/options.storage|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "retain(assistant|assistant/s/options.storage)"
+        ],
+        [
+          "assistant/s/options.ram",
+          "user/s/options.screen size"
+        ],
+        [
+          "assistant/s/options.resolution"
+        ],
+        [
+          "assistant/s/options.room size"
+        ],
+        [
+          "assistant/s/options.screen size",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.size",
+          "assistant/s/options.waterproof"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/n)",
+          "user"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant/n|assistant/s/options.color)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(assistant|assistant/s/options.waterproof)"
+        ],
+        [
+          "assistant/s/options.size",
+          "retain(user/s/options.color|user)"
+        ],
+        [
+          "assistant/s/options.size",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "assistant/s/options.sole"
+        ],
+        [
+          "assistant/s/options.storage",
+          "retain(assistant/s/options.ram|assistant)"
+        ],
+        [
+          "assistant/s/options.strap material"
+        ],
+        [
+          "assistant/s/options.style",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.switch type"
+        ],
+        [
+          "assistant/s/options.type"
+        ],
+        [
+          "assistant/s/options.ventilation"
+        ],
+        [
+          "assistant/s/options.water resistance",
+          "user/s/options.color"
+        ],
+        [
+          "assistant/s/options.waterproof",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "assistant/s/options.zoom"
+        ],
+        [
+          "recover(user/s/options.size|user)"
+        ],
+        [
+          "recover(user/s|user/s/options.water resistance)"
+        ],
+        [
+          "recover(user|user)",
+          "retain(assistant/s/options.size|assistant)"
+        ],
+        [
+          "recover(user|user)",
+          "user/s/options.material"
+        ],
+        [
+          "recover(user|user/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.color|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(assistant/s/options.size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "retain(user|user/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.battery life)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.color)",
+          "retain(assistant/s/options.size|assistant/s/options.size)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.pieces)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)",
+          "user"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.size)",
+          "user/s/options.color"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.theme)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/n|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.battery life|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.brightness|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.capacity|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.power source)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "retain(user|user)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.size)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.style)"
+        ],
+        [
+          "retain(assistant/s/options.color|assistant/s/options.water resistance)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s)"
+        ],
+        [
+          "retain(assistant/s/options.material|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.power source|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant)"
+        ],
+        [
+          "retain(assistant/s/options.processor|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.screen size)"
+        ],
+        [
+          "retain(assistant/s/options.ram|assistant/s/options.storage)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant/s/options.screen size|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.color)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.material)"
+        ],
+        [
+          "retain(assistant/s/options.size|assistant/s/options.waterproof)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.ram)"
+        ],
+        [
+          "retain(assistant/s/options.storage|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/options.style|assistant/s/options.color)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.capacity)"
+        ],
+        [
+          "retain(assistant/s|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.screen size"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.storage"
+        ],
+        [
+          "retain(assistant|assistant)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(assistant|assistant/n)",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.color)",
+          "user/s/options.power source"
+        ],
+        [
+          "retain(assistant|assistant/s/options.processor)"
+        ],
+        [
+          "retain(assistant|assistant/s/options.screen size)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.size)",
+          "user/s/options.color",
+          "user/s/options.size"
+        ],
+        [
+          "retain(assistant|assistant/s/options.storage)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.style)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/s/options.water resistance)",
+          "user/n"
+        ],
+        [
+          "retain(user/s/options.color|user)",
+          "user/s/options.style"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.material)"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.style)"
+        ],
+        [
+          "retain(user/s/options.color|user/s/options.water resistance)"
+        ],
+        [
+          "retain(user|user/s/options.material)"
+        ],
+        [
+          "user",
+          "user/s/options.material"
+        ],
+        [
+          "user/n",
+          "user/s"
+        ],
+        [
+          "user/n",
+          "user/s/options.color"
+        ],
+        [
+          "user/s/options.battery life"
+        ],
+        [
+          "user/s/options.brightness",
+          "user/s/options.power source"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.ventilation"
+        ],
+        [
+          "user/s/options.color",
+          "user/s/options.water resistance"
+        ],
+        [
+          "user/s/options.compatibility"
+        ],
+        [
+          "user/s/options.dial color"
+        ],
+        [
+          "user/s/options.filter type"
+        ],
+        [
+          "user/s/options.processor",
+          "user/s/options.screen size"
+        ],
+        [
+          "user/s/options.ram"
+        ],
+        [
+          "user/s/options.resolution"
+        ],
+        [
+          "user/s/options.strap material"
+        ],
+        [
+          "user/s/options.zipper"
+        ],
+        [
+          "user/s/options.zoom"
+        ]
+      ],
+      "get_user_details/payment_methods:payment_method_id": [
+        [
+          "assistant",
+          "assistant/n",
+          "retain(user|user)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/n|assistant/n)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/brand|assistant/s/source)"
+        ],
+        [
+          "assistant",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "assistant",
+          "user",
+          "user/s/brand"
+        ],
+        [
+          "assistant/n",
+          "retain(assistant/s|assistant/s/source)"
+        ],
+        [
+          "assistant/s/brand",
+          "retain(assistant|assistant/s/brand)"
+        ],
+        [
+          "assistant/s/last_four",
+          "assistant/s/source",
+          "user"
+        ],
+        [
+          "assistant/s/last_four",
+          "retain(assistant|assistant/s/last_four)",
+          "user"
+        ],
+        [
+          "assistant/s/source",
+          "user/s/brand"
+        ],
+        [
+          "recover(assistant|assistant)",
+          "retain(assistant/s/last_four|assistant/s/source)"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant)",
+          "user"
+        ],
+        [
+          "retain(assistant/s/last_four|assistant/s/source)",
+          "user"
+        ],
+        [
+          "retain(assistant|assistant/n)"
+        ],
+        [
+          "retain(assistant|assistant/s/brand)",
+          "user/s/brand"
+        ],
+        [
+          "retain(assistant|assistant/s/last_four)",
+          "user/s/brand"
+        ],
+        [
+          "retain(user/s/brand|user)"
+        ],
+        [
+          "user/s/last_four"
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "get_product_details/variants:item_ids.[]": {
+      "fixes": 123,
+      "harms": 6218,
+      "original": 6869,
+      "probes": 12807,
+      "retained": 6068,
+      "slots": 1021
+    },
+    "get_product_details/variants:new_item_ids.[]": {
+      "fixes": 97,
+      "harms": 6125,
+      "original": 6653,
+      "probes": 12293,
+      "retained": 5902,
+      "slots": 985
+    },
+    "get_product_details/variants:product_id": {
+      "fixes": 0,
+      "harms": 0,
+      "original": 2,
+      "probes": 19,
+      "retained": 2,
+      "slots": 1
+    },
+    "get_user_details/payment_methods:payment_method_id": {
+      "fixes": 19,
+      "harms": 289,
+      "original": 2039,
+      "probes": 538,
+      "retained": 1761,
+      "slots": 410
+    },
+    "modify_user_address/payment_methods:payment_method_id": {
+      "fixes": 0,
+      "harms": 2,
+      "original": 19,
+      "probes": 15,
+      "retained": 19,
+      "slots": 15
+    }
+  },
+  "single_repairs": [
+    [
+      "gpt-4o",
+      36,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      13
+    ],
+    [
+      "gpt-4o",
+      36,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      17
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      63,
+      0,
+      "get_user_details/payment_methods:payment_method_id",
+      17
+    ],
+    [
+      "gpt-4o",
+      0,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      62,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      64,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "gpt-4o",
+      77,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      11
+    ],
+    [
+      "gpt-4o",
+      79,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      106,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      110,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "gpt-4o",
+      20,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "gpt-4o",
+      74,
+      2,
+      "get_user_details/payment_methods:payment_method_id",
+      31
+    ],
+    [
+      "gpt-4o",
+      75,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "gpt-4o",
+      79,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "gpt-4o",
+      80,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      91,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "gpt-4o",
+      20,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "gpt-4o",
+      49,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "gpt-4o",
+      64,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "gpt-4o",
+      79,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "gpt-4o",
+      110,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      7,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      74,
+      0,
+      "get_user_details/payment_methods:payment_method_id",
+      15
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      0,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      19,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      35,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      37,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      56,
+      1,
+      "get_user_details/payment_methods:payment_method_id",
+      15
+    ],
+    [
+      "sonnet-35-new",
+      74,
+      1,
+      "get_user_details/payment_methods:payment_method_id",
+      13
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      93,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      94,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      95,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      110,
+      1,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      49,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      74,
+      2,
+      "get_user_details/payment_methods:payment_method_id",
+      13
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      93,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      95,
+      2,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      99,
+      2,
+      "get_user_details/payment_methods:payment_method_id",
+      23
+    ],
+    [
+      "sonnet-35-new",
+      101,
+      2,
+      "get_user_details/payment_methods:payment_method_id",
+      29
+    ],
+    [
+      "sonnet-35-new",
+      0,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      49,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      64,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      74,
+      3,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      93,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      95,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      99,
+      3,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      101,
+      3,
+      "get_user_details/payment_methods:payment_method_id",
+      23
+    ],
+    [
+      "sonnet-35-new",
+      108,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      110,
+      3,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      12,
+      4,
+      "get_user_details/payment_methods:payment_method_id",
+      11
+    ],
+    [
+      "sonnet-35-new",
+      49,
+      4,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      58,
+      4,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      4,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      91,
+      4,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      5,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      8,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      36,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      62,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      74,
+      5,
+      "get_user_details/payment_methods:payment_method_id",
+      25
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      93,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      95,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      101,
+      5,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      107,
+      5,
+      "get_product_details/variants:new_item_ids.[]",
+      9
+    ],
+    [
+      "sonnet-35-new",
+      35,
+      6,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      36,
+      6,
+      "get_product_details/variants:new_item_ids.[]",
+      7
+    ],
+    [
+      "sonnet-35-new",
+      49,
+      6,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      6,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      99,
+      6,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      101,
+      6,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      36,
+      7,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      49,
+      7,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      71,
+      7,
+      "get_user_details/payment_methods:payment_method_id",
+      15
+    ],
+    [
+      "sonnet-35-new",
+      79,
+      7,
+      "get_product_details/variants:new_item_ids.[]",
+      3
+    ],
+    [
+      "sonnet-35-new",
+      93,
+      7,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      95,
+      7,
+      "get_product_details/variants:new_item_ids.[]",
+      5
+    ],
+    [
+      "sonnet-35-new",
+      99,
+      7,
+      "get_user_details/payment_methods:payment_method_id",
+      21
+    ],
+    [
+      "sonnet-35-new",
+      101,
+      7,
+      "get_user_details/payment_methods:payment_method_id",
+      25
+    ]
+  ],
+  "total_cost": {
+    "exceptions": 12,
+    "invokes": 55642,
+    "worlds": 30096
+  }
+}

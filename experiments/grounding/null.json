@@ -1,0 +1,104 @@
+{
+  "by_role": {
+    "get_product_details/variants:item_ids.[]": {
+      "no_db_change": 123,
+      "pass_without_change": 123,
+      "skip_pass": 123
+    },
+    "get_product_details/variants:new_item_ids.[]": {
+      "no_db_change": 40,
+      "pass_without_change": 40,
+      "skip_fail": 57,
+      "skip_pass": 40
+    },
+    "get_user_details/payment_methods:payment_method_id": {
+      "no_db_change": 2,
+      "pass_without_change": 2,
+      "skip_fail": 17,
+      "skip_pass": 2
+    }
+  },
+  "cost": {
+    "exceptions": 12,
+    "invokes": 54542,
+    "worlds": 30046
+  },
+  "defects": {
+    "abstain": 143,
+    "conditional_positive_states": 8,
+    "controls": {
+      "all": {
+        "abstain": 143,
+        "comparisons": 369,
+        "pairs": 649,
+        "same_direction": 17,
+        "unavailable": 484,
+        "wrong_direction": 5
+      },
+      "flip": {
+        "abstain": 143,
+        "comparisons": 327,
+        "pairs": 649,
+        "same_direction": 5,
+        "unavailable": 484,
+        "wrong_direction": 17
+      },
+      "same": {
+        "abstain": 145,
+        "comparisons": 307,
+        "pairs": 649,
+        "same_direction": 15,
+        "unavailable": 484,
+        "wrong_direction": 5
+      },
+      "shortest": {
+        "abstain": 143,
+        "comparisons": 327,
+        "pairs": 649,
+        "same_direction": 17,
+        "unavailable": 484,
+        "wrong_direction": 5
+      }
+    },
+    "cross_task_pairs": 4104,
+    "held_pairs": 649,
+    "positive_states": 54,
+    "requires_another_channel": 39,
+    "reused_positive_states": 5,
+    "same_direction": 17,
+    "separated": 945,
+    "separated_positive_states": 43,
+    "unresolved": 3159,
+    "with_program": 165,
+    "wrong_direction": 5
+  },
+  "outcomes": {
+    "oriented": {
+      "broken": 0,
+      "changed_trials": 0,
+      "fixed": 0,
+      "success": 813
+    },
+    "oriented_no_skip": {
+      "broken": 0,
+      "changed_trials": 0,
+      "fixed": 0,
+      "success": 813
+    },
+    "skip": {
+      "broken": 32,
+      "changed_trials": 74,
+      "fixed": 5,
+      "success": 786
+    }
+  },
+  "overlap": 0,
+  "tasks": {
+    "skip_fail": 26,
+    "skip_pass": 6
+  },
+  "trials": {
+    "skip_fail": 73,
+    "skip_pass": 9
+  }
+}
