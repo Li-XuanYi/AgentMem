@@ -1,0 +1,178 @@
+{
+  "0": [
+    {
+      "h": 2,
+      "weight_two_only_ratio": 1.2374815667534507,
+      "best_ratio": 1.2374815667534507,
+      "weight_two_suffix": 1
+    },
+    {
+      "h": 4,
+      "weight_two_only_ratio": 3.784247335921675,
+      "best_ratio": 3.784247335921675,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 6,
+      "weight_two_only_ratio": 12.891574734636041,
+      "best_ratio": 12.891574734636041,
+      "weight_two_suffix": 5
+    },
+    {
+      "h": 8,
+      "weight_two_only_ratio": 44.192860744653736,
+      "best_ratio": 44.192860744653736,
+      "weight_two_suffix": 7
+    },
+    {
+      "h": 12,
+      "weight_two_only_ratio": 519.7170244591465,
+      "best_ratio": 519.7170244591465,
+      "weight_two_suffix": 11
+    },
+    {
+      "h": 16,
+      "weight_two_only_ratio": 6112.119974596165,
+      "best_ratio": 6112.119974596165,
+      "weight_two_suffix": 15
+    },
+    {
+      "h": 24,
+      "weight_two_only_ratio": 845360.1893801964,
+      "best_ratio": 845360.1893801964,
+      "weight_two_suffix": 23
+    }
+  ],
+  "1/10000": [
+    {
+      "h": 2,
+      "weight_two_only_ratio": 1.2369927625020236,
+      "best_ratio": 1.2369927625020236,
+      "weight_two_suffix": 1
+    },
+    {
+      "h": 4,
+      "weight_two_only_ratio": 3.740680287955154,
+      "best_ratio": 3.740680287955154,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 6,
+      "weight_two_only_ratio": 10.647601548380136,
+      "best_ratio": 10.647601548380136,
+      "weight_two_suffix": 5
+    },
+    {
+      "h": 8,
+      "weight_two_only_ratio": 9.461695342300104,
+      "best_ratio": 12.692132201346213,
+      "weight_two_suffix": 6
+    },
+    {
+      "h": 12,
+      "weight_two_only_ratio": 0.46920087716401543,
+      "best_ratio": 12.692085149463454,
+      "weight_two_suffix": 6
+    },
+    {
+      "h": 16,
+      "weight_two_only_ratio": 0.01832395190091547,
+      "best_ratio": 12.692084359491556,
+      "weight_two_suffix": 6
+    },
+    {
+      "h": 24,
+      "weight_two_only_ratio": 2.789717956419026e-05,
+      "best_ratio": 12.692084346005688,
+      "weight_two_suffix": 6
+    }
+  ],
+  "1/100": [
+    {
+      "h": 2,
+      "weight_two_only_ratio": 1.190764005169881,
+      "best_ratio": 1.190764005169881,
+      "weight_two_suffix": 1
+    },
+    {
+      "h": 4,
+      "weight_two_only_ratio": 1.7593798101805844,
+      "best_ratio": 1.7593798101805844,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 6,
+      "weight_two_only_ratio": 0.5910956905011817,
+      "best_ratio": 1.758121402516044,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 8,
+      "weight_two_only_ratio": 0.12160355066495433,
+      "best_ratio": 1.7579616941813063,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 12,
+      "weight_two_only_ratio": 0.004756556129647792,
+      "best_ratio": 1.7579388335920456,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 16,
+      "weight_two_only_ratio": 0.00018559488023315134,
+      "best_ratio": 1.757938464757023,
+      "weight_two_suffix": 3
+    },
+    {
+      "h": 24,
+      "weight_two_only_ratio": 2.8255686142249215e-07,
+      "best_ratio": 1.7579384587101068,
+      "weight_two_suffix": 3
+    }
+  ],
+  "1/10": [
+    {
+      "h": 2,
+      "weight_two_only_ratio": 0.9043478751220483,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 4,
+      "weight_two_only_ratio": 0.3325472754330264,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 6,
+      "weight_two_only_ratio": 0.06874269354714722,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 8,
+      "weight_two_only_ratio": 0.013608593601247634,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 12,
+      "weight_two_only_ratio": 0.0005310436727462723,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 16,
+      "weight_two_only_ratio": 2.0720502182588135e-05,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    },
+    {
+      "h": 24,
+      "weight_two_only_ratio": 3.154569733832872e-08,
+      "best_ratio": 1.0,
+      "weight_two_suffix": 0
+    }
+  ]
+}

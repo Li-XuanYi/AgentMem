@@ -1,0 +1,259 @@
+{
+  "schedules": 27,
+  "total": 3072,
+  "matching": 22,
+  "worst": {
+    "order": "MMM",
+    "count": 256,
+    "best_tv": "27/125",
+    "best_J": "837/15625",
+    "planned_J": "46/1269",
+    "optimum": false,
+    "ratio": 0.6766915877467747
+  },
+  "cases": [
+    {
+      "order": "UUU",
+      "count": 64,
+      "best_tv": "64/125",
+      "best_J": "4096/15625",
+      "planned_J": "4096/15625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UUE",
+      "count": 64,
+      "best_tv": "8/25",
+      "best_J": "256/1875",
+      "planned_J": "256/1875",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UUM",
+      "count": 64,
+      "best_tv": "48/125",
+      "best_J": "7936/46875",
+      "planned_J": "7936/46875",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UEU",
+      "count": 64,
+      "best_tv": "8/25",
+      "best_J": "64/525",
+      "planned_J": "64/525",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UEE",
+      "count": 64,
+      "best_tv": "1/5",
+      "best_J": "16/175",
+      "planned_J": "16/175",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UEM",
+      "count": 64,
+      "best_tv": "6/25",
+      "best_J": "752/8125",
+      "planned_J": "752/8125",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UMU",
+      "count": 128,
+      "best_tv": "48/125",
+      "best_J": "2304/15625",
+      "planned_J": "2304/15625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "UME",
+      "count": 128,
+      "best_tv": "6/25",
+      "best_J": "48/625",
+      "planned_J": "16/225",
+      "optimum": false,
+      "ratio": 0.9259259259259259
+    },
+    {
+      "order": "UMM",
+      "count": 128,
+      "best_tv": "36/125",
+      "best_J": "1488/15625",
+      "planned_J": "88/1275",
+      "optimum": false,
+      "ratio": 0.7247522664979971
+    },
+    {
+      "order": "EUU",
+      "count": 64,
+      "best_tv": "8/25",
+      "best_J": "64/561",
+      "planned_J": "64/561",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EUE",
+      "count": 64,
+      "best_tv": "1/5",
+      "best_J": "4/51",
+      "planned_J": "4/51",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EUM",
+      "count": 64,
+      "best_tv": "6/25",
+      "best_J": "100/1209",
+      "planned_J": "100/1209",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EEU",
+      "count": 64,
+      "best_tv": "1/5",
+      "best_J": "1/16",
+      "planned_J": "1/16",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EEE",
+      "count": 64,
+      "best_tv": "1/8",
+      "best_J": "1/15",
+      "planned_J": "1/15",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EEM",
+      "count": 64,
+      "best_tv": "3/20",
+      "best_J": "79/1305",
+      "planned_J": "79/1305",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EMU",
+      "count": 128,
+      "best_tv": "6/25",
+      "best_J": "36/589",
+      "planned_J": "36/589",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EME",
+      "count": 128,
+      "best_tv": "3/20",
+      "best_J": "1/19",
+      "planned_J": "1/19",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "EMM",
+      "count": 128,
+      "best_tv": "9/50",
+      "best_J": "19/407",
+      "planned_J": "19/407",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MUU",
+      "count": 128,
+      "best_tv": "48/125",
+      "best_J": "2304/15625",
+      "planned_J": "2304/15625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MUE",
+      "count": 128,
+      "best_tv": "6/25",
+      "best_J": "48/625",
+      "planned_J": "48/625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MUM",
+      "count": 128,
+      "best_tv": "36/125",
+      "best_J": "1488/15625",
+      "planned_J": "1488/15625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MEU",
+      "count": 128,
+      "best_tv": "6/25",
+      "best_J": "12/175",
+      "planned_J": "12/175",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MEE",
+      "count": 128,
+      "best_tv": "3/20",
+      "best_J": "1/19",
+      "planned_J": "1/19",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MEM",
+      "count": 128,
+      "best_tv": "9/50",
+      "best_J": "423/8125",
+      "planned_J": "19/407",
+      "optimum": false,
+      "ratio": 0.8966897264769605
+    },
+    {
+      "order": "MMU",
+      "count": 256,
+      "best_tv": "36/125",
+      "best_J": "1296/15625",
+      "planned_J": "1296/15625",
+      "optimum": true,
+      "ratio": 1.0
+    },
+    {
+      "order": "MME",
+      "count": 256,
+      "best_tv": "9/50",
+      "best_J": "27/625",
+      "planned_J": "1/24",
+      "optimum": false,
+      "ratio": 0.9645061728395061
+    },
+    {
+      "order": "MMM",
+      "count": 256,
+      "best_tv": "27/125",
+      "best_J": "837/15625",
+      "planned_J": "46/1269",
+      "optimum": false,
+      "ratio": 0.6766915877467747
+    }
+  ]
+}
