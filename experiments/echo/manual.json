@@ -1,0 +1,104 @@
+[
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 130,
+      "steps": 15253,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 170,
+      "steps": 94772,
+      "success": 160
+    },
+    "mixed": false,
+    "seed": 19,
+    "table": 101
+  },
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 134,
+      "steps": 15427,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 174,
+      "steps": 94077,
+      "success": 160
+    },
+    "mixed": false,
+    "seed": 73,
+    "table": 105
+  },
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 133,
+      "steps": 15486,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 173,
+      "steps": 94604,
+      "success": 160
+    },
+    "mixed": false,
+    "seed": 206,
+    "table": 104
+  },
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 167,
+      "steps": 15371,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 218,
+      "steps": 94519,
+      "success": 160
+    },
+    "mixed": true,
+    "seed": 19,
+    "table": 130
+  },
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 167,
+      "steps": 15342,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 218,
+      "steps": 95163,
+      "success": 160
+    },
+    "mixed": true,
+    "seed": 73,
+    "table": 130
+  },
+  {
+    "active": {
+      "jobs": 24,
+      "peak": 166,
+      "steps": 15540,
+      "success": 24
+    },
+    "main": {
+      "jobs": 160,
+      "peak": 217,
+      "steps": 95175,
+      "success": 160
+    },
+    "mixed": true,
+    "seed": 206,
+    "table": 129
+  }
+]

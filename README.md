@@ -45,6 +45,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Delayed corrections](experiments/latebind/) | Outcomes after source choices expire, plus optional tool receipts | Rival keyed writes and a test that distinguishes a faulty rule from an isolated failure |
 | [Questions after a write](experiments/afterwrite/) | Terminal scores from previously used sandbox branches | State updates, checkpoint selection and a decision tree to test a later claim |
 | [Evaluating new rules after values expire](experiments/overlap/) | Late reuse of tool arguments in two τ-bench domains | A summary that predicts retention and read positions for later programs, plus a per-field audit of regressions |
+| [Discovering dormant memory](experiments/echo/) | Joint terminal success in resettable SQLite and queue jobs | A failed decision produces a test, an independently addressable memory region and rules for moving old values |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.

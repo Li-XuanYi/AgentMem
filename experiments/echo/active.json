@@ -1,0 +1,350 @@
+[
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 0,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 24,
+      "old_hit": 48,
+      "parts": 48,
+      "peak": 215,
+      "repaired": 0
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 91,
+          "length": 213,
+          "suffix": 121,
+          "token": 7,
+          "trials": 9
+        },
+        {
+          "cut": 148,
+          "length": 191,
+          "suffix": 42,
+          "token": 12,
+          "trials": 9
+        }
+      ],
+      "mixed": false,
+      "program_bytes": 186,
+      "seed": 19,
+      "sizes": [
+        2,
+        2
+      ],
+      "steps": 250561,
+      "tag_patterns": [
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 21404
+    }
+  },
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 0,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 24,
+      "old_hit": 48,
+      "parts": 48,
+      "peak": 204,
+      "repaired": 0
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 121,
+          "length": 205,
+          "suffix": 83,
+          "token": 9,
+          "trials": 9
+        },
+        {
+          "cut": 112,
+          "length": 205,
+          "suffix": 92,
+          "token": 3,
+          "trials": 9
+        }
+      ],
+      "mixed": false,
+      "program_bytes": 175,
+      "seed": 73,
+      "sizes": [
+        2,
+        2
+      ],
+      "steps": 250353,
+      "tag_patterns": [
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 21401
+    }
+  },
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 0,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 24,
+      "old_hit": 48,
+      "parts": 48,
+      "peak": 206,
+      "repaired": 0
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 174,
+          "length": 190,
+          "suffix": 15,
+          "token": 0,
+          "trials": 9
+        },
+        {
+          "cut": 100,
+          "length": 226,
+          "suffix": 125,
+          "token": 4,
+          "trials": 9
+        }
+      ],
+      "mixed": false,
+      "program_bytes": 177,
+      "seed": 206,
+      "sizes": [
+        2,
+        2
+      ],
+      "steps": 296468,
+      "tag_patterns": [
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 25151
+    }
+  },
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 15,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 9,
+      "old_hit": 23,
+      "parts": 48,
+      "peak": 266,
+      "repaired": 25
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 52,
+          "length": 241,
+          "suffix": 188,
+          "token": 0,
+          "trials": 9
+        },
+        {
+          "cut": 115,
+          "length": 205,
+          "suffix": 89,
+          "token": 8,
+          "trials": 9
+        }
+      ],
+      "mixed": true,
+      "program_bytes": 229,
+      "seed": 19,
+      "sizes": [
+        3,
+        2
+      ],
+      "steps": 689205,
+      "tag_patterns": [
+        [
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 61713
+    }
+  },
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 19,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 5,
+      "old_hit": 23,
+      "parts": 48,
+      "peak": 283,
+      "repaired": 25
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 72,
+          "length": 233,
+          "suffix": 160,
+          "token": 5,
+          "trials": 8
+        },
+        {
+          "cut": 19,
+          "length": 233,
+          "suffix": 213,
+          "token": 13,
+          "trials": 9
+        }
+      ],
+      "mixed": true,
+      "program_bytes": 246,
+      "seed": 73,
+      "sizes": [
+        3,
+        2
+      ],
+      "steps": 557903,
+      "tag_patterns": [
+        [
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 51052
+    }
+  },
+  {
+    "test": {
+      "damaged": 0,
+      "gains": 17,
+      "jobs": 24,
+      "losses": 0,
+      "new": 24,
+      "new_hit": 48,
+      "old": 7,
+      "old_hit": 27,
+      "parts": 48,
+      "peak": 279,
+      "repaired": 21
+    },
+    "training": {
+      "discoveries": [
+        {
+          "cut": 129,
+          "length": 208,
+          "suffix": 78,
+          "token": 7,
+          "trials": 9
+        },
+        {
+          "cut": 34,
+          "length": 230,
+          "suffix": 195,
+          "token": 1,
+          "trials": 9
+        }
+      ],
+      "mixed": true,
+      "program_bytes": 242,
+      "seed": 206,
+      "sizes": [
+        3,
+        2
+      ],
+      "steps": 553259,
+      "tag_patterns": [
+        [
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      "trials": 50906
+    }
+  }
+]

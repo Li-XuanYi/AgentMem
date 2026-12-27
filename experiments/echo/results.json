@@ -1,0 +1,1724 @@
+{
+  "mixed": {
+    "19": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 317,
+            "restores": 1485,
+            "steps": 54535,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 234,
+            "restores": 1485,
+            "steps": 54535,
+            "success": 5
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 317,
+            "restores": 1485,
+            "steps": 54535,
+            "success": 11
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 317,
+            "restores": 1485,
+            "steps": 54535,
+            "success": 13
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 1485,
+            "steps": 54535,
+            "success": 5
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 54535,
+            "success": 6
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 383,
+            "steps": 13590,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 234,
+            "restores": 383,
+            "steps": 13590,
+            "success": 4
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 383,
+            "steps": 13590,
+            "success": 6
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 383,
+            "steps": 13590,
+            "success": 15
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 383,
+            "steps": 13590,
+            "success": 4
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 13590,
+            "success": 29
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 237,
+            "restores": 64,
+            "steps": 1818,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 234,
+            "restores": 64,
+            "steps": 1818,
+            "success": 6
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 237,
+            "restores": 64,
+            "steps": 1818,
+            "success": 11
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 237,
+            "restores": 64,
+            "steps": 1818,
+            "success": 17
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 64,
+            "steps": 1818,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 273,
+            "restores": 0,
+            "steps": 1818,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 234,
+            "restores": 704,
+            "steps": 24576,
+            "success": 57
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 704,
+            "steps": 24576,
+            "success": 62
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 236,
+            "restores": 704,
+            "steps": 24576,
+            "success": 63
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 471,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          3,
+          2
+        ],
+        "probes": [
+          [
+            0,
+            16,
+            [
+              10,
+              1,
+              13
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ],
+          [
+            8,
+            2,
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 229,
+        "steps": 717990,
+        "tag_patterns": [
+          [
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "trials": 70942
+      }
+    },
+    "73": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 334,
+            "restores": 1503,
+            "steps": 54969,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 1503,
+            "steps": 54969,
+            "success": 6
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 334,
+            "restores": 1503,
+            "steps": 54969,
+            "success": 10
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 334,
+            "restores": 1503,
+            "steps": 54969,
+            "success": 13
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 1503,
+            "steps": 54969,
+            "success": 6
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 54969,
+            "success": 10
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 272,
+            "restores": 391,
+            "steps": 13824,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 391,
+            "steps": 13824,
+            "success": 4
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 272,
+            "restores": 391,
+            "steps": 13824,
+            "success": 12
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 272,
+            "restores": 391,
+            "steps": 13824,
+            "success": 17
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 391,
+            "steps": 13824,
+            "success": 4
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 13824,
+            "success": 25
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 254,
+            "restores": 64,
+            "steps": 1794,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 64,
+            "steps": 1794,
+            "success": 6
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 254,
+            "restores": 64,
+            "steps": 1794,
+            "success": 9
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 254,
+            "restores": 64,
+            "steps": 1794,
+            "success": 17
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 64,
+            "steps": 1794,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 287,
+            "restores": 0,
+            "steps": 1794,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 704,
+            "steps": 24576,
+            "success": 63
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 253,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 488,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          3,
+          2
+        ],
+        "probes": [
+          [
+            5,
+            2,
+            [
+              8,
+              3,
+              10
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          [
+            13,
+            14,
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 246,
+        "steps": 586408,
+        "tag_patterns": [
+          [
+            1,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "trials": 60282
+      }
+    },
+    "206": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 332,
+            "restores": 1506,
+            "steps": 55118,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 1506,
+            "steps": 55118,
+            "success": 8
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 332,
+            "restores": 1506,
+            "steps": 55118,
+            "success": 10
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 332,
+            "restores": 1506,
+            "steps": 55118,
+            "success": 17
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 1506,
+            "steps": 55118,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 55118,
+            "success": 10
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 270,
+            "restores": 385,
+            "steps": 13702,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 385,
+            "steps": 13702,
+            "success": 5
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 270,
+            "restores": 385,
+            "steps": 13702,
+            "success": 12
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 270,
+            "restores": 385,
+            "steps": 13702,
+            "success": 16
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 385,
+            "steps": 13702,
+            "success": 5
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 13702,
+            "success": 22
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 64,
+            "steps": 1779,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 64,
+            "steps": 1779,
+            "success": 5
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 64,
+            "steps": 1779,
+            "success": 9
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 64,
+            "steps": 1779,
+            "success": 14
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 64,
+            "steps": 1779,
+            "success": 5
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 287,
+            "restores": 0,
+            "steps": 1779,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 252,
+            "restores": 704,
+            "steps": 24576,
+            "success": 59
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 251,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 486,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          2,
+          3
+        ],
+        "probes": [
+          [
+            1,
+            16,
+            [
+              5,
+              17
+            ],
+            [
+              5,
+              17
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            7,
+            9,
+            [
+              5,
+              8,
+              14
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 244,
+        "steps": 582259,
+        "tag_patterns": [
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "trials": 60135
+      }
+    }
+  },
+  "sqlite": {
+    "19": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 1491,
+            "steps": 54531,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 191,
+            "restores": 1491,
+            "steps": 54531,
+            "success": 7
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 1491,
+            "steps": 54531,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 255,
+            "restores": 1491,
+            "steps": 54531,
+            "success": 9
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 1491,
+            "steps": 54531,
+            "success": 7
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 54531,
+            "success": 11
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 207,
+            "restores": 391,
+            "steps": 13872,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 191,
+            "restores": 391,
+            "steps": 13872,
+            "success": 9
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 207,
+            "restores": 391,
+            "steps": 13872,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 207,
+            "restores": 391,
+            "steps": 13872,
+            "success": 11
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 391,
+            "steps": 13872,
+            "success": 9
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 430,
+            "restores": 0,
+            "steps": 13872,
+            "success": 32
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 64,
+            "steps": 1793,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 191,
+            "restores": 64,
+            "steps": 1793,
+            "success": 6
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 64,
+            "steps": 1793,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 64,
+            "steps": 1793,
+            "success": 13
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 64,
+            "steps": 1793,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 220,
+            "restores": 0,
+            "steps": 1793,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 194,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 191,
+            "restores": 704,
+            "steps": 24576,
+            "success": 58
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 194,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 194,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 193,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 380,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          2,
+          2
+        ],
+        "probes": [
+          [
+            7,
+            9,
+            [
+              5,
+              11
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            12,
+            1,
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 186,
+        "steps": 249964,
+        "tag_patterns": [
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "trials": 22572
+      }
+    },
+    "73": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 1484,
+            "steps": 54361,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 1484,
+            "steps": 54361,
+            "success": 8
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 1484,
+            "steps": 54361,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 249,
+            "restores": 1484,
+            "steps": 54361,
+            "success": 11
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 1484,
+            "steps": 54361,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 54361,
+            "success": 16
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 201,
+            "restores": 374,
+            "steps": 13381,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 374,
+            "steps": 13381,
+            "success": 5
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 201,
+            "restores": 374,
+            "steps": 13381,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 201,
+            "restores": 374,
+            "steps": 13381,
+            "success": 9
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 374,
+            "steps": 13381,
+            "success": 5
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 420,
+            "restores": 0,
+            "steps": 13381,
+            "success": 32
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 64,
+            "steps": 1759,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 64,
+            "steps": 1759,
+            "success": 6
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 64,
+            "steps": 1759,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 64,
+            "steps": 1759,
+            "success": 8
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 64,
+            "steps": 1759,
+            "success": 8
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 213,
+            "restores": 0,
+            "steps": 1759,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 188,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 188,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 188,
+            "restores": 704,
+            "steps": 24576,
+            "success": 61
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 187,
+            "restores": 704,
+            "steps": 24576,
+            "success": 62
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 374,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          2,
+          2
+        ],
+        "probes": [
+          [
+            3,
+            12,
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ],
+          [
+            9,
+            4,
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 180,
+        "steps": 249965,
+        "tag_patterns": [
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "trials": 22569
+      }
+    },
+    "206": {
+      "evaluation": {
+        "256": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 246,
+            "restores": 1487,
+            "steps": 54295,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 182,
+            "restores": 1487,
+            "steps": 54295,
+            "success": 11
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 246,
+            "restores": 1487,
+            "steps": 54295,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 246,
+            "restores": 1487,
+            "steps": 54295,
+            "success": 8
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 1487,
+            "steps": 54295,
+            "success": 11
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 512,
+            "restores": 0,
+            "steps": 54295,
+            "success": 17
+          }
+        },
+        "64": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 198,
+            "restores": 390,
+            "steps": 13926,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 182,
+            "restores": 390,
+            "steps": 13926,
+            "success": 7
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 198,
+            "restores": 390,
+            "steps": 13926,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 198,
+            "restores": 390,
+            "steps": 13926,
+            "success": 10
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 390,
+            "steps": 13926,
+            "success": 7
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 416,
+            "restores": 0,
+            "steps": 13926,
+            "success": 32
+          }
+        },
+        "8": {
+          "learned": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 64,
+            "steps": 1807,
+            "success": 32
+          },
+          "live": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 182,
+            "restores": 64,
+            "steps": 1807,
+            "success": 9
+          },
+          "newest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 64,
+            "steps": 1807,
+            "success": 32
+          },
+          "oldest": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 64,
+            "steps": 1807,
+            "success": 8
+          },
+          "one": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 64,
+            "steps": 1807,
+            "success": 10
+          },
+          "recent": {
+            "jobs": 32,
+            "overflow": 0,
+            "peak": 213,
+            "restores": 0,
+            "steps": 1807,
+            "success": 32
+          }
+        },
+        "uniform": {
+          "learned": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "live": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 182,
+            "restores": 704,
+            "steps": 24576,
+            "success": 56
+          },
+          "newest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 704,
+            "steps": 24576,
+            "success": 64
+          },
+          "oldest": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 185,
+            "restores": 704,
+            "steps": 24576,
+            "success": 58
+          },
+          "one": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 184,
+            "restores": 704,
+            "steps": 24576,
+            "success": 60
+          },
+          "recent": {
+            "jobs": 64,
+            "overflow": 0,
+            "peak": 371,
+            "restores": 0,
+            "steps": 24576,
+            "success": 64
+          }
+        }
+      },
+      "training": {
+        "channel_sizes": [
+          2,
+          2
+        ],
+        "probes": [
+          [
+            0,
+            8,
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          ],
+          [
+            4,
+            2,
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          ]
+        ],
+        "program_bytes": 177,
+        "steps": 296179,
+        "tag_patterns": [
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "trials": 26319
+      }
+    }
+  },
+  "two_input": {
+    "reason": "not a constant or a permuted old coordinate",
+    "refused": true,
+    "trials": 24003
+  }
+}
