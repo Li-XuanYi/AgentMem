@@ -1,0 +1,73 @@
+{
+  "release": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+  "eligible_pairs": 1,
+  "identical_input_replays": 2,
+  "changed_argument": "item_ids multiplicity",
+  "strict_prefix_fork": false,
+  "rows": [
+    {
+      "first_A": "accepted",
+      "request": "Q1",
+      "ledger-v1": {
+        "action": "skip",
+        "reads": 0,
+        "memory_bytes": 307,
+        "passed": true
+      },
+      "lookup-v1": {
+        "action": "skip",
+        "reads": 1,
+        "memory_bytes": 241,
+        "passed": true
+      }
+    },
+    {
+      "first_A": "accepted",
+      "request": "Q2",
+      "ledger-v1": {
+        "action": "submit",
+        "reads": 0,
+        "memory_bytes": 307,
+        "passed": true
+      },
+      "lookup-v1": {
+        "action": "submit",
+        "reads": 1,
+        "memory_bytes": 241,
+        "passed": true
+      }
+    },
+    {
+      "first_A": "rejected",
+      "request": "Q1",
+      "ledger-v1": {
+        "action": "submit",
+        "reads": 0,
+        "memory_bytes": 300,
+        "passed": true
+      },
+      "lookup-v1": {
+        "action": "submit",
+        "reads": 1,
+        "memory_bytes": 241,
+        "passed": true
+      }
+    },
+    {
+      "first_A": "rejected",
+      "request": "Q2",
+      "ledger-v1": {
+        "action": "submit",
+        "reads": 0,
+        "memory_bytes": 300,
+        "passed": true
+      },
+      "lookup-v1": {
+        "action": "submit",
+        "reads": 1,
+        "memory_bytes": 241,
+        "passed": true
+      }
+    }
+  ]
+}
