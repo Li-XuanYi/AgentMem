@@ -43,6 +43,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Late corrections](experiments/amend/) | Terminal outcomes from resettable trials with two branches per event | A reference trajectory and a rule to rewrite older memory cells when one-at-a-time checks miss joint effects |
 | [Learning after repeated compression](experiments/panels/) | Terminal feedback on fresh jobs and a constrained final observation | A schedule for collecting delayed evidence, tests that distinguish earlier cues and a state update program |
 | [Delayed corrections](experiments/latebind/) | Outcomes after source choices expire, plus optional tool receipts | Rival keyed writes and a test that distinguishes a faulty rule from an isolated failure |
+| [Questions after a write](experiments/afterwrite/) | Terminal scores from previously used sandbox branches | State updates, checkpoint selection and a decision tree to test a later claim |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.

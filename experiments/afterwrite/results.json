@@ -1,0 +1,678 @@
+{
+  "domains": {
+    "d1": {
+      "archive_tests": {
+        "first": {
+          "appended": 0,
+          "correct": 10,
+          "questions": 10
+        },
+        "last": {
+          "appended": 0,
+          "correct": 10,
+          "questions": 10
+        },
+        "selected": {
+          "appended": 0,
+          "correct": 10,
+          "questions": 10
+        }
+      },
+      "calibration": {
+        "calls": 246,
+        "checks": 72,
+        "tool_errors": 175,
+        "worlds": 72
+      },
+      "chosen_indices": null,
+      "coverage": {
+        "disjoint": [
+          3,
+          6
+        ],
+        "fresh": [
+          6,
+          6
+        ],
+        "one_repeated": [
+          1,
+          1
+        ],
+        "star": [
+          1,
+          1
+        ],
+        "triangle": [
+          3,
+          6
+        ]
+      },
+      "cross_checks": {
+        "distinct_logged": 50,
+        "jobs": 40,
+        "menu_1": 30,
+        "menu_2": 10,
+        "pool_checks": 50,
+        "pool_correct": 50,
+        "singleton_grader_checks": 240
+      },
+      "generated": [
+        [
+          1,
+          [
+            0,
+            5
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "grader_cost": {
+        "calls": 22290,
+        "checks": 480,
+        "tool_errors": 21810,
+        "worlds": 480
+      },
+      "heldout": {
+        "coverage": {
+          "appended": 0,
+          "correct": 120,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 122880,
+          "new_non_target": 0,
+          "questions": 1240,
+          "refused": 1120,
+          "scores": 120
+        },
+        "fresh": {
+          "appended": 240,
+          "correct": 240,
+          "earlier_calls": 0,
+          "earlier_non_target": 0,
+          "max_initial_db_bytes": 40960,
+          "new_non_target": 200,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 240
+        },
+        "max_distinct": {
+          "appended": 0,
+          "correct": 120,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 122880,
+          "new_non_target": 0,
+          "questions": 1240,
+          "refused": 1120,
+          "scores": 120
+        },
+        "max_distinct_two": {
+          "appended": 0,
+          "correct": 240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 122880,
+          "new_non_target": 0,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 343
+        },
+        "recent": {
+          "appended": 0,
+          "correct": 80,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6355,
+          "max_initial_db_bytes": 122880,
+          "new_non_target": 0,
+          "questions": 1240,
+          "refused": 1160,
+          "scores": 80
+        }
+      },
+      "long": {
+        "boundaries": 21920,
+        "correct": 160,
+        "successes": 20,
+        "trials": 160
+      },
+      "machine": {
+        "queries": 72,
+        "states": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "tests": [
+          [],
+          [
+            1
+          ]
+        ],
+        "transitions": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "machine_bytes": 94,
+      "missing": 3,
+      "offered": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "selected_port_bytes": 18,
+      "used_branches_cost": {
+        "calls": 30000,
+        "checks": 903,
+        "tool_errors": 14880,
+        "worlds": 16120
+      }
+    },
+    "d2": {
+      "archive_tests": {
+        "first": {
+          "appended": 15,
+          "correct": 45,
+          "questions": 48,
+          "refused": 3
+        },
+        "last": {
+          "appended": 15,
+          "correct": 45,
+          "questions": 48,
+          "refused": 3
+        },
+        "selected": {
+          "appended": 15,
+          "correct": 45,
+          "questions": 48,
+          "refused": 3
+        }
+      },
+      "calibration": {
+        "calls": 166,
+        "checks": 56,
+        "tool_errors": 0,
+        "worlds": 56
+      },
+      "chosen_indices": null,
+      "coverage": {
+        "disjoint": [
+          6,
+          21
+        ],
+        "fresh": [
+          6,
+          6
+        ],
+        "one_repeated": [
+          6,
+          6
+        ],
+        "star": [
+          6,
+          21
+        ],
+        "triangle": [
+          6,
+          21
+        ]
+      },
+      "cross_checks": {
+        "distinct_logged": 78,
+        "jobs": 40,
+        "menu_1": 10,
+        "menu_2": 23,
+        "menu_3": 6,
+        "menu_4": 1,
+        "pool_checks": 70,
+        "pool_correct": 70,
+        "singleton_grader_checks": 240
+      },
+      "generated": [
+        [
+          1,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "grader_cost": {
+        "calls": 22622,
+        "checks": 605,
+        "tool_errors": 0,
+        "worlds": 605
+      },
+      "heldout": {
+        "coverage": {
+          "appended": 200,
+          "correct": 240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 110592,
+          "new_non_target": 164,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 240
+        },
+        "fresh": {
+          "appended": 240,
+          "correct": 240,
+          "earlier_calls": 0,
+          "earlier_non_target": 0,
+          "max_initial_db_bytes": 36864,
+          "new_non_target": 200,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 240
+        },
+        "max_distinct": {
+          "appended": 200,
+          "correct": 240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 110592,
+          "new_non_target": 164,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 240
+        },
+        "max_distinct_two": {
+          "appended": 1008,
+          "correct": 840,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 110592,
+          "new_non_target": 819,
+          "questions": 1240,
+          "refused": 400,
+          "scores": 1353
+        },
+        "recent": {
+          "appended": 200,
+          "correct": 240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 110592,
+          "new_non_target": 167,
+          "questions": 1240,
+          "refused": 1000,
+          "scores": 240
+        }
+      },
+      "long": {
+        "boundaries": 21920,
+        "correct": 160,
+        "successes": 29,
+        "trials": 160
+      },
+      "machine": {
+        "queries": 56,
+        "states": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "tests": [
+          []
+        ],
+        "transitions": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "machine_bytes": 74,
+      "missing": 3,
+      "offered": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "selected_port_bytes": 18,
+      "used_branches_cost": {
+        "calls": 31608,
+        "checks": 2313,
+        "tool_errors": 0,
+        "worlds": 16120
+      }
+    },
+    "d3": {
+      "archive_tests": {
+        "first": {
+          "appended": 2,
+          "correct": 29,
+          "questions": 29
+        },
+        "last": {
+          "questions": 29,
+          "refused": 29
+        },
+        "selected": {
+          "appended": 2,
+          "correct": 29,
+          "questions": 29
+        }
+      },
+      "calibration": {
+        "calls": 166,
+        "checks": 56,
+        "tool_errors": 0,
+        "worlds": 56
+      },
+      "chosen_indices": [
+        0,
+        3,
+        4
+      ],
+      "coverage": {
+        "disjoint": [
+          27,
+          31
+        ],
+        "fresh": [
+          31,
+          31
+        ],
+        "one_repeated": [
+          31,
+          31
+        ],
+        "star": [
+          27,
+          31
+        ],
+        "triangle": [
+          31,
+          31
+        ]
+      },
+      "cross_checks": {
+        "distinct_logged": 68,
+        "jobs": 40,
+        "menu_1": 13,
+        "menu_2": 26,
+        "menu_3": 1,
+        "pool_checks": 67,
+        "pool_correct": 67,
+        "singleton_grader_checks": 240
+      },
+      "generated": [
+        [
+          1,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          16,
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          24,
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "grader_cost": {
+        "calls": 22317,
+        "checks": 525,
+        "tool_errors": 0,
+        "worlds": 525
+      },
+      "heldout": {
+        "coverage": {
+          "appended": 2080,
+          "correct": 1240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6014,
+          "max_initial_db_bytes": 73728,
+          "new_non_target": 1811,
+          "questions": 1240,
+          "scores": 1240
+        },
+        "fresh": {
+          "appended": 2640,
+          "correct": 1240,
+          "earlier_calls": 0,
+          "earlier_non_target": 0,
+          "max_initial_db_bytes": 24576,
+          "new_non_target": 2186,
+          "questions": 1240,
+          "scores": 1240
+        },
+        "generated": {
+          "appended": 2080,
+          "correct": 1240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6386,
+          "max_initial_db_bytes": 73728,
+          "new_non_target": 1707,
+          "questions": 1240,
+          "scores": 1240
+        },
+        "max_distinct": {
+          "appended": 2080,
+          "correct": 1080,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 73728,
+          "new_non_target": 1757,
+          "questions": 1240,
+          "refused": 160,
+          "scores": 1080
+        },
+        "max_distinct_two": {
+          "appended": 2400,
+          "correct": 1240,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6200,
+          "max_initial_db_bytes": 73728,
+          "new_non_target": 2001,
+          "questions": 1240,
+          "scores": 1400
+        },
+        "recent": {
+          "appended": 1920,
+          "correct": 1080,
+          "earlier_calls": 7440,
+          "earlier_non_target": 6448,
+          "max_initial_db_bytes": 73728,
+          "new_non_target": 1563,
+          "questions": 1240,
+          "refused": 160,
+          "scores": 1080
+        }
+      },
+      "long": {
+        "boundaries": 21920,
+        "correct": 160,
+        "successes": 94,
+        "trials": 160
+      },
+      "machine": {
+        "queries": 56,
+        "states": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "tests": [
+          []
+        ],
+        "transitions": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "machine_bytes": 74,
+      "missing": null,
+      "offered": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "selected_port_bytes": 18,
+      "used_branches_cost": {
+        "calls": 50400,
+        "checks": 7280,
+        "tool_errors": 0,
+        "worlds": 19840
+      }
+    }
+  },
+  "incidence_bits": {
+    "3": {
+      "full_pair_stream": 5,
+      "port_permutation": 3
+    },
+    "5": {
+      "full_pair_stream": 17,
+      "port_permutation": 7
+    },
+    "7": {
+      "full_pair_stream": 31,
+      "port_permutation": 13
+    },
+    "9": {
+      "full_pair_stream": 47,
+      "port_permutation": 19
+    }
+  },
+  "triple_coverage": {
+    "27": 435,
+    "31": 20
+  }
+}
