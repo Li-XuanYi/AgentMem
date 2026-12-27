@@ -1,0 +1,66 @@
+{
+  "1": {
+    "difference_invariant": 1,
+    "exact_rank": 0,
+    "feasible_one": 1,
+    "impossible_one": 0,
+    "old_archive_sufficient": 1,
+    "total": 1
+  },
+  "2": {
+    "difference_invariant": 7,
+    "exact_rank": 0,
+    "feasible_one": 7,
+    "impossible_one": 120,
+    "old_archive_sufficient": 7,
+    "total": 127
+  },
+  "3": {
+    "difference_invariant": 0,
+    "exact_rank": 0,
+    "feasible_one": 18,
+    "impossible_one": 948,
+    "old_archive_sufficient": 0,
+    "total": 966
+  },
+  "4": {
+    "difference_invariant": 7,
+    "exact_rank": 7,
+    "feasible_one": 49,
+    "impossible_one": 1652,
+    "old_archive_sufficient": 0,
+    "total": 1701
+  },
+  "5": {
+    "difference_invariant": 0,
+    "exact_rank": 0,
+    "feasible_one": 74,
+    "impossible_one": 976,
+    "old_archive_sufficient": 0,
+    "total": 1050
+  },
+  "6": {
+    "difference_invariant": 0,
+    "exact_rank": 0,
+    "feasible_one": 48,
+    "impossible_one": 218,
+    "old_archive_sufficient": 0,
+    "total": 266
+  },
+  "7": {
+    "difference_invariant": 0,
+    "exact_rank": 0,
+    "feasible_one": 12,
+    "impossible_one": 16,
+    "old_archive_sufficient": 0,
+    "total": 28
+  },
+  "8": {
+    "difference_invariant": 1,
+    "exact_rank": 1,
+    "feasible_one": 1,
+    "impossible_one": 0,
+    "old_archive_sufficient": 0,
+    "total": 1
+  }
+}

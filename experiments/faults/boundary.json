@@ -1,0 +1,79 @@
+{
+  "ablation": {
+    "aliases": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "rank": 3,
+    "separated": 4,
+    "unrestricted_width_one_span": 16,
+    "with_joint": 4
+  },
+  "minimum": {
+    "decodable": 28,
+    "example": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+    ],
+    "full": 25,
+    "min_complete": 4,
+    "min_signature": 4,
+    "options": 301
+  },
+  "unbalanced": {
+    "assuming_uniform": [
+      1.75,
+      0.2512,
+      0.281,
+      0.195
+    ],
+    "estimated_mass": [
+      0.49907,
+      0.247,
+      0.1881,
+      0.06583
+    ],
+    "n": 120000,
+    "normalized": [
+      0.87664,
+      0.25425,
+      0.37347,
+      0.74051
+    ],
+    "pmf": [
+      0.5,
+      0.25,
+      0.1875,
+      0.0625
+    ],
+    "rates": [
+      0.875,
+      0.25,
+      0.375,
+      0.75
+    ],
+    "seed": 31400
+  }
+}

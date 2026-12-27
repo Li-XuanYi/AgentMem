@@ -1,0 +1,139 @@
+{
+  "checks": [
+    {
+      "count": 4,
+      "dual_ratio": 1.0,
+      "k": 1,
+      "second": 1.0,
+      "single": 1
+    },
+    {
+      "count": 15,
+      "dual_ratio": 1.0,
+      "k": 2,
+      "second": 3.0,
+      "single": 4
+    },
+    {
+      "count": 71,
+      "dual_ratio": 1.0,
+      "k": 3,
+      "second": 5.98142397,
+      "single": 9
+    },
+    {
+      "count": 355,
+      "dual_ratio": 1.0,
+      "k": 4,
+      "second": 9.94984831,
+      "single": 16
+    },
+    {
+      "count": 1783,
+      "dual_ratio": 1.0,
+      "k": 5,
+      "second": 14.91378279,
+      "single": 25
+    },
+    {
+      "count": 8939,
+      "dual_ratio": 1.0,
+      "k": 6,
+      "second": 20.87612879,
+      "single": 36
+    },
+    {
+      "count": 44751,
+      "dual_ratio": 1.0,
+      "k": 7,
+      "second": 27.83798417,
+      "single": 49
+    }
+  ],
+  "cost": {
+    "8": 35.79969,
+    "16": 135.49287,
+    "32": 526.879183,
+    "64": 2077.651807,
+    "128": 8251.197057,
+    "1024": 524760.830551
+  },
+  "simulated": [
+    {
+      "estimates": {
+        "last": [
+          0.223725,
+          9.0
+        ],
+        "prefix": [
+          0.60369,
+          5.986628
+        ],
+        "sample": [
+          0.603675,
+          9.0
+        ]
+      },
+      "jobs_per_arm": 80000,
+      "k": 3,
+      "missing": 0.4
+    },
+    {
+      "estimates": {
+        "last": [
+          0.1932,
+          64.0
+        ],
+        "prefix": [
+          0.589455,
+          35.620233
+        ],
+        "sample": [
+          0.5912,
+          64.0
+        ]
+      },
+      "jobs_per_arm": 80000,
+      "k": 8,
+      "missing": 0.4
+    },
+    {
+      "estimates": {
+        "last": [
+          0.06,
+          576.0
+        ],
+        "prefix": [
+          0.534618,
+          299.354822
+        ],
+        "sample": [
+          0.6216,
+          576.0
+        ]
+      },
+      "jobs_per_arm": 80000,
+      "k": 24,
+      "missing": 0.4
+    }
+  ],
+  "sqlite": {
+    "actions": 265015,
+    "coverage": 0.542355,
+    "expected": 0.6,
+    "fit_jobs": 1071,
+    "jobs": 10000,
+    "k": 6,
+    "observed_second": 20.906481,
+    "positions": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "predicted_second": 20.876129,
+    "seed": 31000
+  }
+}
