@@ -1,0 +1,29 @@
+{
+  "seed": 2026,
+  "training_jobs": 16000,
+  "audits_per_world": 16000,
+  "new_jobs_per_world": 16000,
+  "old_identical": true,
+  "new_identical": false,
+  "split_nodes": 1,
+  "outcomes": [
+    {
+      "world": 0,
+      "old_accuracy_lower95": 0.7965982932984629,
+      "next_accuracy": 0.9276875,
+      "next_se": 0.0059730300222319635,
+      "true_accuracy": 0.9166666666666666,
+      "one_crossing": 0.75,
+      "extra_source_bits": 3694
+    },
+    {
+      "world": 1,
+      "old_accuracy_lower95": 0.8018482932984629,
+      "next_accuracy": 0.83478125,
+      "next_se": 0.00635013355985741,
+      "true_accuracy": 0.8333333333333334,
+      "one_crossing": 0.75,
+      "extra_source_bits": 3610
+    }
+  ]
+}

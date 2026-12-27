@@ -1,0 +1,73 @@
+{
+  "enumerated": {
+    "cues": 3,
+    "all_paths": 26,
+    "budgets": [
+      {
+        "k": 0,
+        "refinements_exactly_k": 1,
+        "best_contrast_exactly_k": 1,
+        "best_gain_at_most_k": 0.13333333333333333
+      },
+      {
+        "k": 1,
+        "refinements_exactly_k": 5,
+        "best_contrast_exactly_k": 2,
+        "best_gain_at_most_k": 0.26666666666666666
+      },
+      {
+        "k": 2,
+        "refinements_exactly_k": 24,
+        "best_contrast_exactly_k": 3,
+        "best_gain_at_most_k": 0.4
+      }
+    ]
+  },
+  "path_lp": [
+    {
+      "cues": 2,
+      "paths": 8,
+      "transitions": 9,
+      "mrc_error": 0.225,
+      "cut_error": 0.225,
+      "gap": 0
+    },
+    {
+      "cues": 3,
+      "paths": 26,
+      "transitions": 17,
+      "mrc_error": 0.15982905982905976,
+      "cut_error": 0.15982905982905982,
+      "gap": 5.551115123125783e-17
+    },
+    {
+      "cues": 4,
+      "paths": 80,
+      "transitions": 25,
+      "mrc_error": 0.13125000000000006,
+      "cut_error": 0.13125,
+      "gap": 5.551115123125783e-17
+    },
+    {
+      "cues": 5,
+      "paths": 242,
+      "transitions": 33,
+      "mrc_error": 0.1149421487603306,
+      "cut_error": 0.11494214876033058,
+      "gap": 1.3877787807814457e-17
+    }
+  ],
+  "frontier": {
+    "cues": 5,
+    "all_paths": 242,
+    "split_vertices": 4,
+    "guaranteed_gain": 0.3850578512396694,
+    "exact_evaluable_gain_by_extra_state": [
+      0.0864,
+      0.1728,
+      0.2592,
+      0.3456,
+      0.432
+    ]
+  }
+}

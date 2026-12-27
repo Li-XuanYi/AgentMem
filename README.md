@@ -36,13 +36,18 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [State splitting](experiments/bridge/) | Three outcomes with two independent pair sources | Additional states that can identify a retired task's credit |
 | [Late queries](experiments/recode/) | A pending decision and later tool observations | A one-bit update that supports an entire class of future targets |
 | [Pending scores](experiments/settle/) | An interruptible older score and new delayed effects | A stochastic writer and a decoder that share one slot |
+| [One sampled update](experiments/witness/) | One old transition and a randomized terminal feedback bit per job | A memory rule, a retrospective risk bound and a test for missing observations |
 
 See the [equal-budget controls](experiments/join/MATCHED.md) and
 [one-bit sensitivity analysis](experiments/relay/BUDGET.md). These are
 finite controlled experiments. Simulated job counts, exact-moment runs
 and real database calls are distinguished in the study notes.
 
-For the latest experiments start with [the capacity theorem](experiments/settle/METHOD.md)
+The [latest study](experiments/witness/) distinguishes learning a useful rule
+from measuring its exact effect. It includes a two-cohort simulation and
+a byte-capped replay of order selection on public retail traces.
+
+For concurrent scores see [the capacity theorem](experiments/settle/METHOD.md)
 and [the SQLite example](experiments/settle/). A pending scalar score
 is preserved in expectation. Exact preservation of individual scores is
 a different resource requirement.
