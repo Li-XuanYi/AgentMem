@@ -1,0 +1,575 @@
+{
+  "initial": 178,
+  "totals": {
+    "random": {
+      "worst": 145,
+      "actual": 145,
+      "correct": 181,
+      "fixes": 3,
+      "breaks": 0
+    },
+    "first": {
+      "worst": 163,
+      "actual": 166,
+      "correct": 186,
+      "fixes": 8,
+      "breaks": 0
+    },
+    "balanced": {
+      "worst": 163,
+      "actual": 163,
+      "correct": 184,
+      "fixes": 6,
+      "breaks": 0
+    },
+    "guaranteed": {
+      "worst": 167,
+      "actual": 167,
+      "correct": 185,
+      "fixes": 7,
+      "breaks": 0
+    }
+  },
+  "rows": [
+    {
+      "seed": 200,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 7,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 9,
+          "worst": 6,
+          "actual": 6,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 201,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 12,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 9,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 5,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 5,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 5,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 202,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 10,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 3,
+          "worst": 9,
+          "actual": 9,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 203,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 14,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 14,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 204,
+      "info": {
+        "gates": 2,
+        "structures": 15,
+        "programs": 116,
+        "profiles": 14
+      },
+      "certain_before": 7,
+      "initial": 10,
+      "scores": {
+        "random": {
+          "index": 10,
+          "worst": 6,
+          "actual": 6,
+          "correct": 10,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 3,
+          "worst": 8,
+          "actual": 11,
+          "correct": 13,
+          "fixes": 3,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 11,
+          "worst": 8,
+          "actual": 8,
+          "correct": 11,
+          "fixes": 1,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 6,
+          "worst": 9,
+          "actual": 9,
+          "correct": 13,
+          "fixes": 3,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 205,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 10,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 3,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 1,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 206,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 15,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 3,
+          "worst": 14,
+          "actual": 14,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 8,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 207,
+      "info": {
+        "gates": 1,
+        "structures": 5,
+        "programs": 40,
+        "profiles": 4
+      },
+      "certain_before": 11,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 15,
+          "worst": 13,
+          "actual": 13,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 0,
+          "worst": 12,
+          "actual": 12,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 0,
+          "worst": 12,
+          "actual": 12,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 2,
+          "worst": 13,
+          "actual": 13,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 208,
+      "info": {
+        "gates": 1,
+        "structures": 8,
+        "programs": 72,
+        "profiles": 12
+      },
+      "certain_before": 9,
+      "initial": 14,
+      "scores": {
+        "random": {
+          "index": 9,
+          "worst": 10,
+          "actual": 10,
+          "correct": 14,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 0,
+          "worst": 9,
+          "actual": 9,
+          "correct": 15,
+          "fixes": 1,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 0,
+          "worst": 9,
+          "actual": 9,
+          "correct": 15,
+          "fixes": 1,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 8,
+          "worst": 11,
+          "actual": 11,
+          "correct": 14,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 209,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 14,
+      "initial": 14,
+      "scores": {
+        "random": {
+          "index": 15,
+          "worst": 13,
+          "actual": 13,
+          "correct": 14,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 3,
+          "worst": 15,
+          "actual": 15,
+          "correct": 15,
+          "fixes": 1,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 3,
+          "worst": 15,
+          "actual": 15,
+          "correct": 15,
+          "fixes": 1,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 3,
+          "worst": 15,
+          "actual": 15,
+          "correct": 15,
+          "fixes": 1,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 210,
+      "info": {
+        "gates": 2,
+        "structures": 5,
+        "programs": 36,
+        "profiles": 4
+      },
+      "certain_before": 11,
+      "initial": 12,
+      "scores": {
+        "random": {
+          "index": 6,
+          "worst": 14,
+          "actual": 14,
+          "correct": 15,
+          "fixes": 3,
+          "breaks": 0
+        },
+        "first": {
+          "index": 0,
+          "worst": 14,
+          "actual": 14,
+          "correct": 15,
+          "fixes": 3,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 0,
+          "worst": 14,
+          "actual": 14,
+          "correct": 15,
+          "fixes": 3,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 0,
+          "worst": 14,
+          "actual": 14,
+          "correct": 15,
+          "fixes": 3,
+          "breaks": 0
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "info": {
+        "gates": 1,
+        "structures": 1,
+        "programs": 8,
+        "profiles": 2
+      },
+      "certain_before": 8,
+      "initial": 16,
+      "scores": {
+        "random": {
+          "index": 12,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "first": {
+          "index": 4,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "balanced": {
+          "index": 4,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        },
+        "guaranteed": {
+          "index": 4,
+          "worst": 15,
+          "actual": 15,
+          "correct": 16,
+          "fixes": 0,
+          "breaks": 0
+        }
+      }
+    }
+  ]
+}

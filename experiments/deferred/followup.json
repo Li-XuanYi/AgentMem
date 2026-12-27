@@ -1,0 +1,1129 @@
+{
+  "total": {
+    "active": {
+      "odd": 608,
+      "even": 768,
+      "fixed": 96,
+      "broken": 0,
+      "calls": 17,
+      "invalid": 7,
+      "missing": 0,
+      "failures": 3,
+      "refit_failed": 0
+    },
+    "random": {
+      "odd": 576,
+      "even": 768,
+      "fixed": 64,
+      "broken": 0,
+      "calls": 19,
+      "invalid": 5,
+      "missing": 0,
+      "failures": 2,
+      "refit_failed": 0
+    },
+    "known_question": {
+      "odd": 768,
+      "even": 768,
+      "fixed": 256,
+      "broken": 0,
+      "calls": 24,
+      "invalid": 0,
+      "missing": 0,
+      "failures": 8,
+      "refit_failed": 0
+    },
+    "extra": {
+      "odd": 512,
+      "even": 768,
+      "fixed": 0,
+      "broken": 0,
+      "calls": 24,
+      "invalid": 0,
+      "missing": 0,
+      "failures": 0,
+      "refit_failed": 0
+    },
+    "initial": {
+      "odd": 512,
+      "even": 768,
+      "fixed": 0,
+      "broken": 0,
+      "calls": 0,
+      "invalid": 0,
+      "missing": 0,
+      "failures": 0,
+      "refit_failed": 0
+    }
+  },
+  "rows": [
+    {
+      "seed": 100,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 104,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 105,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 106,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 107,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 108,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 109,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 110,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 111,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 112,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 113,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 114,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 115,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 116,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 117,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 118,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 119,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 120,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 121,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "invalid": 1,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 122,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "invalid": 1,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 1,
+          "odd": 32,
+          "fixed": 32,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 0,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fitted": true,
+      "length": 1,
+      "results": {
+        "active": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "random": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "known_question": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "extra": {
+          "calls": 1,
+          "failures": 0,
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        },
+        "initial": {
+          "odd": 32,
+          "fixed": 0,
+          "broken": 0,
+          "even": 32
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+[
+  {
+    "seed": 27,
+    "jobs": 128,
+    "train_length": 1024,
+    "fresh_streams": 32,
+    "length": 8192,
+    "archive_max": 230,
+    "archive_total_train": 29440,
+    "suffix_length": 613,
+    "fit": {
+      "synthesis": true,
+      "one_bit": false,
+      "suffix": false,
+      "shuffle": false
+    },
+    "fallback": {
+      "0": 0,
+      "1": 0
+    },
+    "certificates": {
+      "rejected": 16,
+      "clauses": 526,
+      "excluded": 15392,
+      "different_trials": 19,
+      "first_core": 10
+    },
+    "scores": {
+      "synthesis": [
+        32,
+        32,
+        32
+      ],
+      "one_bit": [
+        16,
+        18,
+        10
+      ],
+      "suffix": [
+        16,
+        18,
+        10
+      ],
+      "shuffle": [
+        16,
+        14,
+        6
+      ],
+      "suffix_per_request": [
+        16,
+        18,
+        10
+      ],
+      "known_semantics": [
+        32,
+        32,
+        32
+      ],
+      "whole_stream": [
+        32,
+        32,
+        32
+      ]
+    },
+    "separate_window_fit": [
+      false,
+      false
+    ],
+    "learned": {
+      "gate": 16,
+      "rules": [
+        {
+          "reset": 3,
+          "value": 1,
+          "flip": 4
+        },
+        {
+          "reset": 0,
+          "value": 0,
+          "flip": 4
+        }
+      ]
+    }
+  },
+  {
+    "seed": 28,
+    "jobs": 128,
+    "train_length": 1024,
+    "fresh_streams": 32,
+    "length": 8192,
+    "archive_max": 230,
+    "archive_total_train": 29440,
+    "suffix_length": 613,
+    "fit": {
+      "synthesis": true,
+      "one_bit": false,
+      "suffix": false,
+      "shuffle": false
+    },
+    "fallback": {
+      "0": 0,
+      "1": 0
+    },
+    "certificates": {
+      "rejected": 8,
+      "clauses": 257,
+      "excluded": 7200,
+      "different_trials": 21,
+      "first_core": 8
+    },
+    "scores": {
+      "synthesis": [
+        32,
+        32,
+        32
+      ],
+      "one_bit": [
+        16,
+        17,
+        10
+      ],
+      "suffix": [
+        16,
+        17,
+        10
+      ],
+      "shuffle": [
+        16,
+        15,
+        6
+      ],
+      "suffix_per_request": [
+        16,
+        17,
+        10
+      ],
+      "known_semantics": [
+        32,
+        32,
+        32
+      ],
+      "whole_stream": [
+        32,
+        32,
+        32
+      ]
+    },
+    "separate_window_fit": [
+      false,
+      false
+    ],
+    "learned": {
+      "gate": 8,
+      "rules": [
+        {
+          "reset": 20,
+          "value": 16,
+          "flip": 2
+        },
+        {
+          "reset": 0,
+          "value": 0,
+          "flip": 2
+        }
+      ]
+    }
+  },
+  {
+    "seed": 29,
+    "jobs": 128,
+    "train_length": 1024,
+    "fresh_streams": 32,
+    "length": 8192,
+    "archive_max": 230,
+    "archive_total_train": 29440,
+    "suffix_length": 613,
+    "fit": {
+      "synthesis": true,
+      "one_bit": false,
+      "suffix": false,
+      "shuffle": false
+    },
+    "fallback": {
+      "0": 1,
+      "1": 0
+    },
+    "certificates": {
+      "rejected": 8,
+      "clauses": 250,
+      "excluded": 7200,
+      "different_trials": 21,
+      "first_core": 8
+    },
+    "scores": {
+      "synthesis": [
+        32,
+        32,
+        32
+      ],
+      "one_bit": [
+        16,
+        18,
+        11
+      ],
+      "suffix": [
+        16,
+        18,
+        11
+      ],
+      "shuffle": [
+        16,
+        14,
+        5
+      ],
+      "suffix_per_request": [
+        16,
+        18,
+        11
+      ],
+      "known_semantics": [
+        32,
+        32,
+        32
+      ],
+      "whole_stream": [
+        32,
+        32,
+        32
+      ]
+    },
+    "separate_window_fit": [
+      false,
+      false
+    ],
+    "learned": {
+      "gate": 8,
+      "rules": [
+        {
+          "reset": 6,
+          "value": 4,
+          "flip": 1
+        },
+        {
+          "reset": 0,
+          "value": 0,
+          "flip": 758
+        }
+      ]
+    }
+  }
+]

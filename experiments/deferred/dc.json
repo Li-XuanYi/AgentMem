@@ -1,0 +1,2097 @@
+{
+  "by_domain": {
+    "carousel": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 230843,
+        "feedback_bits": 100,
+        "groups": 45,
+        "kept_events": 48600,
+        "successes": 11,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 16,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 8,
+          "train": 84
+        },
+        {
+          "holdout": 19,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 8,
+          "train": 81
+        },
+        {
+          "holdout": 19,
+          "models": {
+            "blind": {
+              "dense_bytes": 475,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2363,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "fixed": {
+              "dense_bytes": 2363,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2363,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 9,
+          "train": 81
+        },
+        {
+          "holdout": 26,
+          "models": {
+            "blind": {
+              "dense_bytes": 427,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2123,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2123,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2123,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2123,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 9,
+          "train": 74
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            }
+          },
+          "successes": 10,
+          "train": 80
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 47,
+          "broken": 0,
+          "deferred_breaks": 17,
+          "deferred_fixes": 19,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 49,
+          "broken": 17,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 19,
+          "pairs": 0
+        },
+        "fixed": {
+          "arms": 48,
+          "broken": 18,
+          "deferred_breaks": 15,
+          "deferred_fixes": 16,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 19,
+          "pairs": 1
+        },
+        "shuffle": {
+          "arms": 53,
+          "broken": 20,
+          "deferred_breaks": 23,
+          "deferred_fixes": 19,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 26,
+          "pairs": 1
+        },
+        "window": {
+          "arms": 54,
+          "broken": 17,
+          "deferred_breaks": 30,
+          "deferred_fixes": 25,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 3,
+          "fixed": 24,
+          "pairs": 3
+        }
+      }
+    },
+    "deskflow": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 243359,
+        "feedback_bits": 100,
+        "groups": 43,
+        "kept_events": 48600,
+        "successes": 15,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 315,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1563,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 1563,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1563,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 1563,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            }
+          },
+          "successes": 13,
+          "train": 79
+        },
+        {
+          "holdout": 17,
+          "models": {
+            "blind": {
+              "dense_bytes": 347,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1723,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 718
+            },
+            "fixed": {
+              "dense_bytes": 1723,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1723,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 1723,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 12,
+          "train": 83
+        },
+        {
+          "holdout": 23,
+          "models": {
+            "blind": {
+              "dense_bytes": 315,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1563,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 1563,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1563,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 718
+            },
+            "window": {
+              "dense_bytes": 1563,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            }
+          },
+          "successes": 10,
+          "train": 77
+        },
+        {
+          "holdout": 19,
+          "models": {
+            "blind": {
+              "dense_bytes": 347,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1723,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 1723,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1723,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 1723,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 13,
+          "train": 81
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 331,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1643,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "fixed": {
+              "dense_bytes": 1643,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1643,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 1643,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 12,
+          "train": 80
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 82,
+          "broken": 0,
+          "deferred_breaks": 17,
+          "deferred_fixes": 8,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 73,
+          "broken": 17,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 8,
+          "pairs": 0
+        },
+        "fixed": {
+          "arms": 73,
+          "broken": 15,
+          "deferred_breaks": 9,
+          "deferred_fixes": 9,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 6,
+          "pairs": 0
+        },
+        "shuffle": {
+          "arms": 72,
+          "broken": 16,
+          "deferred_breaks": 17,
+          "deferred_fixes": 18,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 6,
+          "pairs": 0
+        },
+        "window": {
+          "arms": 65,
+          "broken": 19,
+          "deferred_breaks": 10,
+          "deferred_fixes": 18,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 2,
+          "fixed": 2,
+          "pairs": 2
+        }
+      }
+    },
+    "gatefold": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 299209,
+        "feedback_bits": 100,
+        "groups": 47,
+        "kept_events": 48600,
+        "successes": 11,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 17,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 10,
+          "train": 83
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 475,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 10,
+          "train": 80
+        },
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 5,
+          "train": 79
+        },
+        {
+          "holdout": 16,
+          "models": {
+            "blind": {
+              "dense_bytes": 523,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2603,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2603,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2603,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2603,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 9,
+          "train": 84
+        },
+        {
+          "holdout": 26,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 10,
+          "train": 74
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 50,
+          "broken": 0,
+          "deferred_breaks": 26,
+          "deferred_fixes": 24,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 48,
+          "broken": 26,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 24,
+          "pairs": 0
+        },
+        "fixed": {
+          "arms": 51,
+          "broken": 19,
+          "deferred_breaks": 17,
+          "deferred_fixes": 14,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 20,
+          "pairs": 1
+        },
+        "shuffle": {
+          "arms": 43,
+          "broken": 20,
+          "deferred_breaks": 27,
+          "deferred_fixes": 32,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 3,
+          "fixed": 13,
+          "pairs": 3
+        },
+        "window": {
+          "arms": 58,
+          "broken": 14,
+          "deferred_breaks": 25,
+          "deferred_fixes": 15,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 22,
+          "pairs": 0
+        }
+      }
+    },
+    "northwind": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 275377,
+        "feedback_bits": 100,
+        "groups": 49,
+        "kept_events": 48600,
+        "successes": 15,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 18,
+          "models": {
+            "blind": {
+              "dense_bytes": 475,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2363,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 11,
+          "train": 82
+        },
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 427,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2123,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2123,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2123,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2123,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 12,
+          "train": 79
+        },
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 443,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2203,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "fixed": {
+              "dense_bytes": 2203,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2203,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2203,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 12,
+          "train": 79
+        },
+        {
+          "holdout": 22,
+          "models": {
+            "blind": {
+              "dense_bytes": 475,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            }
+          },
+          "successes": 10,
+          "train": 78
+        },
+        {
+          "holdout": 18,
+          "models": {
+            "blind": {
+              "dense_bytes": 475,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2363,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2363,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2363,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2363,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 15,
+          "train": 82
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 36,
+          "broken": 0,
+          "deferred_breaks": 18,
+          "deferred_fixes": 16,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 34,
+          "broken": 18,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 16,
+          "pairs": 0
+        },
+        "fixed": {
+          "arms": 43,
+          "broken": 12,
+          "deferred_breaks": 28,
+          "deferred_fixes": 19,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 19,
+          "pairs": 0
+        },
+        "shuffle": {
+          "arms": 38,
+          "broken": 16,
+          "deferred_breaks": 22,
+          "deferred_fixes": 18,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 18,
+          "pairs": 1
+        },
+        "window": {
+          "arms": 47,
+          "broken": 9,
+          "deferred_breaks": 27,
+          "deferred_fixes": 14,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 20,
+          "pairs": 0
+        }
+      }
+    },
+    "pocketflow": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 210503,
+        "feedback_bits": 100,
+        "groups": 45,
+        "kept_events": 48600,
+        "successes": 9,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 24,
+          "models": {
+            "blind": {
+              "dense_bytes": 347,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 9,
+          "train": 76
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 331,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1643,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "fixed": {
+              "dense_bytes": 1643,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1643,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 1643,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            }
+          },
+          "successes": 6,
+          "train": 80
+        },
+        {
+          "holdout": 22,
+          "models": {
+            "blind": {
+              "dense_bytes": 363,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1803,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 1803,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1803,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1803,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 6,
+          "train": 78
+        },
+        {
+          "holdout": 16,
+          "models": {
+            "blind": {
+              "dense_bytes": 331,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1643,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 718
+            },
+            "fixed": {
+              "dense_bytes": 1643,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1643,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1643,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 7,
+          "train": 84
+        },
+        {
+          "holdout": 18,
+          "models": {
+            "blind": {
+              "dense_bytes": 347,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 1723,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1723,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 1723,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 8,
+          "train": 82
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 79,
+          "broken": 0,
+          "deferred_breaks": 20,
+          "deferred_fixes": 15,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 74,
+          "broken": 20,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 15,
+          "pairs": 3
+        },
+        "fixed": {
+          "arms": 78,
+          "broken": 16,
+          "deferred_breaks": 10,
+          "deferred_fixes": 6,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 15,
+          "pairs": 4
+        },
+        "shuffle": {
+          "arms": 72,
+          "broken": 20,
+          "deferred_breaks": 14,
+          "deferred_fixes": 16,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 1,
+          "fixed": 13,
+          "pairs": 1
+        },
+        "window": {
+          "arms": 76,
+          "broken": 24,
+          "deferred_breaks": 26,
+          "deferred_fixes": 24,
+          "deferred_gains_pair": 2,
+          "deferred_loses_pair": 3,
+          "fixed": 21,
+          "pairs": 4
+        }
+      }
+    },
+    "railplan": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 328769,
+        "feedback_bits": 100,
+        "groups": 44,
+        "kept_events": 48600,
+        "successes": 8,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 19,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 6,
+          "train": 81
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 459,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2283,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 718
+            },
+            "fixed": {
+              "dense_bytes": 2283,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2283,
+              "multi_letter": 1,
+              "rules": 4,
+              "tests": 718
+            },
+            "window": {
+              "dense_bytes": 2283,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 7,
+          "train": 80
+        },
+        {
+          "holdout": 23,
+          "models": {
+            "blind": {
+              "dense_bytes": 507,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2523,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2523,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2523,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2523,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 6,
+          "train": 77
+        },
+        {
+          "holdout": 22,
+          "models": {
+            "blind": {
+              "dense_bytes": 491,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2443,
+              "multi_letter": 2,
+              "rules": 4,
+              "tests": 808
+            },
+            "window": {
+              "dense_bytes": 2443,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 6,
+          "train": 78
+        },
+        {
+          "holdout": 16,
+          "models": {
+            "blind": {
+              "dense_bytes": 523,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2603,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2603,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2603,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2603,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            }
+          },
+          "successes": 7,
+          "train": 84
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 59,
+          "broken": 0,
+          "deferred_breaks": 18,
+          "deferred_fixes": 8,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 49,
+          "broken": 18,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 8,
+          "pairs": 0
+        },
+        "fixed": {
+          "arms": 47,
+          "broken": 15,
+          "deferred_breaks": 13,
+          "deferred_fixes": 15,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 3,
+          "pairs": 0
+        },
+        "shuffle": {
+          "arms": 45,
+          "broken": 22,
+          "deferred_breaks": 12,
+          "deferred_fixes": 16,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 1,
+          "fixed": 8,
+          "pairs": 1
+        },
+        "window": {
+          "arms": 47,
+          "broken": 25,
+          "deferred_breaks": 16,
+          "deferred_fixes": 18,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 13,
+          "pairs": 0
+        }
+      }
+    },
+    "retaildesk": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 31807,
+        "feedback_bits": 100,
+        "groups": 44,
+        "kept_events": 31750,
+        "successes": 6,
+        "truncated": 6
+      },
+      "folds": [
+        {
+          "holdout": 18,
+          "models": {
+            "blind": {
+              "dense_bytes": 411,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 411,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "fixed": {
+              "dense_bytes": 411,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "shuffle": {
+              "dense_bytes": 411,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "window": {
+              "dense_bytes": 411,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            }
+          },
+          "successes": 5,
+          "train": 82
+        },
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 395,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 5,
+          "train": 79
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 379,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1883,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 1883,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1883,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1883,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 4,
+          "train": 80
+        },
+        {
+          "holdout": 20,
+          "models": {
+            "blind": {
+              "dense_bytes": 395,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 1963,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 4,
+          "train": 80
+        },
+        {
+          "holdout": 21,
+          "models": {
+            "blind": {
+              "dense_bytes": 427,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2123,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "fixed": {
+              "dense_bytes": 2123,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2123,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            },
+            "window": {
+              "dense_bytes": 2123,
+              "multi_letter": 0,
+              "rules": 4,
+              "tests": 628
+            }
+          },
+          "successes": 6,
+          "train": 79
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 52,
+          "broken": 0,
+          "deferred_breaks": 11,
+          "deferred_fixes": 17,
+          "deferred_gains_pair": 2,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 58,
+          "broken": 11,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 17,
+          "pairs": 2
+        },
+        "fixed": {
+          "arms": 58,
+          "broken": 11,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 17,
+          "pairs": 2
+        },
+        "shuffle": {
+          "arms": 55,
+          "broken": 13,
+          "deferred_breaks": 8,
+          "deferred_fixes": 11,
+          "deferred_gains_pair": 1,
+          "deferred_loses_pair": 0,
+          "fixed": 16,
+          "pairs": 1
+        },
+        "window": {
+          "arms": 58,
+          "broken": 11,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 17,
+          "pairs": 2
+        }
+      }
+    },
+    "tabletop": {
+      "cost": {
+        "arms": 200,
+        "bytes_per_method": 30600,
+        "events": 215935,
+        "feedback_bits": 100,
+        "groups": 46,
+        "kept_events": 48600,
+        "successes": 15,
+        "truncated": 200
+      },
+      "folds": [
+        {
+          "holdout": 22,
+          "models": {
+            "blind": {
+              "dense_bytes": 603,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 3003,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 3003,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 3003,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 3003,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 11,
+          "train": 78
+        },
+        {
+          "holdout": 13,
+          "models": {
+            "blind": {
+              "dense_bytes": 587,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2923,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2923,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2923,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2923,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 13,
+          "train": 87
+        },
+        {
+          "holdout": 25,
+          "models": {
+            "blind": {
+              "dense_bytes": 555,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2763,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "fixed": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "window": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 10,
+          "train": 75
+        },
+        {
+          "holdout": 16,
+          "models": {
+            "blind": {
+              "dense_bytes": 635,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 3163,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 3163,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 3163,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 3163,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 15,
+          "train": 84
+        },
+        {
+          "holdout": 24,
+          "models": {
+            "blind": {
+              "dense_bytes": 555,
+              "multi_letter": 0,
+              "rules": 0,
+              "tests": 0
+            },
+            "deferred": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "fixed": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            },
+            "shuffle": {
+              "dense_bytes": 2763,
+              "multi_letter": 3,
+              "rules": 4,
+              "tests": 898
+            },
+            "window": {
+              "dense_bytes": 2763,
+              "multi_letter": 4,
+              "rules": 4,
+              "tests": 988
+            }
+          },
+          "successes": 11,
+          "train": 76
+        }
+      ],
+      "metrics": {
+        "blind": {
+          "arms": 34,
+          "broken": 0,
+          "deferred_breaks": 22,
+          "deferred_fixes": 22,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 0,
+          "fixed": 0,
+          "pairs": 0
+        },
+        "deferred": {
+          "arms": 34,
+          "broken": 22,
+          "deferred_breaks": 0,
+          "deferred_fixes": 0,
+          "deferred_gains_pair": 0,
+          "deferred_loses_pair": 0,
+          "fixed": 22,
+          "pairs": 3
+        },
+        "fixed": {
+          "arms": 35,
+          "broken": 19,
+          "deferred_breaks": 23,
+          "deferred_fixes": 22,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 0,
+          "fixed": 20,
+          "pairs": 0
+        },
+        "shuffle": {
+          "arms": 31,
+          "broken": 21,
+          "deferred_breaks": 16,
+          "deferred_fixes": 19,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 0,
+          "fixed": 18,
+          "pairs": 0
+        },
+        "window": {
+          "arms": 36,
+          "broken": 18,
+          "deferred_breaks": 25,
+          "deferred_fixes": 23,
+          "deferred_gains_pair": 3,
+          "deferred_loses_pair": 1,
+          "fixed": 20,
+          "pairs": 1
+        }
+      }
+    }
+  },
+  "cost": {
+    "arms": 1600,
+    "bytes_per_method": 244800,
+    "events": 1835802,
+    "feedback_bits": 800,
+    "groups": 363,
+    "kept_events": 371950,
+    "successes": 90,
+    "truncated": 1406
+  },
+  "files": {
+    "carousel_mem.jsonl": "db4ce0e698beba95acee88ec7149feaf660459259b9913acaab5cafcb61ed5a4",
+    "carousel_pairs.jsonl": "4dbc44148ba030586507f515115415fad7581b8cab6a6be831724b1c3f3ec8b3",
+    "deskflow_mem.jsonl": "81ee94e5cad3f4ab8620d9ec30f7ec67cef93f46919960abbf5695f8b50775c6",
+    "deskflow_pairs.jsonl": "300360022b61a91634796e8b599f8c5a0aca45154fe287caff19cca211df9251",
+    "gatefold_mem.jsonl": "8e84bb08b9a00797b5b34241f488019d2164ea991cac55f6bff88326f2e5d253",
+    "gatefold_pairs.jsonl": "39835bee727b97154a58b741ee05e3fba1e7074a767e3056926d0cfa5895ab05",
+    "northwind_mem.jsonl": "b65b4156c624cfdc2f2492883f0ed9a0532f5ee90a29bc9d75d19e37981ae800",
+    "northwind_pairs.jsonl": "5ac4740bfc14b67d7e968b09afbdd5bd93146d83487f9c3c515c1784d6164804",
+    "pocketflow_mem.jsonl": "98646ff475466a4c1cd100a169324aee05b7065f5f39a431532415a5ebfa42b8",
+    "pocketflow_pairs.jsonl": "2914d98bf46e0cb8add342bedf02103bce62136ff5c742b6cdaa2424fe5fc4df",
+    "railplan_mem.jsonl": "36d2324037aca547a2eb2a87451ec99112f68005cba21dd9a724615f9143fc9a",
+    "railplan_pairs.jsonl": "0b8df299b1fa471b8b34c9eb2f460a73a417895c39a5f34f40003dc9b3cc6f1a",
+    "retaildesk_mem.jsonl": "8ef9db7d267d1100ec2ab8d08b738afd7a0e448f0431376e889588d1907ec5d5",
+    "retaildesk_pairs.jsonl": "ed3ca3dd587184a2b20ac2f7d4c8b8fed1a09500d805320f78cff1b8fea82c85",
+    "tabletop_mem.jsonl": "20e8b2b73eb8dfe0e45226dcb47dad1e3c6f627bb6f38e5e034b5309e7ba61cc",
+    "tabletop_pairs.jsonl": "3420864ea7c3925c5e58579cd1cba14db67862145d55a09e9b04fc4b4c94aafa"
+  },
+  "record_bytes": 153,
+  "ridge": 2.0,
+  "rounds": 4,
+  "seed": 271828,
+  "total": {
+    "blind": {
+      "arms": 439,
+      "broken": 0,
+      "deferred_breaks": 149,
+      "deferred_fixes": 129,
+      "deferred_gains_pair": 8,
+      "deferred_loses_pair": 0,
+      "fixed": 0,
+      "pairs": 0
+    },
+    "deferred": {
+      "arms": 419,
+      "broken": 149,
+      "deferred_breaks": 0,
+      "deferred_fixes": 0,
+      "deferred_gains_pair": 0,
+      "deferred_loses_pair": 0,
+      "fixed": 129,
+      "pairs": 8
+    },
+    "fixed": {
+      "arms": 433,
+      "broken": 125,
+      "deferred_breaks": 115,
+      "deferred_fixes": 101,
+      "deferred_gains_pair": 3,
+      "deferred_loses_pair": 3,
+      "fixed": 119,
+      "pairs": 8
+    },
+    "shuffle": {
+      "arms": 409,
+      "broken": 148,
+      "deferred_breaks": 139,
+      "deferred_fixes": 149,
+      "deferred_gains_pair": 7,
+      "deferred_loses_pair": 7,
+      "fixed": 118,
+      "pairs": 8
+    },
+    "window": {
+      "arms": 441,
+      "broken": 137,
+      "deferred_breaks": 159,
+      "deferred_fixes": 137,
+      "deferred_gains_pair": 5,
+      "deferred_loses_pair": 9,
+      "fixed": 139,
+      "pairs": 12
+    }
+  },
+  "window_letters": 243
+}

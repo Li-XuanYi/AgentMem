@@ -1,0 +1,74 @@
+{
+  "active": {
+    "test_count": 2,
+    "word": [
+      0
+    ],
+    "request": 1,
+    "action": 0,
+    "feedback": 0,
+    "open_after": 2,
+    "correct": 16
+  },
+  "seed": 29,
+  "length": 8193,
+  "request": 1,
+  "before": {
+    "0": [
+      8,
+      {
+        "reset": 6,
+        "value": 4,
+        "flip": 1
+      },
+      {
+        "reset": 0,
+        "value": 0,
+        "flip": 1
+      }
+    ],
+    "1": [
+      8,
+      {
+        "reset": 6,
+        "value": 4,
+        "flip": 1
+      },
+      {
+        "reset": 0,
+        "value": 0,
+        "flip": 758
+      }
+    ]
+  },
+  "reward": 0,
+  "after": {
+    "1": [
+      8,
+      {
+        "reset": 6,
+        "value": 4,
+        "flip": 1
+      },
+      {
+        "reset": 0,
+        "value": 0,
+        "flip": 1
+      }
+    ]
+  },
+  "rejected": {
+    "0": {
+      "rejected": 32,
+      "clauses": 1447,
+      "excluded": 31776,
+      "different_trials": 23,
+      "first_core": 8
+    }
+  },
+  "evaluation_count": 15,
+  "correct_on_remaining": [
+    0,
+    15
+  ]
+}
