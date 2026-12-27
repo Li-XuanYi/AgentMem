@@ -39,6 +39,10 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [One sampled update](experiments/witness/) | One old transition and a randomized terminal feedback bit per job | A memory rule, a retrospective risk bound and a test for missing observations |
 | [When to switch](experiments/switches/) | Signed terminal return averages from active trials | An event-triggered controller and a test of the reward gained by its switches |
 | [Relations between pending jobs](experiments/relational/) | Terminal comparisons on selected pairs, or plan outcomes in a separate retail sandbox | A relation, its update rules and a test for when to query again |
+| [Evidence from failed pairs](experiments/rescue/) | One attempted binary plan per logged pair and optional fresh tests | A register program, a chain of evidence for each read and a check after refinement |
+
+The [order-level replication](experiments/relational/ORDERWISE.md) tests
+whether protecting a whole task can still harm individual orders.
 
 See the [equal-budget controls](experiments/join/MATCHED.md) and
 [one-bit sensitivity analysis](experiments/relay/BUDGET.md). These are

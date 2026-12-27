@@ -1,0 +1,423 @@
+{
+  "retail": {
+    "training": {
+      "examples": {
+        "1": {
+          "calls": 32,
+          "negatives": 24,
+          "curve": [
+            {
+              "depth": 1,
+              "nodes": 7,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 5
+            },
+            {
+              "depth": 2,
+              "nodes": 7,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 5
+            },
+            {
+              "depth": 3,
+              "nodes": 8,
+              "conflicts": 0,
+              "forced": 8,
+              "longest": 4,
+              "programs": 32
+            }
+          ],
+          "finest": 8,
+          "forced": 8,
+          "archive_bytes": 352
+        },
+        "8": {
+          "calls": 32,
+          "negatives": 21,
+          "curve": [
+            {
+              "depth": 1,
+              "nodes": 7,
+              "conflicts": 0,
+              "forced": 7,
+              "longest": 3,
+              "programs": 11
+            }
+          ],
+          "finest": 8,
+          "forced": 7,
+          "archive_bytes": 337
+        }
+      },
+      "totals": {
+        "first_consistent": {
+          "seeds": 12,
+          "logged": 384,
+          "failed_only": 270,
+          "peak_archive": 357,
+          "issued": 3,
+          "n": 192,
+          "strict": 164,
+          "lost": 12,
+          "rescued": 128,
+          "masked": 16,
+          "exposures": 32,
+          "refused": 9
+        },
+        "no_probes": {
+          "seeds": 12,
+          "logged": 384,
+          "failed_only": 270,
+          "peak_archive": 357,
+          "issued": 2,
+          "n": 128,
+          "strict": 128,
+          "lost": 0,
+          "rescued": 96,
+          "masked": 0,
+          "exposures": 0,
+          "refused": 10
+        },
+        "direct": {
+          "refuted": 3,
+          "positives": 3,
+          "seeds": 12,
+          "logged": 384,
+          "failed_only": 270,
+          "peak_archive": 357,
+          "issued": 12,
+          "n": 768,
+          "strict": 768,
+          "lost": 0,
+          "rescued": 576,
+          "masked": 0,
+          "exposures": 0,
+          "trials": 14,
+          "screened": 309
+        },
+        "balanced": {
+          "refuted": 3,
+          "positives": 7,
+          "seeds": 12,
+          "logged": 384,
+          "failed_only": 270,
+          "peak_archive": 357,
+          "issued": 12,
+          "n": 768,
+          "strict": 768,
+          "lost": 0,
+          "rescued": 576,
+          "masked": 0,
+          "exposures": 0,
+          "trials": 15,
+          "screened": 112
+        },
+        "joint": {
+          "refuted": 3,
+          "positives": 4,
+          "seeds": 12,
+          "logged": 384,
+          "failed_only": 270,
+          "peak_archive": 357,
+          "issued": 12,
+          "n": 768,
+          "strict": 768,
+          "lost": 0,
+          "rescued": 576,
+          "masked": 0,
+          "exposures": 0,
+          "trials": 12,
+          "screened": 252
+        }
+      }
+    },
+    "long": {
+      "program_bytes": 23,
+      "registers_including_root": 3,
+      "live_bytes_including_roots": 50,
+      "min_events": 4104,
+      "rules": [
+        [
+          [
+            [
+              38,
+              1,
+              -1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            [
+              38,
+              1,
+              0
+            ],
+            [
+              52,
+              0,
+              1
+            ],
+            [
+              93,
+              0,
+              -1
+            ]
+          ],
+          0
+        ]
+      ],
+      "normal": {
+        "n": 64,
+        "strict": 64,
+        "lost": 0,
+        "rescued": 48,
+        "masked": 0,
+        "exposures": 0
+      },
+      "no_change": {
+        "n": 64,
+        "strict": 16,
+        "lost": 0,
+        "rescued": 0,
+        "masked": 0,
+        "exposures": 0
+      },
+      "ablate": [
+        {
+          "n": 64,
+          "strict": 16,
+          "lost": 0,
+          "rescued": 0,
+          "masked": 0,
+          "exposures": 0
+        },
+        {
+          "n": 64,
+          "strict": 36,
+          "lost": 12,
+          "rescued": 32,
+          "masked": 16,
+          "exposures": 32
+        }
+      ],
+      "missing_callbacks": {
+        "n": 64,
+        "strict": 36,
+        "lost": 12,
+        "rescued": 32,
+        "masked": 16,
+        "exposures": 32
+      },
+      "missing_profiles_best": 36
+    }
+  },
+  "sqlite": {
+    "training": {
+      "examples": {
+        "1": {
+          "calls": 36,
+          "negatives": 29,
+          "curve": [
+            {
+              "depth": 1,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 2,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 3,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 4,
+              "nodes": 4,
+              "conflicts": 0,
+              "forced": 4,
+              "longest": 2,
+              "programs": 87
+            }
+          ],
+          "finest": 4,
+          "forced": 4,
+          "archive_bytes": 333
+        },
+        "8": {
+          "calls": 36,
+          "negatives": 25,
+          "curve": [
+            {
+              "depth": 1,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 2,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 3,
+              "nodes": 3,
+              "conflicts": 3,
+              "forced": 0,
+              "longest": 3
+            },
+            {
+              "depth": 4,
+              "nodes": 4,
+              "conflicts": 0,
+              "forced": 4,
+              "longest": 2,
+              "programs": 84
+            }
+          ],
+          "finest": 4,
+          "forced": 4,
+          "archive_bytes": 313
+        }
+      },
+      "totals": {
+        "first_consistent": {
+          "seeds": 12,
+          "logged": 432,
+          "failed_only": 329,
+          "peak_archive": 343,
+          "issued": 12,
+          "n": 192,
+          "strict": 192,
+          "lost": 0,
+          "rescued": 180,
+          "masked": 0,
+          "exposures": 0
+        },
+        "no_probes": {
+          "seeds": 12,
+          "logged": 432,
+          "failed_only": 329,
+          "peak_archive": 343,
+          "issued": 12,
+          "n": 192,
+          "strict": 192,
+          "lost": 0,
+          "rescued": 180,
+          "masked": 0,
+          "exposures": 0
+        }
+      }
+    },
+    "long": {
+      "program_bytes": 33,
+      "registers_including_root": 4,
+      "live_bytes_including_roots": 198,
+      "min_events": 4129,
+      "rules": [
+        [
+          [
+            [
+              8,
+              0,
+              -1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            [
+              11,
+              0,
+              1
+            ],
+            [
+              34,
+              1,
+              0
+            ],
+            [
+              12,
+              0,
+              1
+            ],
+            [
+              29,
+              0,
+              -1
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            [
+              60,
+              0,
+              -1
+            ]
+          ],
+          0
+        ]
+      ],
+      "normal": {
+        "n": 24,
+        "strict": 24,
+        "lost": 0,
+        "rescued": 24,
+        "masked": 0,
+        "exposures": 0
+      },
+      "no_change": {
+        "n": 24,
+        "strict": 0,
+        "lost": 0,
+        "rescued": 0,
+        "masked": 0,
+        "exposures": 0
+      },
+      "ablate": [
+        {
+          "n": 24,
+          "strict": 3,
+          "lost": 0,
+          "rescued": 3,
+          "masked": 0,
+          "exposures": 0
+        },
+        {
+          "n": 24,
+          "strict": 8,
+          "lost": 0,
+          "rescued": 8,
+          "masked": 16,
+          "exposures": 20
+        },
+        {
+          "n": 24,
+          "strict": 2,
+          "lost": 0,
+          "rescued": 2,
+          "masked": 22,
+          "exposures": 43
+        }
+      ]
+    }
+  }
+}
