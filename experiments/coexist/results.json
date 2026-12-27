@@ -1,0 +1,123 @@
+{
+  "jobs": 384,
+  "seeds": 120,
+  "inputs": 22,
+  "edges": 69,
+  "audit": {
+    "programs": 7,
+    "old": 3864,
+    "rewrites": 3864,
+    "distinct_partial_maps": 101,
+    "open_reads": 1176,
+    "advances": 2523752,
+    "feasible": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "fully_mutable": [
+    []
+  ],
+  "product_and_early_read_exact": 0.5,
+  "average": {
+    "selected": 0.6988889,
+    "orientation_removed": 0.4955556,
+    "rotate": 0.6333333,
+    "pick_both": 0.9833333,
+    "observations": 256.1416667,
+    "endpoint_policy": 0.6983333,
+    "certified": 0.6622222,
+    "false_certificate": 0,
+    "certified_nonzero": 1.4333333,
+    "first_available": 0.6333333,
+    "random_sign": 0.5111111,
+    "oracle": 0.7
+  },
+  "paired": {
+    "first_available": {
+      "mean": 0.0655556,
+      "se": 0.0050508,
+      "losses": 1
+    },
+    "rotate": {
+      "mean": 0.0655556,
+      "se": 0.0007824,
+      "losses": 0
+    },
+    "endpoint_policy": {
+      "mean": 0.0005556,
+      "se": 0.0009649,
+      "losses": 1
+    },
+    "certified": {
+      "mean": 0.0366667,
+      "se": 0.0030403,
+      "losses": 0
+    },
+    "oracle": {
+      "mean": -0.0011111,
+      "se": 0.0007824,
+      "losses": 2
+    }
+  },
+  "overlap_check": [
+    [],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ]
+}

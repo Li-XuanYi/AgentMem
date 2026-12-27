@@ -50,6 +50,8 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Memory v0](experiments/nexttask/) | One randomized outcome per pair of attempts | A streaming test for an earlier event and a check of which outcomes it changes. The pilot found no clear gain. |
 | [Which evidence should survive compression?](experiments/grounding/) | Paired argument changes and a skipped-call control on retail logs | A compiler for evidence withdrawal tests. It preserved the tests, but the learned edits caused more failures than repairs. |
 | [What is known when memory is written?](experiments/rebirth/) | New programs installed after writes, with a shared budget for testing evidence | A storage bound and an audit of future decision opportunities across eight DC-Bench domains. A recent window with persistent variables remained stronger. |
+| [Two returns, four continuations](experiments/fourway/) | Actual retail tool responses after a controlled argument error | A fixed ledger and normal lookup each solve all four continuations. The original identical-call failure condition was unavailable. |
+| [Which distinctions can be tested together?](experiments/coexist/) | One terminal bit after a late comparison and updates to a concurrent task | Exact constraints on learnable distinctions in a finite model. A fixed reference flag wins on both score and single-job deployment size. |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.
