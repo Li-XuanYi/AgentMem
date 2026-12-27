@@ -1,0 +1,58 @@
+{
+  "python": "3.14.0",
+  "exhaustive": {
+    "starting_states": 9,
+    "transitions": 63,
+    "query_checks_including_starts": 288
+  },
+  "streams": {
+    "count": 256,
+    "length": 1024,
+    "seed": 29001,
+    "set_cookie_events": 262144,
+    "query_checks": 1024,
+    "simulator_mismatches": 0
+  },
+  "empirical": {
+    "ledger_4bit": {
+      "correct_queries": 1024,
+      "all_correct_streams": 256,
+      "query_accuracy": 1.0,
+      "all_correct_rate": 1.0
+    },
+    "replay_4bit": {
+      "correct_queries": 818,
+      "all_correct_streams": 118,
+      "query_accuracy": 0.798828125,
+      "all_correct_rate": 0.4609375
+    },
+    "bayes_4bit": {
+      "correct_queries": 816,
+      "all_correct_streams": 120,
+      "query_accuracy": 0.796875,
+      "all_correct_rate": 0.46875
+    },
+    "replay_8bit": {
+      "correct_queries": 911,
+      "all_correct_streams": 175,
+      "query_accuracy": 0.8896484375,
+      "all_correct_rate": 0.68359375
+    },
+    "bayes_8bit": {
+      "correct_queries": 909,
+      "all_correct_streams": 174,
+      "query_accuracy": 0.8876953125,
+      "all_correct_rate": 0.6796875
+    }
+  },
+  "uniform_bayes_optima": {
+    "4bit": {
+      "query_accuracy": 0.7777777777777778,
+      "all_correct_rate": 0.4126984126984127
+    },
+    "8bit": {
+      "query_accuracy": 0.873015873015873,
+      "all_correct_rate": 0.6439909297052154
+    }
+  }
+}

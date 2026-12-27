@@ -1,0 +1,250 @@
+[
+  {
+    "calibration": [
+      34,
+      48
+    ],
+    "correct": 256,
+    "dense_bits": {
+      "joint": 368,
+      "original": 208,
+      "separate": 416
+    },
+    "diagnostic_jobs": 2048,
+    "example": {
+      "continuation": [
+        0
+      ],
+      "first": [],
+      "query": 1,
+      "second": [
+        0,
+        0
+      ]
+    },
+    "failed": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "fiber_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "joint": 16,
+    "kept_bits": {
+      "joint": 4,
+      "original": 3,
+      "separate": 6
+    },
+    "length": 2048,
+    "new_states": 8,
+    "obstruct": [
+      0,
+      2,
+      5,
+      6
+    ],
+    "old_states": 8,
+    "seed": 29900,
+    "streams": 256,
+    "training": [
+      5372,
+      26772
+    ],
+    "transitions": 128
+  },
+  {
+    "calibration": [
+      51,
+      75
+    ],
+    "correct": 256,
+    "dense_bits": {
+      "joint": 368,
+      "original": 208,
+      "separate": 416
+    },
+    "diagnostic_jobs": 2048,
+    "example": {
+      "continuation": [
+        0
+      ],
+      "first": [],
+      "query": 0,
+      "second": [
+        0,
+        0
+      ]
+    },
+    "failed": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "fiber_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "joint": 16,
+    "kept_bits": {
+      "joint": 4,
+      "original": 3,
+      "separate": 6
+    },
+    "length": 2048,
+    "new_states": 8,
+    "obstruct": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "old_states": 8,
+    "seed": 29901,
+    "streams": 256,
+    "training": [
+      8564,
+      26930
+    ],
+    "transitions": 128
+  },
+  {
+    "calibration": [
+      33,
+      66
+    ],
+    "correct": 256,
+    "dense_bits": {
+      "joint": 368,
+      "original": 208,
+      "separate": 416
+    },
+    "diagnostic_jobs": 2048,
+    "example": {
+      "continuation": [
+        1
+      ],
+      "first": [],
+      "query": 0,
+      "second": [
+        1,
+        1
+      ]
+    },
+    "failed": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "fiber_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "joint": 16,
+    "kept_bits": {
+      "joint": 4,
+      "original": 3,
+      "separate": 6
+    },
+    "length": 2048,
+    "new_states": 8,
+    "obstruct": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "old_states": 8,
+    "seed": 29902,
+    "streams": 256,
+    "training": [
+      4524,
+      25992
+    ],
+    "transitions": 128
+  },
+  {
+    "calibration": [
+      58,
+      34
+    ],
+    "correct": 256,
+    "dense_bits": {
+      "joint": 368,
+      "original": 208,
+      "separate": 416
+    },
+    "diagnostic_jobs": 2048,
+    "example": {
+      "continuation": [
+        0
+      ],
+      "first": [],
+      "query": 0,
+      "second": [
+        0,
+        0
+      ]
+    },
+    "failed": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "fiber_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "joint": 16,
+    "kept_bits": {
+      "joint": 4,
+      "original": 3,
+      "separate": 6
+    },
+    "length": 2048,
+    "new_states": 8,
+    "obstruct": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "old_states": 8,
+    "seed": 29903,
+    "streams": 256,
+    "training": [
+      6822,
+      16862
+    ],
+    "transitions": 128
+  }
+]

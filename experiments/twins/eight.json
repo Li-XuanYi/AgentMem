@@ -1,0 +1,933 @@
+[
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            4,
+            5,
+            2,
+            3,
+            7,
+            6
+          ],
+          "resulting_size": 2,
+          "second": [
+            7,
+            6,
+            4,
+            5,
+            2,
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "first": [
+            3,
+            2,
+            1,
+            0,
+            6,
+            7,
+            4,
+            5
+          ],
+          "resulting_size": 8,
+          "second": [
+            3,
+            5,
+            7,
+            0,
+            6,
+            1,
+            4,
+            2
+          ]
+        }
+      ],
+      "inferred": 5,
+      "limit": 258,
+      "negative": 102,
+      "origins": [
+        3,
+        4
+      ],
+      "pool": 32865,
+      "structural": 682
+    },
+    "calibration": 34,
+    "calibration_events": 4352,
+    "correct": true,
+    "events": 694204,
+    "identity": 4,
+    "name": "dihedral",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29900,
+    "states": 8,
+    "tasks": 5372,
+    "trials": {
+      "2": 1456,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            2,
+            3,
+            0,
+            1,
+            7,
+            6,
+            5,
+            4
+          ],
+          "resulting_size": 2,
+          "second": [
+            5,
+            3,
+            6,
+            1,
+            7,
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "first": [
+            3,
+            5,
+            7,
+            0,
+            6,
+            1,
+            4,
+            2
+          ],
+          "resulting_size": 8,
+          "second": [
+            3,
+            2,
+            1,
+            0,
+            6,
+            7,
+            4,
+            5
+          ]
+        }
+      ],
+      "inferred": 5,
+      "limit": 258,
+      "negative": 443,
+      "origins": [
+        3,
+        4
+      ],
+      "pool": 32865,
+      "structural": 512
+    },
+    "calibration": 51,
+    "calibration_events": 6528,
+    "correct": true,
+    "events": 1109222,
+    "identity": 3,
+    "name": "dihedral",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29901,
+    "states": 8,
+    "tasks": 8564,
+    "trials": {
+      "2": 3052,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2,
+            6,
+            7,
+            4,
+            5
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            5,
+            7,
+            6,
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "first": [
+            2,
+            5,
+            0,
+            4,
+            3,
+            1,
+            7,
+            6
+          ],
+          "resulting_size": 8,
+          "second": [
+            2,
+            3,
+            0,
+            1,
+            5,
+            4,
+            7,
+            6
+          ]
+        }
+      ],
+      "inferred": 5,
+      "limit": 258,
+      "negative": 29,
+      "origins": [
+        0,
+        6
+      ],
+      "pool": 32865,
+      "structural": 498
+    },
+    "calibration": 33,
+    "calibration_events": 4224,
+    "correct": true,
+    "events": 584040,
+    "identity": 0,
+    "name": "dihedral",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29902,
+    "states": 8,
+    "tasks": 4524,
+    "trials": {
+      "2": 1032,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            5,
+            4,
+            3,
+            2,
+            7,
+            6
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            7,
+            4,
+            3,
+            6,
+            5,
+            2
+          ]
+        },
+        {
+          "first": [
+            3,
+            4,
+            7,
+            0,
+            1,
+            6,
+            5,
+            2
+          ],
+          "resulting_size": 4,
+          "second": [
+            3,
+            4,
+            5,
+            0,
+            1,
+            2,
+            7,
+            6
+          ]
+        },
+        {
+          "first": [
+            5,
+            6,
+            3,
+            2,
+            7,
+            0,
+            1,
+            4
+          ],
+          "resulting_size": 8,
+          "second": [
+            7,
+            6,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 4,
+      "limit": 258,
+      "negative": 173,
+      "origins": [
+        1,
+        3
+      ],
+      "pool": 32865,
+      "structural": 1573
+    },
+    "calibration": 58,
+    "calibration_events": 7424,
+    "correct": true,
+    "events": 882468,
+    "identity": 1,
+    "name": "dihedral",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29903,
+    "states": 8,
+    "tasks": 6822,
+    "trials": {
+      "2": 2181,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            6,
+            7,
+            5,
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "resulting_size": 2,
+          "second": [
+            6,
+            7,
+            5,
+            4,
+            3,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "first": [
+            1,
+            6,
+            4,
+            2,
+            5,
+            3,
+            7,
+            0
+          ],
+          "resulting_size": 4,
+          "second": [
+            1,
+            6,
+            3,
+            5,
+            2,
+            4,
+            7,
+            0
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            6,
+            7,
+            1,
+            0,
+            5,
+            4
+          ],
+          "resulting_size": 8,
+          "second": [
+            2,
+            4,
+            6,
+            1,
+            7,
+            0,
+            5,
+            3
+          ]
+        }
+      ],
+      "inferred": 4,
+      "limit": 258,
+      "negative": 2264,
+      "origins": [
+        3,
+        4
+      ],
+      "pool": 32865,
+      "structural": 2225
+    },
+    "calibration": 50,
+    "calibration_events": 6400,
+    "correct": true,
+    "events": 3424132,
+    "identity": 4,
+    "name": "quaternion",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29900,
+    "states": 8,
+    "tasks": 26370,
+    "trials": {
+      "2": 11955,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            6,
+            7,
+            5,
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "resulting_size": 2,
+          "second": [
+            6,
+            7,
+            5,
+            4,
+            3,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "first": [
+            1,
+            6,
+            4,
+            2,
+            5,
+            3,
+            7,
+            0
+          ],
+          "resulting_size": 4,
+          "second": [
+            1,
+            6,
+            3,
+            5,
+            2,
+            4,
+            7,
+            0
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            6,
+            7,
+            1,
+            0,
+            5,
+            4
+          ],
+          "resulting_size": 8,
+          "second": [
+            2,
+            4,
+            6,
+            1,
+            7,
+            0,
+            5,
+            3
+          ]
+        }
+      ],
+      "inferred": 4,
+      "limit": 258,
+      "negative": 2264,
+      "origins": [
+        3,
+        4
+      ],
+      "pool": 32865,
+      "structural": 2225
+    },
+    "calibration": 46,
+    "calibration_events": 5888,
+    "correct": true,
+    "events": 3542758,
+    "identity": 3,
+    "name": "quaternion",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29901,
+    "states": 8,
+    "tasks": 27282,
+    "trials": {
+      "2": 12411,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            6,
+            4,
+            7,
+            5,
+            1,
+            3,
+            0,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            6,
+            4,
+            7,
+            5,
+            1,
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "first": [
+            1,
+            6,
+            5,
+            2,
+            0,
+            7,
+            4,
+            3
+          ],
+          "resulting_size": 4,
+          "second": [
+            4,
+            0,
+            5,
+            2,
+            6,
+            7,
+            1,
+            3
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            6,
+            4,
+            5,
+            1,
+            7,
+            0
+          ],
+          "resulting_size": 8,
+          "second": [
+            7,
+            3,
+            0,
+            4,
+            5,
+            1,
+            2,
+            6
+          ]
+        }
+      ],
+      "inferred": 4,
+      "limit": 258,
+      "negative": 2120,
+      "origins": [
+        0,
+        6
+      ],
+      "pool": 32865,
+      "structural": 2333
+    },
+    "calibration": 54,
+    "calibration_events": 6912,
+    "correct": true,
+    "events": 3304758,
+    "identity": 0,
+    "name": "quaternion",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29902,
+    "states": 8,
+    "tasks": 25454,
+    "trials": {
+      "2": 11497,
+      "3": 820
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            4,
+            3,
+            6,
+            1,
+            0,
+            7,
+            2,
+            5
+          ],
+          "resulting_size": 2,
+          "second": [
+            4,
+            3,
+            6,
+            1,
+            0,
+            7,
+            2,
+            5
+          ]
+        },
+        {
+          "first": [
+            1,
+            4,
+            5,
+            0,
+            3,
+            6,
+            7,
+            2
+          ],
+          "resulting_size": 4,
+          "second": [
+            3,
+            0,
+            5,
+            4,
+            1,
+            6,
+            7,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            7,
+            4,
+            5,
+            6,
+            1,
+            0,
+            3
+          ],
+          "resulting_size": 8,
+          "second": [
+            2,
+            5,
+            4,
+            7,
+            6,
+            3,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 4,
+      "limit": 258,
+      "negative": 1285,
+      "origins": [
+        1,
+        3
+      ],
+      "pool": 32865,
+      "structural": 4107
+    },
+    "calibration": 41,
+    "calibration_events": 5248,
+    "correct": true,
+    "events": 2265006,
+    "identity": 1,
+    "name": "quaternion",
+    "raw": true,
+    "reachable_pairs": 8,
+    "seed": 29903,
+    "states": 8,
+    "tasks": 17456,
+    "trials": {
+      "2": 7498,
+      "3": 820
+    }
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "changes": [
+    {
+      "failed": [],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 608,
+      "shift": 0,
+      "triple_hits": 31,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 608,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 608,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 604,
+      "shift": 0,
+      "triple_hits": 31,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 604,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 604,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 606,
+      "shift": 0,
+      "triple_hits": 19,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 606,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 9,
+      "setup_jobs": 606,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 606,
+      "shift": 0,
+      "triple_hits": 28,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 606,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 14,
+      "setup_jobs": 606,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 11,
+      "setup_jobs": 608,
+      "shift": 0,
+      "triple_hits": 28,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 11,
+      "setup_jobs": 608,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 11,
+      "setup_jobs": 608,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        0,
+        0
+      ],
+      "setup_calibration": 21,
+      "setup_jobs": 606,
+      "shift": 0,
+      "triple_hits": 28,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 21,
+      "setup_jobs": 606,
+      "shift": 1,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    },
+    {
+      "failed": [],
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "pair_jobs": 768,
+      "readout_conflicts": [
+        3,
+        0
+      ],
+      "setup_calibration": 21,
+      "setup_jobs": 606,
+      "shift": 2,
+      "triple_hits": 0,
+      "triple_jobs": 768
+    }
+  ],
+  "costs": [
+    {
+      "calibration": 11,
+      "closure": 1164,
+      "direct": 1196,
+      "name": "cycle",
+      "pool": 4,
+      "seed": 29900
+    },
+    {
+      "calibration": 11,
+      "closure": 1122,
+      "direct": 1154,
+      "name": "cycle",
+      "pool": 4,
+      "seed": 29901
+    },
+    {
+      "calibration": 15,
+      "closure": 1130,
+      "direct": 1162,
+      "name": "cycle",
+      "pool": 4,
+      "seed": 29902
+    },
+    {
+      "calibration": 11,
+      "closure": 1128,
+      "direct": 1160,
+      "name": "cycle",
+      "pool": 4,
+      "seed": 29903
+    },
+    {
+      "calibration": 18,
+      "closure": 1554,
+      "direct": 1724,
+      "name": "four",
+      "pool": 21,
+      "seed": 29900
+    },
+    {
+      "calibration": 21,
+      "closure": 1614,
+      "direct": 1686,
+      "name": "four",
+      "pool": 21,
+      "seed": 29901
+    },
+    {
+      "calibration": 25,
+      "closure": 1596,
+      "direct": 1718,
+      "name": "four",
+      "pool": 21,
+      "seed": 29902
+    },
+    {
+      "calibration": 18,
+      "closure": 1606,
+      "direct": 1730,
+      "name": "four",
+      "pool": 21,
+      "seed": 29903
+    },
+    {
+      "calibration": 34,
+      "closure": 1574,
+      "direct": 1664,
+      "name": "square",
+      "pool": 21,
+      "seed": 29900
+    },
+    {
+      "calibration": 12,
+      "closure": 1582,
+      "direct": 1682,
+      "name": "square",
+      "pool": 21,
+      "seed": 29901
+    },
+    {
+      "calibration": 14,
+      "closure": 1546,
+      "direct": 1652,
+      "name": "square",
+      "pool": 21,
+      "seed": 29902
+    },
+    {
+      "calibration": 17,
+      "closure": 1528,
+      "direct": 1616,
+      "name": "square",
+      "pool": 21,
+      "seed": 29903
+    },
+    {
+      "calibration": 36,
+      "closure": 1134,
+      "direct": 2368,
+      "name": "permutations",
+      "pool": 505,
+      "seed": 29900
+    },
+    {
+      "calibration": 31,
+      "closure": 962,
+      "direct": 2794,
+      "name": "permutations",
+      "pool": 505,
+      "seed": 29901
+    },
+    {
+      "calibration": 36,
+      "closure": 760,
+      "direct": 3190,
+      "name": "permutations",
+      "pool": 505,
+      "seed": 29902
+    },
+    {
+      "calibration": 52,
+      "closure": 688,
+      "direct": 2904,
+      "name": "permutations",
+      "pool": 505,
+      "seed": 29903
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "arcs": 30,
+  "example": {
+    "C0": {
+      "after": [
+        [
+          "read",
+          "delivered",
+          6000
+        ]
+      ],
+      "already_satisfied": false,
+      "authorized": "f4cfa3f2",
+      "before": [],
+      "sealed": "7f07223d"
+    },
+    "C1": {
+      "after": [
+        [
+          "refund",
+          1639,
+          true
+        ]
+      ],
+      "already_satisfied": false,
+      "authorized": "7fed0b36",
+      "before": [],
+      "sealed": "de39fdb4"
+    },
+    "C2": {
+      "after": [
+        [
+          "refund",
+          1639,
+          true
+        ]
+      ],
+      "already_satisfied": false,
+      "authorized": "fa9b12f0",
+      "before": [],
+      "sealed": "9738ad67"
+    },
+    "C3": {
+      "after": [
+        [
+          "refund",
+          1639,
+          true
+        ]
+      ],
+      "already_satisfied": false,
+      "authorized": "761725a9",
+      "before": [],
+      "sealed": "3c94e027"
+    },
+    "C4": {
+      "after": [
+        [
+          "refund",
+          1639,
+          true
+        ]
+      ],
+      "already_satisfied": false,
+      "authorized": "a8cced73",
+      "before": [],
+      "sealed": "310d23c3"
+    },
+    "C5": {
+      "after": [
+        [
+          "read",
+          "refunded",
+          6000
+        ]
+      ],
+      "already_satisfied": true,
+      "authorized": "6935591e",
+      "before": [
+        [
+          "refund",
+          1639,
+          true
+        ]
+      ],
+      "sealed": "d46fc88e"
+    }
+  },
+  "totals": {
+    "cases": 60,
+    "only_status_changes": 60,
+    "price_is_latest": 0,
+    "queries": 180,
+    "same_after_payment": 60,
+    "sandbox_payments": 120,
+    "worlds": 180
+  }
+}

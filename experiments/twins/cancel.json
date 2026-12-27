@@ -1,0 +1,1398 @@
+[
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 0,
+      "limit": 6,
+      "negative": 0,
+      "origins": [
+        0,
+        1
+      ],
+      "pool": 1,
+      "structural": 0
+    },
+    "calibration": 6,
+    "calibration_events": 768,
+    "correct": true,
+    "events": 142840,
+    "identity": 0,
+    "name": "binary",
+    "raw": true,
+    "reachable_pairs": 2,
+    "seed": 29900,
+    "states": 2,
+    "tasks": 1108,
+    "trials": {
+      "2": 346,
+      "4": 104
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 0,
+      "limit": 6,
+      "negative": 0,
+      "origins": [
+        0,
+        1
+      ],
+      "pool": 1,
+      "structural": 0
+    },
+    "calibration": 11,
+    "calibration_events": 1408,
+    "correct": true,
+    "events": 146452,
+    "identity": 0,
+    "name": "binary",
+    "raw": true,
+    "reachable_pairs": 2,
+    "seed": 29901,
+    "states": 2,
+    "tasks": 1136,
+    "trials": {
+      "2": 360,
+      "4": 104
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 0,
+      "limit": 6,
+      "negative": 0,
+      "origins": [
+        0,
+        1
+      ],
+      "pool": 1,
+      "structural": 0
+    },
+    "calibration": 9,
+    "calibration_events": 1152,
+    "correct": true,
+    "events": 145420,
+    "identity": 1,
+    "name": "binary",
+    "raw": true,
+    "reachable_pairs": 2,
+    "seed": 29902,
+    "states": 2,
+    "tasks": 1128,
+    "trials": {
+      "2": 356,
+      "4": 104
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 0,
+      "limit": 6,
+      "negative": 0,
+      "origins": [
+        0,
+        1
+      ],
+      "pool": 1,
+      "structural": 0
+    },
+    "calibration": 4,
+    "calibration_events": 512,
+    "correct": true,
+    "events": 144130,
+    "identity": 1,
+    "name": "binary",
+    "raw": true,
+    "reachable_pairs": 2,
+    "seed": 29903,
+    "states": 2,
+    "tasks": 1118,
+    "trials": {
+      "2": 351,
+      "4": 104
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            2,
+            0
+          ],
+          "resulting_size": 3,
+          "second": [
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 16,
+      "negative": 1,
+      "origins": [
+        0,
+        1,
+        2
+      ],
+      "pool": 4,
+      "structural": 0
+    },
+    "calibration": 11,
+    "calibration_events": 1408,
+    "correct": true,
+    "events": 150004,
+    "identity": 0,
+    "name": "cycle",
+    "raw": true,
+    "reachable_pairs": 3,
+    "seed": 29900,
+    "states": 3,
+    "tasks": 1164,
+    "trials": {
+      "2": 303,
+      "3": 186
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            2,
+            0
+          ],
+          "resulting_size": 3,
+          "second": [
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 16,
+      "negative": 1,
+      "origins": [
+        0,
+        1,
+        2
+      ],
+      "pool": 4,
+      "structural": 0
+    },
+    "calibration": 11,
+    "calibration_events": 1408,
+    "correct": true,
+    "events": 144586,
+    "identity": 1,
+    "name": "cycle",
+    "raw": true,
+    "reachable_pairs": 3,
+    "seed": 29901,
+    "states": 3,
+    "tasks": 1122,
+    "trials": {
+      "2": 282,
+      "3": 186
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            2,
+            0
+          ],
+          "resulting_size": 3,
+          "second": [
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 16,
+      "negative": 1,
+      "origins": [
+        0,
+        1,
+        2
+      ],
+      "pool": 4,
+      "structural": 0
+    },
+    "calibration": 15,
+    "calibration_events": 1920,
+    "correct": true,
+    "events": 145620,
+    "identity": 2,
+    "name": "cycle",
+    "raw": true,
+    "reachable_pairs": 3,
+    "seed": 29902,
+    "states": 3,
+    "tasks": 1130,
+    "trials": {
+      "2": 286,
+      "3": 186
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            2,
+            0
+          ],
+          "resulting_size": 3,
+          "second": [
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 16,
+      "negative": 1,
+      "origins": [
+        0,
+        1,
+        2
+      ],
+      "pool": 4,
+      "structural": 0
+    },
+    "calibration": 11,
+    "calibration_events": 1408,
+    "correct": true,
+    "events": 145362,
+    "identity": 0,
+    "name": "cycle",
+    "raw": true,
+    "reachable_pairs": 3,
+    "seed": 29903,
+    "states": 3,
+    "tasks": 1128,
+    "trials": {
+      "2": 285,
+      "3": 186
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            3,
+            5,
+            4,
+            0,
+            2,
+            1
+          ],
+          "resulting_size": 2,
+          "second": [
+            3,
+            4,
+            5,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "first": [
+            4,
+            3,
+            5,
+            1,
+            0,
+            2
+          ],
+          "resulting_size": 6,
+          "second": [
+            4,
+            5,
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 3,
+      "limit": 108,
+      "negative": 59,
+      "origins": [
+        0
+      ],
+      "pool": 505,
+      "structural": 15
+    },
+    "calibration": 36,
+    "calibration_events": 4608,
+    "correct": true,
+    "events": 147184,
+    "identity": 0,
+    "name": "permutations",
+    "raw": true,
+    "reachable_pairs": 6,
+    "seed": 29900,
+    "states": 6,
+    "tasks": 1134,
+    "trials": {
+      "2": 567
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            2,
+            5,
+            0,
+            4,
+            3,
+            1
+          ],
+          "resulting_size": 2,
+          "second": [
+            2,
+            4,
+            0,
+            5,
+            1,
+            3
+          ]
+        },
+        {
+          "first": [
+            4,
+            2,
+            1,
+            5,
+            0,
+            3
+          ],
+          "resulting_size": 6,
+          "second": [
+            5,
+            2,
+            1,
+            4,
+            3,
+            0
+          ]
+        }
+      ],
+      "inferred": 3,
+      "limit": 108,
+      "negative": 38,
+      "origins": [
+        2
+      ],
+      "pool": 505,
+      "structural": 30
+    },
+    "calibration": 31,
+    "calibration_events": 3968,
+    "correct": true,
+    "events": 124800,
+    "identity": 2,
+    "name": "permutations",
+    "raw": true,
+    "reachable_pairs": 6,
+    "seed": 29901,
+    "states": 6,
+    "tasks": 962,
+    "trials": {
+      "2": 481
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2,
+            5,
+            4
+          ],
+          "resulting_size": 2,
+          "second": [
+            3,
+            2,
+            1,
+            0,
+            5,
+            4
+          ]
+        },
+        {
+          "first": [
+            3,
+            5,
+            4,
+            0,
+            2,
+            1
+          ],
+          "resulting_size": 6,
+          "second": [
+            4,
+            5,
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 3,
+      "limit": 108,
+      "negative": 7,
+      "origins": [
+        5
+      ],
+      "pool": 505,
+      "structural": 53
+    },
+    "calibration": 36,
+    "calibration_events": 4608,
+    "correct": true,
+    "events": 98536,
+    "identity": 5,
+    "name": "permutations",
+    "raw": true,
+    "reachable_pairs": 6,
+    "seed": 29902,
+    "states": 6,
+    "tasks": 760,
+    "trials": {
+      "2": 380
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2,
+            5,
+            4
+          ],
+          "resulting_size": 2,
+          "second": [
+            2,
+            3,
+            0,
+            1,
+            5,
+            4
+          ]
+        },
+        {
+          "first": [
+            2,
+            4,
+            0,
+            5,
+            1,
+            3
+          ],
+          "resulting_size": 6,
+          "second": [
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      ],
+      "inferred": 3,
+      "limit": 108,
+      "negative": 4,
+      "origins": [
+        4
+      ],
+      "pool": 505,
+      "structural": 29
+    },
+    "calibration": 52,
+    "calibration_events": 6656,
+    "correct": true,
+    "events": 89218,
+    "identity": 4,
+    "name": "permutations",
+    "raw": true,
+    "reachable_pairs": 6,
+    "seed": 29903,
+    "states": 6,
+    "tasks": 688,
+    "trials": {
+      "2": 344
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "resulting_size": 4,
+          "second": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 3,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 12
+    },
+    "calibration": 18,
+    "calibration_events": 2304,
+    "correct": true,
+    "events": 200156,
+    "identity": 1,
+    "name": "four",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29900,
+    "states": 4,
+    "tasks": 1554,
+    "trials": {
+      "2": 93,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "resulting_size": 2,
+          "second": [
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "first": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "resulting_size": 4,
+          "second": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 9,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 2
+    },
+    "calibration": 21,
+    "calibration_events": 2688,
+    "correct": true,
+    "events": 207930,
+    "identity": 1,
+    "name": "four",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29901,
+    "states": 4,
+    "tasks": 1614,
+    "trials": {
+      "2": 123,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "resulting_size": 4,
+          "second": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 3,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 12
+    },
+    "calibration": 25,
+    "calibration_events": 3200,
+    "correct": true,
+    "events": 205618,
+    "identity": 0,
+    "name": "four",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29902,
+    "states": 4,
+    "tasks": 1596,
+    "trials": {
+      "2": 114,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "resulting_size": 4,
+          "second": [
+            3,
+            2,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 3,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 12
+    },
+    "calibration": 18,
+    "calibration_events": 2304,
+    "correct": true,
+    "events": 206898,
+    "identity": 1,
+    "name": "four",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29903,
+    "states": 4,
+    "tasks": 1606,
+    "trials": {
+      "2": 119,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "resulting_size": 4,
+          "second": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 0,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 3
+    },
+    "calibration": 34,
+    "calibration_events": 4352,
+    "correct": true,
+    "events": 202730,
+    "identity": 1,
+    "name": "square",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29900,
+    "states": 4,
+    "tasks": 1574,
+    "trials": {
+      "2": 103,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "resulting_size": 4,
+          "second": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 0,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 3
+    },
+    "calibration": 12,
+    "calibration_events": 1536,
+    "correct": true,
+    "events": 203762,
+    "identity": 1,
+    "name": "square",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29901,
+    "states": 4,
+    "tasks": 1582,
+    "trials": {
+      "2": 107,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "resulting_size": 4,
+          "second": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 0,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 3
+    },
+    "calibration": 14,
+    "calibration_events": 1792,
+    "correct": true,
+    "events": 199118,
+    "identity": 0,
+    "name": "square",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29902,
+    "states": 4,
+    "tasks": 1546,
+    "trials": {
+      "2": 89,
+      "3": 456
+    }
+  },
+  {
+    "audit": {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "generators": [
+        {
+          "first": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "resulting_size": 2,
+          "second": [
+            1,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "first": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "resulting_size": 4,
+          "second": [
+            2,
+            3,
+            0,
+            1
+          ]
+        }
+      ],
+      "inferred": 1,
+      "limit": 35,
+      "negative": 0,
+      "origins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pool": 21,
+      "structural": 3
+    },
+    "calibration": 17,
+    "calibration_events": 2176,
+    "correct": true,
+    "events": 196796,
+    "identity": 1,
+    "name": "square",
+    "raw": true,
+    "reachable_pairs": 4,
+    "seed": 29903,
+    "states": 4,
+    "tasks": 1528,
+    "trials": {
+      "2": 80,
+      "3": 456
+    }
+  }
+]

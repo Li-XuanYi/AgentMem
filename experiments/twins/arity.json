@@ -1,0 +1,389 @@
+[
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 561216,
+    "extra_events": 2056,
+    "identified": 2,
+    "identity": 0,
+    "independent": 16,
+    "kind": "binary",
+    "raw": false,
+    "repetitions": 192,
+    "seed": 29500,
+    "tasks": 4352,
+    "trials": {
+      "2": 1792,
+      "4": 192
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 561216,
+    "extra_events": 4497,
+    "identified": 2,
+    "identity": 0,
+    "independent": 35,
+    "kind": "binary",
+    "raw": false,
+    "repetitions": 192,
+    "seed": 29501,
+    "tasks": 4352,
+    "trials": {
+      "2": 1792,
+      "4": 192
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 561216,
+    "extra_events": 1799,
+    "identified": 2,
+    "identity": 0,
+    "independent": 14,
+    "kind": "binary",
+    "raw": false,
+    "repetitions": 192,
+    "seed": 29502,
+    "tasks": 4352,
+    "trials": {
+      "2": 1792,
+      "4": 192
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 561216,
+    "extra_events": 2570,
+    "identified": 2,
+    "identity": 1,
+    "independent": 20,
+    "kind": "binary",
+    "raw": false,
+    "repetitions": 192,
+    "seed": 29503,
+    "tasks": 4352,
+    "trials": {
+      "2": 1792,
+      "4": 192
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 10404624,
+    "extra_events": 3212,
+    "identified": 3,
+    "identity": 2,
+    "independent": 25,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 2048,
+    "seed": 29500,
+    "tasks": 80280,
+    "trials": {
+      "2": 2304,
+      "3": 25224
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 10404624,
+    "extra_events": 7196,
+    "identified": 3,
+    "identity": 1,
+    "independent": 56,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 2048,
+    "seed": 29501,
+    "tasks": 80280,
+    "trials": {
+      "2": 2304,
+      "3": 25224
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 10404624,
+    "extra_events": 4112,
+    "identified": 3,
+    "identity": 0,
+    "independent": 32,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 2048,
+    "seed": 29502,
+    "tasks": 80280,
+    "trials": {
+      "2": 2304,
+      "3": 25224
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 10404624,
+    "extra_events": 6682,
+    "identified": 3,
+    "identity": 2,
+    "independent": 52,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 2048,
+    "seed": 29503,
+    "tasks": 80280,
+    "trials": {
+      "2": 2304,
+      "3": 25224
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 4872528,
+    "extra_events": 3212,
+    "identified": 3,
+    "identity": 2,
+    "independent": 25,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 648,
+    "seed": 29500,
+    "tasks": 37656,
+    "trials": {
+      "2": 2304,
+      "3": 648,
+      "4": 7776
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 4872528,
+    "extra_events": 7196,
+    "identified": 3,
+    "identity": 1,
+    "independent": 56,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 648,
+    "seed": 29501,
+    "tasks": 37656,
+    "trials": {
+      "2": 2304,
+      "3": 648,
+      "4": 7776
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 4872528,
+    "extra_events": 4112,
+    "identified": 3,
+    "identity": 0,
+    "independent": 32,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 648,
+    "seed": 29502,
+    "tasks": 37656,
+    "trials": {
+      "2": 2304,
+      "3": 648,
+      "4": 7776
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 4872528,
+    "extra_events": 6682,
+    "identified": 3,
+    "identity": 2,
+    "independent": 52,
+    "kind": "cycle",
+    "raw": false,
+    "repetitions": 648,
+    "seed": 29503,
+    "tasks": 37656,
+    "trials": {
+      "2": 2304,
+      "3": 648,
+      "4": 7776
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 1403391744,
+    "extra_events": 8609,
+    "identified": 6,
+    "identity": 5,
+    "independent": 67,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 24000,
+    "seed": 29500,
+    "tasks": 10823232,
+    "trials": {
+      "2": 3840,
+      "3": 3605184
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 1403391744,
+    "extra_events": 18761,
+    "identified": 6,
+    "identity": 1,
+    "independent": 146,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 24000,
+    "seed": 29501,
+    "tasks": 10823232,
+    "trials": {
+      "2": 3840,
+      "3": 3605184
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 1403391744,
+    "extra_events": 8095,
+    "identified": 6,
+    "identity": 0,
+    "independent": 63,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 24000,
+    "seed": 29502,
+    "tasks": 10823232,
+    "trials": {
+      "2": 3840,
+      "3": 3605184
+    }
+  },
+  {
+    "arms": 3,
+    "correct": true,
+    "events": 1403391744,
+    "extra_events": 8738,
+    "identified": 6,
+    "identity": 2,
+    "independent": 68,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 24000,
+    "seed": 29503,
+    "tasks": 10823232,
+    "trials": {
+      "2": 3840,
+      "3": 3605184
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 405788544,
+    "extra_events": 8609,
+    "identified": 6,
+    "identity": 5,
+    "independent": 67,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 5184,
+    "seed": 29500,
+    "tasks": 3133632,
+    "trials": {
+      "2": 3840,
+      "3": 5184,
+      "4": 777600
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 405788544,
+    "extra_events": 18761,
+    "identified": 6,
+    "identity": 1,
+    "independent": 146,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 5184,
+    "seed": 29501,
+    "tasks": 3133632,
+    "trials": {
+      "2": 3840,
+      "3": 5184,
+      "4": 777600
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 405788544,
+    "extra_events": 8095,
+    "identified": 6,
+    "identity": 0,
+    "independent": 63,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 5184,
+    "seed": 29502,
+    "tasks": 3133632,
+    "trials": {
+      "2": 3840,
+      "3": 5184,
+      "4": 777600
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 405788544,
+    "extra_events": 8738,
+    "identified": 6,
+    "identity": 2,
+    "independent": 68,
+    "kind": "permutations",
+    "raw": false,
+    "repetitions": 5184,
+    "seed": 29503,
+    "tasks": 3133632,
+    "trials": {
+      "2": 3840,
+      "3": 5184,
+      "4": 777600
+    }
+  },
+  {
+    "arms": 4,
+    "correct": true,
+    "events": 4872528,
+    "extra_events": 3212,
+    "identified": 3,
+    "identity": 2,
+    "independent": 25,
+    "kind": "cycle",
+    "raw": true,
+    "repetitions": 648,
+    "seed": 29500,
+    "tasks": 37656,
+    "trials": {
+      "2": 2304,
+      "3": 648,
+      "4": 7776
+    }
+  }
+]

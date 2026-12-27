@@ -1,0 +1,565 @@
+[
+  {
+    "accelerated": true,
+    "actions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 6168,
+    "grouping": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "groups": 3,
+    "identity": 2,
+    "independent": 48,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 291,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "relative": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "seed": 29000,
+    "trials_per_entry": 2048,
+    "updates": [
+      [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 6296,
+    "groups": 3,
+    "independent": 49,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 299,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29001,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 4626,
+    "groups": 3,
+    "independent": 36,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 290,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29002,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 6810,
+    "groups": 3,
+    "independent": 53,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 288,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29003,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 6039,
+    "groups": 3,
+    "independent": 47,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 308,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29004,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 5525,
+    "groups": 3,
+    "independent": 43,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 309,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29005,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 5782,
+    "groups": 3,
+    "independent": 45,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 308,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29006,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 4240,
+    "groups": 3,
+    "independent": 33,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 253,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "seed": 29007,
+    "trials_per_entry": 2048
+  },
+  {
+    "accelerated": true,
+    "actions": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 13364,
+    "grouping": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "groups": 6,
+    "identity": 2,
+    "independent": 104,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1200,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "relative": [
+      [
+        0,
+        3,
+        2,
+        1,
+        5,
+        4
+      ],
+      [
+        1,
+        0,
+        5,
+        3,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        0,
+        4,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        4,
+        0,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        3,
+        5,
+        1,
+        0
+      ],
+      [
+        5,
+        4,
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "seed": 29000,
+    "trials_per_entry": 120000,
+    "updates": [
+      [
+        1,
+        2,
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      [
+        5,
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        4,
+        2,
+        5,
+        0
+      ],
+      [
+        2,
+        3,
+        5,
+        1,
+        0,
+        4
+      ]
+    ]
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 6939,
+    "groups": 6,
+    "independent": 54,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 870,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29001,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 11950,
+    "groups": 6,
+    "independent": 93,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1009,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29002,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 17990,
+    "groups": 6,
+    "independent": 140,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1024,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29003,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 10537,
+    "groups": 6,
+    "independent": 82,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1124,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29004,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 8481,
+    "groups": 6,
+    "independent": 66,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 994,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29005,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 6168,
+    "groups": 6,
+    "independent": 48,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1082,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29006,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": true,
+    "active_bits": 3,
+    "correct": true,
+    "events": 6740190720,
+    "extra_events": 7067,
+    "groups": 6,
+    "independent": 55,
+    "kind": "permutations",
+    "laws": 1,
+    "margin": 1000,
+    "pairs": 25923840,
+    "reachable_pairs": 6,
+    "seed": 29007,
+    "trials_per_entry": 120000
+  },
+  {
+    "accelerated": false,
+    "actions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "active_bits": 2,
+    "correct": true,
+    "events": 14971392,
+    "extra_events": 6168,
+    "grouping": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "groups": 3,
+    "identity": 2,
+    "independent": 48,
+    "kind": "cycle",
+    "laws": 3,
+    "margin": 262,
+    "pairs": 57600,
+    "reachable_pairs": 3,
+    "relative": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "seed": 29000,
+    "trials_per_entry": 2048,
+    "updates": [
+      [
+        1,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        2,
+        0
+      ]
+    ]
+  }
+]

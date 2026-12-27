@@ -55,6 +55,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Learning after history expires](experiments/deferred/) | One terminal outcome per sealed stream | Successive installation of conditional memory rules, tests for unresolved alternatives and a matching space bound. A recent window won the separate DC-Bench diagnostic. |
 | [Testing a proposed memory merge](experiments/within/) | Several delayed binary decisions on one controlled timeline per job | A bound on which distinctions can be tested, executable probes and a storage audit. The best fixed order cost less for a single live job. |
 | [Recoverability and applicability](experiments/applicability/) | One delayed decision per task and an ordinary lookup of one old value | A frozen-write test for [#6](https://github.com/Li-XuanYi/AgentMem/issues/6) and [#7](https://github.com/Li-XuanYi/AgentMem/issues/7). The fixed rule already achieves perfect accuracy. |
+| [Learning updates from joint outcomes](experiments/twins/) | Coupled random inputs, one delayed reward per stream and separately billed calibration | Tests that compose into a memory update under a finite group assumption. A separate [60-order audit](experiments/twins/REFUNDS.md) checks which refund details a normal lookup can recover. |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.
