@@ -13,6 +13,10 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [decision-memory study](docs/research/decision-memory/) records 21
+hypotheses, three independent reviews per hypothesis and five feasibility
+tests on BABILong, LongMemEval-S and historical τ-bench trajectories.
+
 Two studies explore how to [discover missing distinctions](experiments/invention/)
 and [upgrade a running job without replay](experiments/retrofit/). Both use
 synthetic event streams. A third asks [when to allocate temporary state](experiments/refinement/)

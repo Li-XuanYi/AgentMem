@@ -1,0 +1,31 @@
+{
+  "code_revision": "7a6efee29f5cac03c3c410e6799c80fd2ffe3610",
+  "predictions_revision": "0121bf563ee62de9e75ecb4eb0fe4eaebab2b357",
+  "dataset_revision": "ee0d588794c7ac098062ee0d247c733d62e94fe2",
+  "sha256": {
+    "evals/openai/gpt-4-0125-preview/qa2_16k_instruction_yes_examples_yes_post_prompt_yes.csv": "0dbad5186d640776490684324ecd2028237b966bb6bc54dc15acbc99948ec7b8",
+    "evals/openai/gpt-4-0125-preview/qa2_16k_instruction_yes_examples_yes_post_prompt_yes.json": "54dbcacb473c2393f786e500ed0406892b4195ba7408f470b6606cd00ad6ea95",
+    "evals/openai/gpt-4-0125-preview/qa2_4k_instruction_yes_examples_yes_post_prompt_yes.csv": "3133f4e39c95f635e9b2ff64313ed9b8ba39564a9308369a4964b90ce3b4a6b8",
+    "evals/openai/gpt-4-0125-preview/qa2_4k_instruction_yes_examples_yes_post_prompt_yes.json": "54dbcacb473c2393f786e500ed0406892b4195ba7408f470b6606cd00ad6ea95",
+    "evals/openai/gpt-4-0125-preview/qa3_16k_instruction_yes_examples_yes_post_prompt_yes.csv": "a35dde5b92358405ad1a1b0abc695e3c40859c17ad476d1946df3256dfb41129",
+    "evals/openai/gpt-4-0125-preview/qa3_16k_instruction_yes_examples_yes_post_prompt_yes.json": "2b5eeed5406e4b96ee6840699861d05bf3581e1acc886ffaa9b85bf4f77aeccb",
+    "evals/openai/gpt-4-0125-preview/qa3_4k_instruction_yes_examples_yes_post_prompt_yes.csv": "acc2898ebba8a74848fb917a02068998665a939f5bbc90098c360154371c3844",
+    "evals/openai/gpt-4-0125-preview/qa3_4k_instruction_yes_examples_yes_post_prompt_yes.json": "2b5eeed5406e4b96ee6840699861d05bf3581e1acc886ffaa9b85bf4f77aeccb",
+    "upstream/babilong/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/babilong/collect_results.py": "2d0110a1ecbe39a7fd8af07d9c9eb0dc1c3c4b93d5fc489280d38127d78c4167",
+    "upstream/babilong/metrics.py": "f77c139809690588f85ed29c1c93f22394c6b48b1fdc8afeaaa5d0969d973daf",
+    "upstream/babilong/prompts.py": "be08d7e466170177e38fddb997e3dd9ffb281d5a830edd240933e069a9c5c2ee",
+    "upstream/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "upstream/scripts/run_model_on_babilong.py": "2261c6b31c19bd6403c0cf41bf833de0e1abbdc8c68b6562bc351e0522e6cde9"
+  },
+  "train_revision": "b3513ef7c25c54ce706054530d47668c532019d6",
+  "data": {
+    "babilong-train-5k-samples/qa2/0k.json": "d443e95742632eed3ec549d796b889b2a3b0b20a61844ed82d4ec151d9d687ad",
+    "babilong/qa2/0k.json": "7baae649af9883d84eeaec422d847064cf136b3de3eebcc08ea6d75af39c60e9",
+    "babilong/qa2/16k.json": "bc99807d8a5cf507ca92bd1c3c9c2cb2b7c365b26605b8de7c643c5791cd1b93",
+    "babilong/qa2/4k.json": "420fc8e4a52d39b7bfeb4e44d7782c5f0ae7ba10144c00485f0bb332f4ceaced",
+    "babilong/qa3/0k.json": "36a7bae93e535b89dd7a779621ca339674e2c2a646ceef43a505295f6d5336c2",
+    "babilong/qa3/16k.json": "e4f6419ec34548137e94e6851540b7c3f504ea86aef6017a4dce7591f9ed957f",
+    "babilong/qa3/4k.json": "6cca199e011107f26b31a6f4af9dfab1b3b81c1ff8da4d4271e3a9c67c7d8fad"
+  }
+}
