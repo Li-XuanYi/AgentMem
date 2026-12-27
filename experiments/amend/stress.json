@@ -1,0 +1,429 @@
+{
+  "seed": 99173,
+  "per_check_limit": 5000,
+  "rows": [
+    {
+      "size": 3,
+      "limited": true,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 3,
+      "limited": true,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 3,
+      "limited": false,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "test": [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 3,
+      "limited": false,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": true,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "test": [
+          [
+            1,
+            0,
+            1,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 3,
+      "limited": false,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          0,
+          1
+        ],
+        "test": [
+          [
+            0,
+            1,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 3,
+      "limited": true,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 3,
+      "limited": false,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": true,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0
+        ],
+        "right": [
+          1
+        ],
+        "test": [
+          [
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 3,
+      "limited": true,
+      "states": 3,
+      "calls": 93,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 4,
+      "limited": false,
+      "states": 4,
+      "calls": 121,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          1,
+          1
+        ],
+        "test": [
+          [
+            1,
+            1
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "size": 4,
+      "limited": false,
+      "states": 4,
+      "calls": 121,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          1,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1
+        ],
+        "test": [
+          [
+            1,
+            1,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 4,
+      "limited": false,
+      "states": 4,
+      "calls": 173,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "test": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 4,
+      "limited": true,
+      "states": 4,
+      "calls": 173,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 4,
+      "limited": false,
+      "states": 4,
+      "calls": 121,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          0
+        ],
+        "test": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "size": 4,
+      "limited": true,
+      "states": 4,
+      "calls": 173,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 4,
+      "limited": true,
+      "states": 4,
+      "calls": 121,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 4,
+      "limited": true,
+      "states": 4,
+      "calls": 173,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 5,
+      "calls": 213,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": false,
+      "states": 1,
+      "calls": 21,
+      "first_mismatch": null,
+      "accepted": true,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 5,
+      "calls": 213,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 5,
+      "calls": 277,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 4,
+      "calls": 173,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 5,
+      "calls": 213,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    },
+    {
+      "size": 5,
+      "limited": false,
+      "states": 5,
+      "calls": 277,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": {
+        "kind": "loss",
+        "left": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "test": [
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "size": 5,
+      "limited": true,
+      "states": 5,
+      "calls": 277,
+      "first_mismatch": null,
+      "accepted": false,
+      "witness": null
+    }
+  ],
+  "total": 24,
+  "inconclusive": 14,
+  "rejected": 7,
+  "wrong_model": 0,
+  "accepted": 3,
+  "false_confidence": 0,
+  "hidden_delay": {
+    "first_mismatch": 12,
+    "trained_states": 1,
+    "calls": 85,
+    "accepted": true,
+    "predicted": 0,
+    "true": 1
+  }
+}

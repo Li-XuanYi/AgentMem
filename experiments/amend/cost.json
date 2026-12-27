@@ -1,0 +1,38 @@
+{
+  "python": "3.14.0",
+  "samples": 16,
+  "learn_ms": 40.4726,
+  "compile_ternary_ms": 1426.0602,
+  "reader_ms": 6.1626,
+  "reader_states": 20,
+  "methods": {
+    "direct": {
+      "peak_bytes_max": 51,
+      "peak_bytes_median": 51.0,
+      "write_job_us": 708.6,
+      "read_job_us": 81.25,
+      "shared_table_bytes": 71
+    },
+    "compiled": {
+      "peak_bytes_max": 51,
+      "peak_bytes_median": 51.0,
+      "write_job_us": 4995.95,
+      "read_job_us": 3481.6,
+      "shared_table_bytes": 274
+    },
+    "diagram": {
+      "peak_bytes_max": 1282,
+      "peak_bytes_median": 1282.0,
+      "write_job_us": 4520.55,
+      "read_job_us": 46.55,
+      "shared_table_bytes": 71
+    },
+    "compiled_fast": {
+      "peak_bytes_max": 51,
+      "peak_bytes_median": 51.0,
+      "write_job_us": 1048.15,
+      "read_job_us": 87.9,
+      "shared_table_bytes": 714
+    }
+  }
+}
