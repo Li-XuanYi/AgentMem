@@ -1,0 +1,146 @@
+{
+  "train": 16,
+  "test": 32,
+  "table_draws": 90112,
+  "text_draws": 860160,
+  "ledger": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+  "trials": [
+    {
+      "two": {"hits":20,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":8,"fixed":4,"regressed":0,"undecided":0},
+      "grow": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "reset": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "flat": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "coarse": {"hits":17,"omitted":12,"duplicate_attempts":1,"wrong_withdrawal":2,"fixed":13,"regressed":12,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":4,"fixed":8,"regressed":0,"undecided":8}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "reset": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "flat": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "coarse": {"hits":21,"omitted":6,"duplicate_attempts":5,"wrong_withdrawal":0,"fixed":11,"regressed":6,"undecided":6},
+      "refined": {"hits":20,"omitted":8,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":8,"undecided":24}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "reset": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "flat": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "coarse": {"hits":16,"omitted":16,"duplicate_attempts":0,"wrong_withdrawal":0,"fixed":16,"regressed":16,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "reset": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "flat": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "coarse": {"hits":18,"omitted":8,"duplicate_attempts":2,"wrong_withdrawal":4,"fixed":10,"regressed":8,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "reset": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "flat": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "coarse": {"hits":17.5,"omitted":10,"duplicate_attempts":1.5,"wrong_withdrawal":3,"fixed":11.5,"regressed":10,"undecided":21},
+      "refined": {"hits":20,"omitted":8,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":8,"undecided":24}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "reset": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "flat": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "coarse": {"hits":20,"omitted":8,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":8,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "reset": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "flat": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "coarse": {"hits":18,"omitted":8,"duplicate_attempts":2,"wrong_withdrawal":4,"fixed":10,"regressed":8,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":4,"fixed":8,"regressed":0,"undecided":8}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "reset": {"hits":28,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":0,"fixed":12,"regressed":0,"undecided":0},
+      "flat": {"hits":24,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":4,"fixed":8,"regressed":0,"undecided":0},
+      "coarse": {"hits":17,"omitted":8,"duplicate_attempts":3,"wrong_withdrawal":4,"fixed":9,"regressed":8,"undecided":0},
+      "refined": {"hits":20,"omitted":0,"duplicate_attempts":4,"wrong_withdrawal":8,"fixed":4,"regressed":0,"undecided":0}
+    },
+    {
+      "two": {"hits":24,"omitted":4,"duplicate_attempts":0,"wrong_withdrawal":4,"fixed":12,"regressed":4,"undecided":0},
+      "grow": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "reset": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "flat": {"hits":20,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":4,"fixed":4,"regressed":0,"undecided":0},
+      "coarse": {"hits":16,"omitted":16,"duplicate_attempts":0,"wrong_withdrawal":0,"fixed":16,"regressed":16,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0}
+    },
+    {
+      "two": {"hits":16,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":8,"fixed":0,"regressed":0,"undecided":0},
+      "grow": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "reset": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "flat": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0},
+      "coarse": {"hits":19,"omitted":6,"duplicate_attempts":3,"wrong_withdrawal":4,"fixed":9,"regressed":6,"undecided":0},
+      "refined": {"hits":24,"omitted":0,"duplicate_attempts":8,"wrong_withdrawal":0,"fixed":8,"regressed":0,"undecided":0}
+    }
+  ],
+  "grow_vs_flat": {
+    "mean": 0.4,
+    "differences": [
+      0,
+      -12,
+      8,
+      -12,
+      0,
+      0,
+      12,
+      4,
+      4,
+      0
+    ],
+    "resampled95": [
+      -4.4,
+      4.8
+    ]
+  },
+  "grow_vs_reset": {
+    "mean": -2.4,
+    "differences": [
+      0,
+      -8,
+      0,
+      -12,
+      -4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "resampled95": [
+      -5.2,
+      0
+    ]
+  },
+  "refined_vs_coarse": {
+    "mean": 4.85,
+    "differences": [
+      7,
+      -1,
+      8,
+      6,
+      2.5,
+      4,
+      6,
+      3,
+      8,
+      5
+    ],
+    "resampled95": [
+      3.1,
+      6.4
+    ]
+  }
+}
