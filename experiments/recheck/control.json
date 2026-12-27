@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 17,
+    "training_calls": 1152,
+    "total_positive": 756,
+    "real": [
+      0,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      1,
+      2
+    ],
+    "permuted": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "test": {
+      "real": 120,
+      "shuffled": 69,
+      "fixed": 120,
+      "repairs": 51,
+      "regressions": 0
+    }
+  },
+  {
+    "seed": 43,
+    "training_calls": 1152,
+    "total_positive": 767,
+    "real": [
+      0,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "permuted": [
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    "test": {
+      "real": 120,
+      "shuffled": 66,
+      "fixed": 120,
+      "repairs": 54,
+      "regressions": 0
+    }
+  },
+  {
+    "seed": 91,
+    "training_calls": 1152,
+    "total_positive": 787,
+    "real": [
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2
+    ],
+    "permuted": [
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "test": {
+      "real": 120,
+      "shuffled": 64,
+      "fixed": 120,
+      "repairs": 56,
+      "regressions": 0
+    }
+  }
+]
