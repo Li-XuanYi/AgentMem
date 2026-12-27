@@ -1,0 +1,266 @@
+{
+  "airline": {
+    "matched_0": {
+      "available": 54,
+      "complete": 15,
+      "filled": 102
+    },
+    "matched_1": {
+      "available": 57,
+      "complete": 13,
+      "filled": 80
+    },
+    "matched_10": {
+      "available": 60,
+      "complete": 13,
+      "filled": 93
+    },
+    "matched_11": {
+      "available": 52,
+      "complete": 13,
+      "filled": 96
+    },
+    "matched_2": {
+      "available": 58,
+      "complete": 13,
+      "filled": 93
+    },
+    "matched_3": {
+      "available": 53,
+      "complete": 13,
+      "filled": 104
+    },
+    "matched_4": {
+      "available": 53,
+      "complete": 13,
+      "filled": 100
+    },
+    "matched_5": {
+      "available": 63,
+      "complete": 11,
+      "filled": 68
+    },
+    "matched_6": {
+      "available": 56,
+      "complete": 11,
+      "filled": 83
+    },
+    "matched_7": {
+      "available": 57,
+      "complete": 17,
+      "filled": 88
+    },
+    "matched_8": {
+      "available": 60,
+      "complete": 12,
+      "filled": 90
+    },
+    "matched_9": {
+      "available": 58,
+      "complete": 13,
+      "filled": 94
+    },
+    "no_filter": {
+      "available": 59,
+      "complete": 12,
+      "filled": 84
+    },
+    "random_0": {
+      "available": 56,
+      "complete": 11,
+      "filled": 93
+    },
+    "random_1": {
+      "available": 64,
+      "complete": 6,
+      "filled": 25
+    },
+    "random_10": {
+      "available": 63,
+      "complete": 20,
+      "filled": 84
+    },
+    "random_11": {
+      "available": 61,
+      "complete": 6,
+      "filled": 44
+    },
+    "random_2": {
+      "available": 55,
+      "complete": 7,
+      "filled": 56
+    },
+    "random_3": {
+      "available": 58,
+      "complete": 10,
+      "filled": 66
+    },
+    "random_4": {
+      "available": 63,
+      "complete": 7,
+      "filled": 62
+    },
+    "random_5": {
+      "available": 62,
+      "complete": 26,
+      "filled": 88
+    },
+    "random_6": {
+      "available": 64,
+      "complete": 5,
+      "filled": 75
+    },
+    "random_7": {
+      "available": 57,
+      "complete": 18,
+      "filled": 85
+    },
+    "random_8": {
+      "available": 64,
+      "complete": 17,
+      "filled": 75
+    },
+    "random_9": {
+      "available": 54,
+      "complete": 15,
+      "filled": 49
+    },
+    "success": {
+      "available": 63,
+      "complete": 11,
+      "filled": 71
+    }
+  },
+  "retail": {
+    "matched_0": {
+      "available": 475,
+      "complete": 62,
+      "filled": 788
+    },
+    "matched_1": {
+      "available": 451,
+      "complete": 65,
+      "filled": 759
+    },
+    "matched_10": {
+      "available": 437,
+      "complete": 62,
+      "filled": 777
+    },
+    "matched_11": {
+      "available": 454,
+      "complete": 65,
+      "filled": 820
+    },
+    "matched_2": {
+      "available": 489,
+      "complete": 88,
+      "filled": 834
+    },
+    "matched_3": {
+      "available": 437,
+      "complete": 65,
+      "filled": 766
+    },
+    "matched_4": {
+      "available": 469,
+      "complete": 63,
+      "filled": 758
+    },
+    "matched_5": {
+      "available": 437,
+      "complete": 68,
+      "filled": 793
+    },
+    "matched_6": {
+      "available": 457,
+      "complete": 65,
+      "filled": 789
+    },
+    "matched_7": {
+      "available": 448,
+      "complete": 64,
+      "filled": 815
+    },
+    "matched_8": {
+      "available": 475,
+      "complete": 65,
+      "filled": 793
+    },
+    "matched_9": {
+      "available": 464,
+      "complete": 65,
+      "filled": 762
+    },
+    "no_filter": {
+      "available": 489,
+      "complete": 65,
+      "filled": 791
+    },
+    "random_0": {
+      "available": 449,
+      "complete": 65,
+      "filled": 781
+    },
+    "random_1": {
+      "available": 475,
+      "complete": 62,
+      "filled": 795
+    },
+    "random_10": {
+      "available": 475,
+      "complete": 65,
+      "filled": 765
+    },
+    "random_11": {
+      "available": 471,
+      "complete": 60,
+      "filled": 765
+    },
+    "random_2": {
+      "available": 447,
+      "complete": 108,
+      "filled": 846
+    },
+    "random_3": {
+      "available": 436,
+      "complete": 65,
+      "filled": 829
+    },
+    "random_4": {
+      "available": 471,
+      "complete": 63,
+      "filled": 762
+    },
+    "random_5": {
+      "available": 491,
+      "complete": 62,
+      "filled": 757
+    },
+    "random_6": {
+      "available": 449,
+      "complete": 62,
+      "filled": 787
+    },
+    "random_7": {
+      "available": 473,
+      "complete": 62,
+      "filled": 788
+    },
+    "random_8": {
+      "available": 440,
+      "complete": 61,
+      "filled": 728
+    },
+    "random_9": {
+      "available": 451,
+      "complete": 67,
+      "filled": 777
+    },
+    "success": {
+      "available": 443,
+      "complete": 66,
+      "filled": 806
+    }
+  }
+}

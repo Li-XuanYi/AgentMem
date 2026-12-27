@@ -1,0 +1,3132 @@
+{
+  "airline": {
+    "eligible": 368,
+    "failed_reproduction": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 62491,
+            "all_available": 76,
+            "all_available_gains": 3,
+            "all_available_losses": 4,
+            "all_filled": 27,
+            "all_filled_gains": 12,
+            "all_filled_losses": 1,
+            "available": 493,
+            "fields": 1437,
+            "filled": 162,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "recency": {
+            "actual_bytes": 62771,
+            "all_available": 17,
+            "all_available_gains": 9,
+            "all_available_losses": 69,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 439,
+            "fields": 1437,
+            "filled": 22,
+            "jobs": 251,
+            "policy_bytes": 24849
+          },
+          "revised": {
+            "actual_bytes": 62134,
+            "all_available": 74,
+            "all_available_gains": 3,
+            "all_available_losses": 6,
+            "all_filled": 18,
+            "all_filled_gains": 3,
+            "all_filled_losses": 1,
+            "available": 487,
+            "fields": 1437,
+            "filled": 174,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "separate": {
+            "actual_bytes": 62734,
+            "all_available": 77,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 16,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 476,
+            "fields": 1437,
+            "filled": 136,
+            "jobs": 251,
+            "policy_bytes": 29434
+          },
+          "shared": {
+            "actual_bytes": 62832,
+            "all_available": 78,
+            "all_available_gains": 7,
+            "all_available_losses": 6,
+            "all_filled": 13,
+            "all_filled_gains": 0,
+            "all_filled_losses": 3,
+            "available": 505,
+            "fields": 1437,
+            "filled": 75,
+            "jobs": 251,
+            "policy_bytes": 26659
+          },
+          "shuffled": {
+            "actual_bytes": 61987,
+            "all_available": 97,
+            "all_available_gains": 25,
+            "all_available_losses": 5,
+            "all_filled": 38,
+            "all_filled_gains": 33,
+            "all_filled_losses": 11,
+            "available": 540,
+            "fields": 1437,
+            "filled": 320,
+            "jobs": 251,
+            "policy_bytes": 32789
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 125088,
+            "all_available": 131,
+            "all_available_gains": 0,
+            "all_available_losses": 23,
+            "all_filled": 27,
+            "all_filled_gains": 12,
+            "all_filled_losses": 1,
+            "available": 1101,
+            "fields": 1437,
+            "filled": 181,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "recency": {
+            "actual_bytes": 124705,
+            "all_available": 109,
+            "all_available_gains": 4,
+            "all_available_losses": 49,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 1134,
+            "fields": 1437,
+            "filled": 25,
+            "jobs": 251,
+            "policy_bytes": 24849
+          },
+          "revised": {
+            "actual_bytes": 125028,
+            "all_available": 140,
+            "all_available_gains": 2,
+            "all_available_losses": 16,
+            "all_filled": 18,
+            "all_filled_gains": 3,
+            "all_filled_losses": 1,
+            "available": 1110,
+            "fields": 1437,
+            "filled": 225,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "separate": {
+            "actual_bytes": 124896,
+            "all_available": 154,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 16,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 1116,
+            "fields": 1437,
+            "filled": 160,
+            "jobs": 251,
+            "policy_bytes": 29434
+          },
+          "shared": {
+            "actual_bytes": 124721,
+            "all_available": 144,
+            "all_available_gains": 3,
+            "all_available_losses": 13,
+            "all_filled": 13,
+            "all_filled_gains": 0,
+            "all_filled_losses": 3,
+            "available": 1145,
+            "fields": 1437,
+            "filled": 82,
+            "jobs": 251,
+            "policy_bytes": 26659
+          },
+          "shuffled": {
+            "actual_bytes": 125493,
+            "all_available": 143,
+            "all_available_gains": 3,
+            "all_available_losses": 14,
+            "all_filled": 42,
+            "all_filled_gains": 33,
+            "all_filled_losses": 7,
+            "available": 1163,
+            "fields": 1437,
+            "filled": 348,
+            "jobs": 251,
+            "policy_bytes": 32789
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 200782,
+            "all_available": 242,
+            "all_available_gains": 0,
+            "all_available_losses": 4,
+            "all_filled": 27,
+            "all_filled_gains": 12,
+            "all_filled_losses": 1,
+            "available": 1417,
+            "fields": 1437,
+            "filled": 181,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "recency": {
+            "actual_bytes": 195421,
+            "all_available": 244,
+            "all_available_gains": 0,
+            "all_available_losses": 2,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 1420,
+            "fields": 1437,
+            "filled": 25,
+            "jobs": 251,
+            "policy_bytes": 24849
+          },
+          "revised": {
+            "actual_bytes": 200723,
+            "all_available": 244,
+            "all_available_gains": 0,
+            "all_available_losses": 2,
+            "all_filled": 18,
+            "all_filled_gains": 3,
+            "all_filled_losses": 1,
+            "available": 1421,
+            "fields": 1437,
+            "filled": 226,
+            "jobs": 251,
+            "policy_bytes": 31679
+          },
+          "separate": {
+            "actual_bytes": 199332,
+            "all_available": 246,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 16,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 1424,
+            "fields": 1437,
+            "filled": 160,
+            "jobs": 251,
+            "policy_bytes": 29434
+          },
+          "shared": {
+            "actual_bytes": 196974,
+            "all_available": 244,
+            "all_available_gains": 0,
+            "all_available_losses": 2,
+            "all_filled": 13,
+            "all_filled_gains": 0,
+            "all_filled_losses": 3,
+            "available": 1421,
+            "fields": 1437,
+            "filled": 82,
+            "jobs": 251,
+            "policy_bytes": 26659
+          },
+          "shuffled": {
+            "actual_bytes": 201692,
+            "all_available": 242,
+            "all_available_gains": 0,
+            "all_available_losses": 4,
+            "all_filled": 42,
+            "all_filled_gains": 33,
+            "all_filled_losses": 7,
+            "available": 1424,
+            "fields": 1437,
+            "filled": 348,
+            "jobs": 251,
+            "policy_bytes": 32789
+          }
+        }
+      },
+      "interaction": {
+        "0": 34254,
+        "1": 18302,
+        "2": 10
+      },
+      "jobs": 251,
+      "truncation": {
+        "order1_address_errors": 5,
+        "order1_threshold_errors": 0,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 1342
+      }
+    },
+    "folds": [
+      {
+        "code": {
+          "protected": 129,
+          "recency": 99,
+          "revised": 129,
+          "separate": 134,
+          "shared": 109,
+          "shuffled": 139
+        },
+        "effects": [
+          {
+            "at_birth_and_final": [
+              15,
+              18
+            ],
+            "source": [
+              "get_reservation_details",
+              "user_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              3,
+              3
+            ],
+            "source": [
+              "get_reservation_details",
+              "destination"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              10,
+              16
+            ],
+            "source": [
+              "get_user_details",
+              "reservations",
+              "[]"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "get_reservation_details",
+              "flights",
+              "[]",
+              "flight_number"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "get_user_details",
+              "payment_methods",
+              "@"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "get_reservation_details",
+              "flights",
+              "[]",
+              "date"
+            ]
+          }
+        ],
+        "evaluated": 477,
+        "learned": [
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "user_id"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "destination"
+              ],
+              [
+                "get_user_details",
+                "reservations",
+                "[]"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "flights",
+                "[]",
+                "flight_number"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_user_details",
+                "payment_methods",
+                "@"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "flights",
+                "[]",
+                "date"
+              ]
+            ]
+          ]
+        ],
+        "n_train": 56,
+        "protected_evaluated": 520,
+        "revisions": [
+          {
+            "delta": {
+              "gained": 10,
+              "lost": 0
+            },
+            "train": [
+              48,
+              22,
+              104,
+              50,
+              -1
+            ]
+          },
+          {
+            "delta": {
+              "gained": 6,
+              "lost": 2
+            },
+            "train": [
+              58,
+              26,
+              114,
+              54,
+              -2
+            ]
+          },
+          {
+            "delta": {
+              "gained": 6,
+              "lost": 3
+            },
+            "train": [
+              61,
+              29,
+              117,
+              57,
+              -3
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              61,
+              29,
+              121,
+              59,
+              -4
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              61,
+              29,
+              125,
+              61,
+              -5
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              61,
+              29,
+              129,
+              63,
+              -6
+            ]
+          }
+        ],
+        "training": {
+          "positive": 11,
+          "sealed_bytes": 5609,
+          "stream_bytes": 10516,
+          "uncompressed_occurrences": 1529
+        }
+      },
+      {
+        "code": {
+          "protected": 124,
+          "recency": 99,
+          "revised": 124,
+          "separate": 104,
+          "shared": 104,
+          "shuffled": 124
+        },
+        "effects": [
+          {
+            "at_birth_and_final": [
+              10,
+              18
+            ],
+            "source": [
+              "get_user_details",
+              "reservations",
+              "[]"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              3,
+              7
+            ],
+            "source": [
+              "get_reservation_details",
+              "payment_history",
+              "[]",
+              "payment_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              4,
+              4
+            ],
+            "source": [
+              "search_onestop_flight",
+              "[]",
+              "[]",
+              "flight_number"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "search_direct_flight",
+              "[]",
+              "flight_number"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "get_reservation_details",
+              "flights",
+              "[]",
+              "origin"
+            ]
+          }
+        ],
+        "evaluated": 402,
+        "learned": [
+          [
+            true,
+            [
+              [
+                "get_user_details",
+                "reservations",
+                "[]"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "payment_history",
+                "[]",
+                "payment_id"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "search_onestop_flight",
+                "[]",
+                "[]",
+                "flight_number"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "search_direct_flight",
+                "[]",
+                "flight_number"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_reservation_details",
+                "flights",
+                "[]",
+                "origin"
+              ]
+            ]
+          ]
+        ],
+        "n_train": 55,
+        "protected_evaluated": 402,
+        "revisions": [
+          {
+            "delta": {
+              "gained": 4,
+              "lost": 0
+            },
+            "train": [
+              76,
+              29,
+              254,
+              84,
+              -1
+            ]
+          },
+          {
+            "delta": {
+              "gained": 3,
+              "lost": 0
+            },
+            "train": [
+              79,
+              32,
+              270,
+              98,
+              -2
+            ]
+          },
+          {
+            "delta": {
+              "gained": 2,
+              "lost": 0
+            },
+            "train": [
+              83,
+              34,
+              278,
+              102,
+              -3
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              83,
+              34,
+              282,
+              102,
+              -4
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              83,
+              34,
+              282,
+              105,
+              -5
+            ]
+          }
+        ],
+        "training": {
+          "positive": 20,
+          "sealed_bytes": 10620,
+          "stream_bytes": 13744,
+          "uncompressed_occurrences": 1791
+        }
+      }
+    ],
+    "gap10": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 11790,
+            "all_available": 18,
+            "all_available_gains": 5,
+            "all_available_losses": 3,
+            "all_filled": 6,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 87,
+            "fields": 255,
+            "filled": 37,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "recency": {
+            "actual_bytes": 12038,
+            "all_available": 1,
+            "all_available_gains": 1,
+            "all_available_losses": 16,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 61,
+            "fields": 255,
+            "filled": 3,
+            "jobs": 48,
+            "policy_bytes": 4752
+          },
+          "revised": {
+            "actual_bytes": 11924,
+            "all_available": 20,
+            "all_available_gains": 5,
+            "all_available_losses": 1,
+            "all_filled": 5,
+            "all_filled_gains": 5,
+            "all_filled_losses": 0,
+            "available": 105,
+            "fields": 255,
+            "filled": 48,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "separate": {
+            "actual_bytes": 12066,
+            "all_available": 16,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 98,
+            "fields": 255,
+            "filled": 44,
+            "jobs": 48,
+            "policy_bytes": 5802
+          },
+          "shared": {
+            "actual_bytes": 12046,
+            "all_available": 17,
+            "all_available_gains": 1,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 87,
+            "fields": 255,
+            "filled": 14,
+            "jobs": 48,
+            "policy_bytes": 5127
+          },
+          "shuffled": {
+            "actual_bytes": 11795,
+            "all_available": 18,
+            "all_available_gains": 5,
+            "all_available_losses": 3,
+            "all_filled": 7,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 115,
+            "fields": 255,
+            "filled": 73,
+            "jobs": 48,
+            "policy_bytes": 6357
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 23871,
+            "all_available": 26,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 6,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 177,
+            "fields": 255,
+            "filled": 39,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "recency": {
+            "actual_bytes": 23905,
+            "all_available": 16,
+            "all_available_gains": 2,
+            "all_available_losses": 13,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 153,
+            "fields": 255,
+            "filled": 3,
+            "jobs": 48,
+            "policy_bytes": 4752
+          },
+          "revised": {
+            "actual_bytes": 23951,
+            "all_available": 25,
+            "all_available_gains": 0,
+            "all_available_losses": 2,
+            "all_filled": 5,
+            "all_filled_gains": 5,
+            "all_filled_losses": 0,
+            "available": 198,
+            "fields": 255,
+            "filled": 57,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "separate": {
+            "actual_bytes": 24053,
+            "all_available": 27,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 184,
+            "fields": 255,
+            "filled": 45,
+            "jobs": 48,
+            "policy_bytes": 5802
+          },
+          "shared": {
+            "actual_bytes": 24023,
+            "all_available": 29,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 168,
+            "fields": 255,
+            "filled": 15,
+            "jobs": 48,
+            "policy_bytes": 5127
+          },
+          "shuffled": {
+            "actual_bytes": 23964,
+            "all_available": 22,
+            "all_available_gains": 0,
+            "all_available_losses": 5,
+            "all_filled": 7,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 200,
+            "fields": 255,
+            "filled": 85,
+            "jobs": 48,
+            "policy_bytes": 6357
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 39735,
+            "all_available": 41,
+            "all_available_gains": 0,
+            "all_available_losses": 3,
+            "all_filled": 6,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 247,
+            "fields": 255,
+            "filled": 39,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "recency": {
+            "actual_bytes": 38787,
+            "all_available": 43,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 248,
+            "fields": 255,
+            "filled": 3,
+            "jobs": 48,
+            "policy_bytes": 4752
+          },
+          "revised": {
+            "actual_bytes": 39718,
+            "all_available": 46,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 5,
+            "all_filled_gains": 5,
+            "all_filled_losses": 0,
+            "available": 253,
+            "fields": 255,
+            "filled": 57,
+            "jobs": 48,
+            "policy_bytes": 6087
+          },
+          "separate": {
+            "actual_bytes": 39551,
+            "all_available": 44,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 251,
+            "fields": 255,
+            "filled": 45,
+            "jobs": 48,
+            "policy_bytes": 5802
+          },
+          "shared": {
+            "actual_bytes": 39041,
+            "all_available": 46,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 252,
+            "fields": 255,
+            "filled": 15,
+            "jobs": 48,
+            "policy_bytes": 5127
+          },
+          "shuffled": {
+            "actual_bytes": 39952,
+            "all_available": 43,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 7,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 250,
+            "fields": 255,
+            "filled": 85,
+            "jobs": 48,
+            "policy_bytes": 6357
+          }
+        }
+      },
+      "interaction": {
+        "0": 6573,
+        "1": 3379
+      },
+      "jobs": 48,
+      "truncation": {
+        "order1_address_errors": 0,
+        "order1_threshold_errors": 0,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 246
+      }
+    },
+    "primary": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 21399,
+            "all_available": 29,
+            "all_available_gains": 6,
+            "all_available_losses": 4,
+            "all_filled": 12,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 128,
+            "fields": 358,
+            "filled": 48,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "recency": {
+            "actual_bytes": 21477,
+            "all_available": 3,
+            "all_available_gains": 2,
+            "all_available_losses": 26,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 5,
+            "available": 124,
+            "fields": 358,
+            "filled": 5,
+            "jobs": 86,
+            "policy_bytes": 8514
+          },
+          "revised": {
+            "actual_bytes": 21541,
+            "all_available": 30,
+            "all_available_gains": 6,
+            "all_available_losses": 3,
+            "all_filled": 11,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 146,
+            "fields": 358,
+            "filled": 60,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "separate": {
+            "actual_bytes": 21567,
+            "all_available": 27,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 5,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 147,
+            "fields": 358,
+            "filled": 61,
+            "jobs": 86,
+            "policy_bytes": 10534
+          },
+          "shared": {
+            "actual_bytes": 21475,
+            "all_available": 34,
+            "all_available_gains": 8,
+            "all_available_losses": 1,
+            "all_filled": 1,
+            "all_filled_gains": 0,
+            "all_filled_losses": 4,
+            "available": 164,
+            "fields": 358,
+            "filled": 23,
+            "jobs": 86,
+            "policy_bytes": 9209
+          },
+          "shuffled": {
+            "actual_bytes": 21201,
+            "all_available": 45,
+            "all_available_gains": 21,
+            "all_available_losses": 3,
+            "all_filled": 23,
+            "all_filled_gains": 18,
+            "all_filled_losses": 0,
+            "available": 163,
+            "fields": 358,
+            "filled": 102,
+            "jobs": 86,
+            "policy_bytes": 11459
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 41035,
+            "all_available": 63,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 12,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 279,
+            "fields": 358,
+            "filled": 51,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "recency": {
+            "actual_bytes": 40647,
+            "all_available": 54,
+            "all_available_gains": 3,
+            "all_available_losses": 13,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 5,
+            "available": 256,
+            "fields": 358,
+            "filled": 5,
+            "jobs": 86,
+            "policy_bytes": 8514
+          },
+          "revised": {
+            "actual_bytes": 41137,
+            "all_available": 63,
+            "all_available_gains": 1,
+            "all_available_losses": 2,
+            "all_filled": 11,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 301,
+            "fields": 358,
+            "filled": 71,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "separate": {
+            "actual_bytes": 41200,
+            "all_available": 64,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 5,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 286,
+            "fields": 358,
+            "filled": 64,
+            "jobs": 86,
+            "policy_bytes": 10534
+          },
+          "shared": {
+            "actual_bytes": 40886,
+            "all_available": 66,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 1,
+            "all_filled_gains": 0,
+            "all_filled_losses": 4,
+            "available": 270,
+            "fields": 358,
+            "filled": 26,
+            "jobs": 86,
+            "policy_bytes": 9209
+          },
+          "shuffled": {
+            "actual_bytes": 41234,
+            "all_available": 59,
+            "all_available_gains": 1,
+            "all_available_losses": 6,
+            "all_filled": 23,
+            "all_filled_gains": 18,
+            "all_filled_losses": 0,
+            "available": 302,
+            "fields": 358,
+            "filled": 114,
+            "jobs": 86,
+            "policy_bytes": 11459
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 64318,
+            "all_available": 79,
+            "all_available_gains": 0,
+            "all_available_losses": 3,
+            "all_filled": 12,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 350,
+            "fields": 358,
+            "filled": 51,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "recency": {
+            "actual_bytes": 62448,
+            "all_available": 81,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 5,
+            "available": 351,
+            "fields": 358,
+            "filled": 5,
+            "jobs": 86,
+            "policy_bytes": 8514
+          },
+          "revised": {
+            "actual_bytes": 64301,
+            "all_available": 84,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 11,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 356,
+            "fields": 358,
+            "filled": 71,
+            "jobs": 86,
+            "policy_bytes": 10929
+          },
+          "separate": {
+            "actual_bytes": 64111,
+            "all_available": 82,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 5,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 354,
+            "fields": 358,
+            "filled": 64,
+            "jobs": 86,
+            "policy_bytes": 10534
+          },
+          "shared": {
+            "actual_bytes": 62982,
+            "all_available": 84,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 1,
+            "all_filled_gains": 0,
+            "all_filled_losses": 4,
+            "available": 355,
+            "fields": 358,
+            "filled": 26,
+            "jobs": 86,
+            "policy_bytes": 9209
+          },
+          "shuffled": {
+            "actual_bytes": 64764,
+            "all_available": 81,
+            "all_available_gains": 2,
+            "all_available_losses": 3,
+            "all_filled": 23,
+            "all_filled_gains": 18,
+            "all_filled_losses": 0,
+            "available": 353,
+            "fields": 358,
+            "filled": 114,
+            "jobs": 86,
+            "policy_bytes": 11459
+          }
+        }
+      },
+      "interaction": {
+        "0": 8164,
+        "1": 4233
+      },
+      "jobs": 86,
+      "truncation": {
+        "order1_address_errors": 0,
+        "order1_threshold_errors": 0,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 341
+      }
+    },
+    "raw": 600,
+    "same_model": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 7739,
+            "all_available": 13,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 4,
+            "all_filled_gains": 2,
+            "all_filled_losses": 0,
+            "available": 45,
+            "fields": 95,
+            "filled": 18,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "recency": {
+            "actual_bytes": 7679,
+            "all_available": 6,
+            "all_available_gains": 2,
+            "all_available_losses": 9,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 2,
+            "available": 32,
+            "fields": 95,
+            "filled": 4,
+            "jobs": 31,
+            "policy_bytes": 3069
+          },
+          "revised": {
+            "actual_bytes": 7697,
+            "all_available": 15,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 52,
+            "fields": 95,
+            "filled": 23,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "separate": {
+            "actual_bytes": 7751,
+            "all_available": 13,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 48,
+            "fields": 95,
+            "filled": 21,
+            "jobs": 31,
+            "policy_bytes": 3824
+          },
+          "shared": {
+            "actual_bytes": 7812,
+            "all_available": 14,
+            "all_available_gains": 1,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 40,
+            "fields": 95,
+            "filled": 5,
+            "jobs": 31,
+            "policy_bytes": 3324
+          },
+          "shuffled": {
+            "actual_bytes": 7672,
+            "all_available": 21,
+            "all_available_gains": 8,
+            "all_available_losses": 0,
+            "all_filled": 10,
+            "all_filled_gains": 8,
+            "all_filled_losses": 0,
+            "available": 57,
+            "fields": 95,
+            "filled": 39,
+            "jobs": 31,
+            "policy_bytes": 4144
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 14469,
+            "all_available": 29,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 8,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 89,
+            "fields": 95,
+            "filled": 24,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "recency": {
+            "actual_bytes": 14187,
+            "all_available": 25,
+            "all_available_gains": 0,
+            "all_available_losses": 4,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 2,
+            "available": 85,
+            "fields": 95,
+            "filled": 5,
+            "jobs": 31,
+            "policy_bytes": 3069
+          },
+          "revised": {
+            "actual_bytes": 14456,
+            "all_available": 29,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 6,
+            "all_filled_gains": 4,
+            "all_filled_losses": 0,
+            "available": 93,
+            "fields": 95,
+            "filled": 32,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "separate": {
+            "actual_bytes": 14494,
+            "all_available": 29,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 89,
+            "fields": 95,
+            "filled": 23,
+            "jobs": 31,
+            "policy_bytes": 3824
+          },
+          "shared": {
+            "actual_bytes": 14309,
+            "all_available": 29,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 88,
+            "fields": 95,
+            "filled": 10,
+            "jobs": 31,
+            "policy_bytes": 3324
+          },
+          "shuffled": {
+            "actual_bytes": 14560,
+            "all_available": 28,
+            "all_available_gains": 0,
+            "all_available_losses": 1,
+            "all_filled": 10,
+            "all_filled_gains": 8,
+            "all_filled_losses": 0,
+            "available": 92,
+            "fields": 95,
+            "filled": 39,
+            "jobs": 31,
+            "policy_bytes": 4144
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 20333,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 8,
+            "all_filled_gains": 6,
+            "all_filled_losses": 0,
+            "available": 95,
+            "fields": 95,
+            "filled": 24,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "recency": {
+            "actual_bytes": 19526,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 2,
+            "available": 95,
+            "fields": 95,
+            "filled": 5,
+            "jobs": 31,
+            "policy_bytes": 3069
+          },
+          "revised": {
+            "actual_bytes": 20333,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 6,
+            "all_filled_gains": 4,
+            "all_filled_losses": 0,
+            "available": 95,
+            "fields": 95,
+            "filled": 32,
+            "jobs": 31,
+            "policy_bytes": 3944
+          },
+          "separate": {
+            "actual_bytes": 20273,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 95,
+            "fields": 95,
+            "filled": 23,
+            "jobs": 31,
+            "policy_bytes": 3824
+          },
+          "shared": {
+            "actual_bytes": 19773,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 2,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 95,
+            "fields": 95,
+            "filled": 10,
+            "jobs": 31,
+            "policy_bytes": 3324
+          },
+          "shuffled": {
+            "actual_bytes": 20535,
+            "all_available": 31,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 10,
+            "all_filled_gains": 8,
+            "all_filled_losses": 0,
+            "available": 95,
+            "fields": 95,
+            "filled": 39,
+            "jobs": 31,
+            "policy_bytes": 4144
+          }
+        }
+      },
+      "interaction": {
+        "0": 2014,
+        "1": 872
+      },
+      "jobs": 31,
+      "truncation": {
+        "order1_address_errors": 0,
+        "order1_threshold_errors": 0,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 89
+      }
+    }
+  },
+  "retail": {
+    "eligible": 1171,
+    "failed_reproduction": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 90644,
+            "all_available": 30,
+            "all_available_gains": 6,
+            "all_available_losses": 20,
+            "all_filled": 7,
+            "all_filled_gains": 1,
+            "all_filled_losses": 7,
+            "available": 452,
+            "fields": 1333,
+            "filled": 217,
+            "jobs": 362,
+            "policy_bytes": 37968
+          },
+          "recency": {
+            "actual_bytes": 90573,
+            "all_available": 2,
+            "all_available_gains": 1,
+            "all_available_losses": 43,
+            "all_filled": 1,
+            "all_filled_gains": 1,
+            "all_filled_losses": 13,
+            "available": 302,
+            "fields": 1333,
+            "filled": 77,
+            "jobs": 362,
+            "policy_bytes": 35838
+          },
+          "revised": {
+            "actual_bytes": 90498,
+            "all_available": 99,
+            "all_available_gains": 60,
+            "all_available_losses": 5,
+            "all_filled": 38,
+            "all_filled_gains": 25,
+            "all_filled_losses": 0,
+            "available": 776,
+            "fields": 1333,
+            "filled": 461,
+            "jobs": 362,
+            "policy_bytes": 47798
+          },
+          "separate": {
+            "actual_bytes": 90622,
+            "all_available": 44,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 13,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 468,
+            "fields": 1333,
+            "filled": 157,
+            "jobs": 362,
+            "policy_bytes": 49998
+          },
+          "shared": {
+            "actual_bytes": 90660,
+            "all_available": 73,
+            "all_available_gains": 35,
+            "all_available_losses": 6,
+            "all_filled": 7,
+            "all_filled_gains": 7,
+            "all_filled_losses": 13,
+            "available": 486,
+            "fields": 1333,
+            "filled": 83,
+            "jobs": 362,
+            "policy_bytes": 52838
+          },
+          "shuffled": {
+            "actual_bytes": 90523,
+            "all_available": 102,
+            "all_available_gains": 63,
+            "all_available_losses": 5,
+            "all_filled": 29,
+            "all_filled_gains": 20,
+            "all_filled_losses": 4,
+            "available": 790,
+            "fields": 1333,
+            "filled": 452,
+            "jobs": 362,
+            "policy_bytes": 48508
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 181768,
+            "all_available": 134,
+            "all_available_gains": 31,
+            "all_available_losses": 108,
+            "all_filled": 7,
+            "all_filled_gains": 0,
+            "all_filled_losses": 14,
+            "available": 885,
+            "fields": 1333,
+            "filled": 220,
+            "jobs": 362,
+            "policy_bytes": 37968
+          },
+          "recency": {
+            "actual_bytes": 181617,
+            "all_available": 83,
+            "all_available_gains": 23,
+            "all_available_losses": 151,
+            "all_filled": 1,
+            "all_filled_gains": 0,
+            "all_filled_losses": 20,
+            "available": 787,
+            "fields": 1333,
+            "filled": 84,
+            "jobs": 362,
+            "policy_bytes": 35838
+          },
+          "revised": {
+            "actual_bytes": 182387,
+            "all_available": 263,
+            "all_available_gains": 60,
+            "all_available_losses": 8,
+            "all_filled": 39,
+            "all_filled_gains": 19,
+            "all_filled_losses": 1,
+            "available": 1083,
+            "fields": 1333,
+            "filled": 492,
+            "jobs": 362,
+            "policy_bytes": 47798
+          },
+          "separate": {
+            "actual_bytes": 181714,
+            "all_available": 211,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 21,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 963,
+            "fields": 1333,
+            "filled": 351,
+            "jobs": 362,
+            "policy_bytes": 49998
+          },
+          "shared": {
+            "actual_bytes": 182159,
+            "all_available": 230,
+            "all_available_gains": 30,
+            "all_available_losses": 11,
+            "all_filled": 7,
+            "all_filled_gains": 4,
+            "all_filled_losses": 18,
+            "available": 1003,
+            "fields": 1333,
+            "filled": 87,
+            "jobs": 362,
+            "policy_bytes": 52838
+          },
+          "shuffled": {
+            "actual_bytes": 182487,
+            "all_available": 252,
+            "all_available_gains": 47,
+            "all_available_losses": 6,
+            "all_filled": 29,
+            "all_filled_gains": 12,
+            "all_filled_losses": 4,
+            "available": 1080,
+            "fields": 1333,
+            "filled": 472,
+            "jobs": 362,
+            "policy_bytes": 48508
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 335476,
+            "all_available": 280,
+            "all_available_gains": 5,
+            "all_available_losses": 73,
+            "all_filled": 7,
+            "all_filled_gains": 0,
+            "all_filled_losses": 18,
+            "available": 1179,
+            "fields": 1333,
+            "filled": 220,
+            "jobs": 362,
+            "policy_bytes": 37968
+          },
+          "recency": {
+            "actual_bytes": 334793,
+            "all_available": 252,
+            "all_available_gains": 3,
+            "all_available_losses": 99,
+            "all_filled": 1,
+            "all_filled_gains": 0,
+            "all_filled_losses": 24,
+            "available": 1151,
+            "fields": 1333,
+            "filled": 84,
+            "jobs": 362,
+            "policy_bytes": 35838
+          },
+          "revised": {
+            "actual_bytes": 339208,
+            "all_available": 351,
+            "all_available_gains": 4,
+            "all_available_losses": 1,
+            "all_filled": 39,
+            "all_filled_gains": 17,
+            "all_filled_losses": 3,
+            "available": 1305,
+            "fields": 1333,
+            "filled": 492,
+            "jobs": 362,
+            "policy_bytes": 47798
+          },
+          "separate": {
+            "actual_bytes": 339952,
+            "all_available": 348,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 25,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 1300,
+            "fields": 1333,
+            "filled": 414,
+            "jobs": 362,
+            "policy_bytes": 49998
+          },
+          "shared": {
+            "actual_bytes": 340867,
+            "all_available": 350,
+            "all_available_gains": 2,
+            "all_available_losses": 0,
+            "all_filled": 7,
+            "all_filled_gains": 4,
+            "all_filled_losses": 22,
+            "available": 1302,
+            "fields": 1333,
+            "filled": 88,
+            "jobs": 362,
+            "policy_bytes": 52838
+          },
+          "shuffled": {
+            "actual_bytes": 339254,
+            "all_available": 350,
+            "all_available_gains": 3,
+            "all_available_losses": 1,
+            "all_filled": 29,
+            "all_filled_gains": 10,
+            "all_filled_losses": 6,
+            "available": 1304,
+            "fields": 1333,
+            "filled": 472,
+            "jobs": 362,
+            "policy_bytes": 48508
+          }
+        }
+      },
+      "interaction": {
+        "0": 55015,
+        "1": 8841,
+        "2": 1762
+      },
+      "jobs": 362,
+      "truncation": {
+        "order1_address_errors": 724,
+        "order1_threshold_errors": 116,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 1329
+      }
+    },
+    "folds": [
+      {
+        "code": {
+          "protected": 114,
+          "recency": 99,
+          "revised": 129,
+          "separate": 129,
+          "shared": 149,
+          "shuffled": 134
+        },
+        "effects": [
+          {
+            "at_birth_and_final": [
+              8,
+              12
+            ],
+            "source": [
+              "get_order_details",
+              "address",
+              "country"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              133,
+              257
+            ],
+            "source": [
+              "get_order_details",
+              "order_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              37,
+              34
+            ],
+            "source": [
+              "get_order_details",
+              "payment_history",
+              "[]",
+              "payment_method_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              10,
+              10
+            ],
+            "source": [
+              "get_user_details",
+              "payment_methods",
+              "@"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              43,
+              57
+            ],
+            "source": [
+              "get_order_details",
+              "fulfillments",
+              "[]",
+              "item_ids",
+              "[]"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              22,
+              29
+            ],
+            "source": [
+              "get_product_details",
+              "variants",
+              "@"
+            ]
+          }
+        ],
+        "evaluated": 510,
+        "learned": [
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "address",
+                "country"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "order_id"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "payment_history",
+                "[]",
+                "payment_method_id"
+              ],
+              [
+                "get_user_details",
+                "payment_methods",
+                "@"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "fulfillments",
+                "[]",
+                "item_ids",
+                "[]"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_product_details",
+                "variants",
+                "@"
+              ]
+            ]
+          ]
+        ],
+        "n_train": 196,
+        "protected_evaluated": 208,
+        "revisions": [
+          {
+            "delta": {
+              "gained": 55,
+              "lost": 0
+            },
+            "train": [
+              277,
+              85,
+              1377,
+              517,
+              -1
+            ]
+          },
+          {
+            "delta": {
+              "gained": 4,
+              "lost": 0
+            },
+            "train": [
+              314,
+              89,
+              1576,
+              646,
+              -2
+            ]
+          },
+          {
+            "delta": {
+              "gained": 24,
+              "lost": 4
+            },
+            "train": [
+              357,
+              109,
+              1664,
+              697,
+              -3
+            ]
+          },
+          {
+            "delta": {
+              "gained": 16,
+              "lost": 6
+            },
+            "train": [
+              379,
+              119,
+              1714,
+              722,
+              -4
+            ]
+          },
+          {
+            "delta": {
+              "gained": 8,
+              "lost": 0
+            },
+            "train": [
+              387,
+              127,
+              1742,
+              744,
+              -5
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              397,
+              127,
+              1754,
+              744,
+              -6
+            ]
+          }
+        ],
+        "training": {
+          "positive": 106,
+          "sealed_bytes": 89855,
+          "stream_bytes": 148181,
+          "uncompressed_occurrences": 19499
+        }
+      },
+      {
+        "code": {
+          "protected": 99,
+          "recency": 99,
+          "revised": 134,
+          "separate": 144,
+          "shared": 144,
+          "shuffled": 134
+        },
+        "effects": [
+          {
+            "at_birth_and_final": [
+              126,
+              41
+            ],
+            "source": [
+              "get_order_details",
+              "order_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              1,
+              19
+            ],
+            "source": [
+              "get_order_details",
+              "payment_history",
+              "[]",
+              "payment_method_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              31,
+              24
+            ],
+            "source": [
+              "get_user_details",
+              "payment_methods",
+              "@"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              1,
+              5
+            ],
+            "source": [
+              "get_user_details",
+              "orders",
+              "[]"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              43,
+              50
+            ],
+            "source": [
+              "get_product_details",
+              "variants",
+              "@"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              14,
+              40
+            ],
+            "source": [
+              "get_order_details",
+              "items",
+              "[]",
+              "item_id"
+            ]
+          },
+          {
+            "at_birth_and_final": [
+              0,
+              0
+            ],
+            "source": [
+              "get_order_details",
+              "address",
+              "address1"
+            ]
+          }
+        ],
+        "evaluated": 588,
+        "learned": [
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "order_id"
+              ]
+            ]
+          ],
+          [
+            false,
+            [
+              [
+                "get_order_details",
+                "payment_history",
+                "[]",
+                "payment_method_id"
+              ],
+              [
+                "get_user_details",
+                "payment_methods",
+                "@"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_user_details",
+                "orders",
+                "[]"
+              ]
+            ]
+          ],
+          [
+            false,
+            [
+              [
+                "get_product_details",
+                "variants",
+                "@"
+              ],
+              [
+                "get_order_details",
+                "items",
+                "[]",
+                "item_id"
+              ]
+            ]
+          ],
+          [
+            true,
+            [
+              [
+                "get_order_details",
+                "address",
+                "address1"
+              ]
+            ]
+          ]
+        ],
+        "n_train": 187,
+        "protected_evaluated": 20,
+        "revisions": [
+          {
+            "delta": {
+              "gained": 43,
+              "lost": 0
+            },
+            "train": [
+              346,
+              87,
+              1524,
+              519,
+              -1
+            ]
+          },
+          {
+            "delta": {
+              "gained": 12,
+              "lost": 0
+            },
+            "train": [
+              377,
+              99,
+              1726,
+              657,
+              -2
+            ]
+          },
+          {
+            "delta": {
+              "gained": 15,
+              "lost": 0
+            },
+            "train": [
+              420,
+              114,
+              1894,
+              722,
+              -3
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              421,
+              114,
+              1894,
+              722,
+              -4
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              422,
+              114,
+              1902,
+              733,
+              -5
+            ]
+          },
+          {
+            "delta": {
+              "gained": 29,
+              "lost": 9
+            },
+            "train": [
+              436,
+              134,
+              2137,
+              907,
+              -6
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              437,
+              134,
+              2124,
+              903,
+              -6
+            ]
+          },
+          {
+            "delta": {
+              "gained": 0,
+              "lost": 0
+            },
+            "train": [
+              437,
+              134,
+              2153,
+              921,
+              -7
+            ]
+          }
+        ],
+        "training": {
+          "positive": 135,
+          "sealed_bytes": 96620,
+          "stream_bytes": 178949,
+          "uncompressed_occurrences": 24293
+        }
+      }
+    ],
+    "gap10": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 53497,
+            "all_available": 19,
+            "all_available_gains": 9,
+            "all_available_losses": 5,
+            "all_filled": 10,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 281,
+            "fields": 863,
+            "filled": 153,
+            "jobs": 214,
+            "policy_bytes": 22671
+          },
+          "recency": {
+            "actual_bytes": 53450,
+            "all_available": 0,
+            "all_available_gains": 0,
+            "all_available_losses": 15,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 10,
+            "available": 155,
+            "fields": 863,
+            "filled": 31,
+            "jobs": 214,
+            "policy_bytes": 21186
+          },
+          "revised": {
+            "actual_bytes": 53444,
+            "all_available": 43,
+            "all_available_gains": 29,
+            "all_available_losses": 1,
+            "all_filled": 14,
+            "all_filled_gains": 4,
+            "all_filled_losses": 0,
+            "available": 518,
+            "fields": 863,
+            "filled": 271,
+            "jobs": 214,
+            "policy_bytes": 28181
+          },
+          "separate": {
+            "actual_bytes": 53445,
+            "all_available": 15,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 10,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 349,
+            "fields": 863,
+            "filled": 105,
+            "jobs": 214,
+            "policy_bytes": 29331
+          },
+          "shared": {
+            "actual_bytes": 53420,
+            "all_available": 18,
+            "all_available_gains": 12,
+            "all_available_losses": 9,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 10,
+            "available": 281,
+            "fields": 863,
+            "filled": 25,
+            "jobs": 214,
+            "policy_bytes": 31311
+          },
+          "shuffled": {
+            "actual_bytes": 53459,
+            "all_available": 34,
+            "all_available_gains": 20,
+            "all_available_losses": 1,
+            "all_filled": 13,
+            "all_filled_gains": 3,
+            "all_filled_losses": 0,
+            "available": 483,
+            "fields": 863,
+            "filled": 245,
+            "jobs": 214,
+            "policy_bytes": 28676
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 108221,
+            "all_available": 64,
+            "all_available_gains": 27,
+            "all_available_losses": 59,
+            "all_filled": 10,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 558,
+            "fields": 863,
+            "filled": 162,
+            "jobs": 214,
+            "policy_bytes": 22671
+          },
+          "recency": {
+            "actual_bytes": 108091,
+            "all_available": 10,
+            "all_available_gains": 0,
+            "all_available_losses": 86,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 10,
+            "available": 444,
+            "fields": 863,
+            "filled": 40,
+            "jobs": 214,
+            "policy_bytes": 21186
+          },
+          "revised": {
+            "actual_bytes": 108513,
+            "all_available": 144,
+            "all_available_gains": 50,
+            "all_available_losses": 2,
+            "all_filled": 17,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 721,
+            "fields": 863,
+            "filled": 283,
+            "jobs": 214,
+            "policy_bytes": 28181
+          },
+          "separate": {
+            "actual_bytes": 108420,
+            "all_available": 96,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 10,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 640,
+            "fields": 863,
+            "filled": 172,
+            "jobs": 214,
+            "policy_bytes": 29331
+          },
+          "shared": {
+            "actual_bytes": 108278,
+            "all_available": 105,
+            "all_available_gains": 12,
+            "all_available_losses": 3,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 10,
+            "available": 622,
+            "fields": 863,
+            "filled": 28,
+            "jobs": 214,
+            "policy_bytes": 31311
+          },
+          "shuffled": {
+            "actual_bytes": 108363,
+            "all_available": 135,
+            "all_available_gains": 40,
+            "all_available_losses": 1,
+            "all_filled": 13,
+            "all_filled_gains": 3,
+            "all_filled_losses": 0,
+            "available": 715,
+            "fields": 863,
+            "filled": 257,
+            "jobs": 214,
+            "policy_bytes": 28676
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 209053,
+            "all_available": 123,
+            "all_available_gains": 13,
+            "all_available_losses": 82,
+            "all_filled": 10,
+            "all_filled_gains": 0,
+            "all_filled_losses": 6,
+            "available": 715,
+            "fields": 863,
+            "filled": 162,
+            "jobs": 214,
+            "policy_bytes": 22671
+          },
+          "recency": {
+            "actual_bytes": 208958,
+            "all_available": 92,
+            "all_available_gains": 1,
+            "all_available_losses": 101,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 661,
+            "fields": 863,
+            "filled": 40,
+            "jobs": 214,
+            "policy_bytes": 21186
+          },
+          "revised": {
+            "actual_bytes": 210464,
+            "all_available": 202,
+            "all_available_gains": 12,
+            "all_available_losses": 2,
+            "all_filled": 17,
+            "all_filled_gains": 2,
+            "all_filled_losses": 1,
+            "available": 835,
+            "fields": 863,
+            "filled": 283,
+            "jobs": 214,
+            "policy_bytes": 28181
+          },
+          "separate": {
+            "actual_bytes": 210628,
+            "all_available": 192,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 16,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 819,
+            "fields": 863,
+            "filled": 258,
+            "jobs": 214,
+            "policy_bytes": 29331
+          },
+          "shared": {
+            "actual_bytes": 211021,
+            "all_available": 204,
+            "all_available_gains": 12,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 831,
+            "fields": 863,
+            "filled": 28,
+            "jobs": 214,
+            "policy_bytes": 31311
+          },
+          "shuffled": {
+            "actual_bytes": 210605,
+            "all_available": 203,
+            "all_available_gains": 12,
+            "all_available_losses": 1,
+            "all_filled": 13,
+            "all_filled_gains": 1,
+            "all_filled_losses": 4,
+            "available": 836,
+            "fields": 863,
+            "filled": 257,
+            "jobs": 214,
+            "policy_bytes": 28676
+          }
+        }
+      },
+      "interaction": {
+        "0": 39898,
+        "1": 4284,
+        "2": 1203
+      },
+      "jobs": 214,
+      "truncation": {
+        "order1_address_errors": 468,
+        "order1_threshold_errors": 95,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 850
+      }
+    },
+    "primary": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 141963,
+            "all_available": 120,
+            "all_available_gains": 49,
+            "all_available_losses": 29,
+            "all_filled": 53,
+            "all_filled_gains": 10,
+            "all_filled_losses": 0,
+            "available": 869,
+            "fields": 2018,
+            "filled": 472,
+            "jobs": 568,
+            "policy_bytes": 60897
+          },
+          "recency": {
+            "actual_bytes": 142005,
+            "all_available": 13,
+            "all_available_gains": 1,
+            "all_available_losses": 88,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 43,
+            "available": 573,
+            "fields": 2018,
+            "filled": 155,
+            "jobs": 568,
+            "policy_bytes": 56232
+          },
+          "revised": {
+            "actual_bytes": 142184,
+            "all_available": 186,
+            "all_available_gains": 96,
+            "all_available_losses": 10,
+            "all_filled": 63,
+            "all_filled_gains": 20,
+            "all_filled_losses": 0,
+            "available": 1325,
+            "fields": 2018,
+            "filled": 785,
+            "jobs": 568,
+            "policy_bytes": 74557
+          },
+          "separate": {
+            "actual_bytes": 141705,
+            "all_available": 100,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 43,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 946,
+            "fields": 2018,
+            "filled": 349,
+            "jobs": 568,
+            "policy_bytes": 77127
+          },
+          "shared": {
+            "actual_bytes": 141826,
+            "all_available": 163,
+            "all_available_gains": 99,
+            "all_available_losses": 36,
+            "all_filled": 3,
+            "all_filled_gains": 3,
+            "all_filled_losses": 43,
+            "available": 915,
+            "fields": 2018,
+            "filled": 175,
+            "jobs": 568,
+            "policy_bytes": 83347
+          },
+          "shuffled": {
+            "actual_bytes": 142025,
+            "all_available": 202,
+            "all_available_gains": 112,
+            "all_available_losses": 10,
+            "all_filled": 63,
+            "all_filled_gains": 20,
+            "all_filled_losses": 0,
+            "available": 1321,
+            "fields": 2018,
+            "filled": 748,
+            "jobs": 568,
+            "policy_bytes": 76112
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 285258,
+            "all_available": 269,
+            "all_available_gains": 38,
+            "all_available_losses": 162,
+            "all_filled": 53,
+            "all_filled_gains": 0,
+            "all_filled_losses": 6,
+            "available": 1437,
+            "fields": 2018,
+            "filled": 493,
+            "jobs": 568,
+            "policy_bytes": 60897
+          },
+          "recency": {
+            "actual_bytes": 284395,
+            "all_available": 130,
+            "all_available_gains": 3,
+            "all_available_losses": 266,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 59,
+            "available": 1259,
+            "fields": 2018,
+            "filled": 176,
+            "jobs": 568,
+            "policy_bytes": 56232
+          },
+          "revised": {
+            "actual_bytes": 285834,
+            "all_available": 443,
+            "all_available_gains": 67,
+            "all_available_losses": 17,
+            "all_filled": 66,
+            "all_filled_gains": 7,
+            "all_filled_losses": 0,
+            "available": 1745,
+            "fields": 2018,
+            "filled": 806,
+            "jobs": 568,
+            "policy_bytes": 74557
+          },
+          "separate": {
+            "actual_bytes": 285992,
+            "all_available": 393,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 59,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 1634,
+            "fields": 2018,
+            "filled": 590,
+            "jobs": 568,
+            "policy_bytes": 77127
+          },
+          "shared": {
+            "actual_bytes": 285744,
+            "all_available": 411,
+            "all_available_gains": 23,
+            "all_available_losses": 5,
+            "all_filled": 3,
+            "all_filled_gains": 3,
+            "all_filled_losses": 59,
+            "available": 1645,
+            "fields": 2018,
+            "filled": 188,
+            "jobs": 568,
+            "policy_bytes": 83347
+          },
+          "shuffled": {
+            "actual_bytes": 285441,
+            "all_available": 429,
+            "all_available_gains": 52,
+            "all_available_losses": 16,
+            "all_filled": 64,
+            "all_filled_gains": 5,
+            "all_filled_losses": 0,
+            "available": 1734,
+            "fields": 2018,
+            "filled": 775,
+            "jobs": 568,
+            "policy_bytes": 76112
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 504871,
+            "all_available": 465,
+            "all_available_gains": 13,
+            "all_available_losses": 90,
+            "all_filled": 53,
+            "all_filled_gains": 0,
+            "all_filled_losses": 12,
+            "available": 1851,
+            "fields": 2018,
+            "filled": 495,
+            "jobs": 568,
+            "policy_bytes": 60897
+          },
+          "recency": {
+            "actual_bytes": 503222,
+            "all_available": 434,
+            "all_available_gains": 1,
+            "all_available_losses": 109,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 65,
+            "available": 1797,
+            "fields": 2018,
+            "filled": 181,
+            "jobs": 568,
+            "policy_bytes": 56232
+          },
+          "revised": {
+            "actual_bytes": 511427,
+            "all_available": 552,
+            "all_available_gains": 12,
+            "all_available_losses": 2,
+            "all_filled": 66,
+            "all_filled_gains": 2,
+            "all_filled_losses": 1,
+            "available": 1982,
+            "fields": 2018,
+            "filled": 806,
+            "jobs": 568,
+            "policy_bytes": 74557
+          },
+          "separate": {
+            "actual_bytes": 512355,
+            "all_available": 542,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 65,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 1965,
+            "fields": 2018,
+            "filled": 700,
+            "jobs": 568,
+            "policy_bytes": 77127
+          },
+          "shared": {
+            "actual_bytes": 515068,
+            "all_available": 554,
+            "all_available_gains": 12,
+            "all_available_losses": 0,
+            "all_filled": 3,
+            "all_filled_gains": 3,
+            "all_filled_losses": 65,
+            "available": 1978,
+            "fields": 2018,
+            "filled": 188,
+            "jobs": 568,
+            "policy_bytes": 83347
+          },
+          "shuffled": {
+            "actual_bytes": 512201,
+            "all_available": 553,
+            "all_available_gains": 12,
+            "all_available_losses": 1,
+            "all_filled": 64,
+            "all_filled_gains": 3,
+            "all_filled_losses": 4,
+            "available": 1983,
+            "fields": 2018,
+            "filled": 775,
+            "jobs": 568,
+            "policy_bytes": 76112
+          }
+        }
+      },
+      "interaction": {
+        "0": 79414,
+        "1": 9301,
+        "2": 2274
+      },
+      "jobs": 568,
+      "truncation": {
+        "order1_address_errors": 991,
+        "order1_threshold_errors": 220,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 2004
+      }
+    },
+    "raw": 1380,
+    "same_model": {
+      "by_cap": {
+        "256": {
+          "protected": {
+            "actual_bytes": 60329,
+            "all_available": 56,
+            "all_available_gains": 22,
+            "all_available_losses": 18,
+            "all_filled": 20,
+            "all_filled_gains": 4,
+            "all_filled_losses": 0,
+            "available": 397,
+            "fields": 851,
+            "filled": 201,
+            "jobs": 241,
+            "policy_bytes": 25884
+          },
+          "recency": {
+            "actual_bytes": 60395,
+            "all_available": 15,
+            "all_available_gains": 1,
+            "all_available_losses": 38,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 272,
+            "fields": 851,
+            "filled": 62,
+            "jobs": 241,
+            "policy_bytes": 23859
+          },
+          "revised": {
+            "actual_bytes": 60216,
+            "all_available": 88,
+            "all_available_gains": 40,
+            "all_available_losses": 4,
+            "all_filled": 30,
+            "all_filled_gains": 14,
+            "all_filled_losses": 0,
+            "available": 553,
+            "fields": 851,
+            "filled": 355,
+            "jobs": 241,
+            "policy_bytes": 31619
+          },
+          "separate": {
+            "actual_bytes": 60210,
+            "all_available": 52,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 16,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 432,
+            "fields": 851,
+            "filled": 138,
+            "jobs": 241,
+            "policy_bytes": 32679
+          },
+          "shared": {
+            "actual_bytes": 60122,
+            "all_available": 92,
+            "all_available_gains": 52,
+            "all_available_losses": 12,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 16,
+            "available": 423,
+            "fields": 851,
+            "filled": 70,
+            "jobs": 241,
+            "policy_bytes": 35379
+          },
+          "shuffled": {
+            "actual_bytes": 60241,
+            "all_available": 110,
+            "all_available_gains": 62,
+            "all_available_losses": 4,
+            "all_filled": 28,
+            "all_filled_gains": 12,
+            "all_filled_losses": 0,
+            "available": 595,
+            "fields": 851,
+            "filled": 364,
+            "jobs": 241,
+            "policy_bytes": 32294
+          }
+        },
+        "512": {
+          "protected": {
+            "actual_bytes": 118788,
+            "all_available": 133,
+            "all_available_gains": 10,
+            "all_available_losses": 72,
+            "all_filled": 20,
+            "all_filled_gains": 0,
+            "all_filled_losses": 2,
+            "available": 605,
+            "fields": 851,
+            "filled": 211,
+            "jobs": 241,
+            "policy_bytes": 25884
+          },
+          "recency": {
+            "actual_bytes": 118321,
+            "all_available": 86,
+            "all_available_gains": 1,
+            "all_available_losses": 110,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 22,
+            "available": 547,
+            "fields": 851,
+            "filled": 72,
+            "jobs": 241,
+            "policy_bytes": 23859
+          },
+          "revised": {
+            "actual_bytes": 119132,
+            "all_available": 208,
+            "all_available_gains": 17,
+            "all_available_losses": 4,
+            "all_filled": 30,
+            "all_filled_gains": 8,
+            "all_filled_losses": 0,
+            "available": 741,
+            "fields": 851,
+            "filled": 364,
+            "jobs": 241,
+            "policy_bytes": 31619
+          },
+          "separate": {
+            "actual_bytes": 119345,
+            "all_available": 195,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 22,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 722,
+            "fields": 851,
+            "filled": 252,
+            "jobs": 241,
+            "policy_bytes": 32679
+          },
+          "shared": {
+            "actual_bytes": 119512,
+            "all_available": 202,
+            "all_available_gains": 9,
+            "all_available_losses": 2,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 22,
+            "available": 708,
+            "fields": 851,
+            "filled": 76,
+            "jobs": 241,
+            "policy_bytes": 35379
+          },
+          "shuffled": {
+            "actual_bytes": 119116,
+            "all_available": 206,
+            "all_available_gains": 15,
+            "all_available_losses": 4,
+            "all_filled": 28,
+            "all_filled_gains": 7,
+            "all_filled_losses": 1,
+            "available": 739,
+            "fields": 851,
+            "filled": 372,
+            "jobs": 241,
+            "policy_bytes": 32294
+          }
+        },
+        "1024": {
+          "protected": {
+            "actual_bytes": 203681,
+            "all_available": 205,
+            "all_available_gains": 6,
+            "all_available_losses": 34,
+            "all_filled": 20,
+            "all_filled_gains": 0,
+            "all_filled_losses": 2,
+            "available": 767,
+            "fields": 851,
+            "filled": 212,
+            "jobs": 241,
+            "policy_bytes": 25884
+          },
+          "recency": {
+            "actual_bytes": 202828,
+            "all_available": 189,
+            "all_available_gains": 0,
+            "all_available_losses": 44,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 22,
+            "available": 738,
+            "fields": 851,
+            "filled": 77,
+            "jobs": 241,
+            "policy_bytes": 23859
+          },
+          "revised": {
+            "actual_bytes": 206739,
+            "all_available": 238,
+            "all_available_gains": 6,
+            "all_available_losses": 1,
+            "all_filled": 30,
+            "all_filled_gains": 8,
+            "all_filled_losses": 0,
+            "available": 842,
+            "fields": 851,
+            "filled": 364,
+            "jobs": 241,
+            "policy_bytes": 31619
+          },
+          "separate": {
+            "actual_bytes": 207238,
+            "all_available": 233,
+            "all_available_gains": 0,
+            "all_available_losses": 0,
+            "all_filled": 22,
+            "all_filled_gains": 0,
+            "all_filled_losses": 0,
+            "available": 835,
+            "fields": 851,
+            "filled": 278,
+            "jobs": 241,
+            "policy_bytes": 32679
+          },
+          "shared": {
+            "actual_bytes": 208547,
+            "all_available": 239,
+            "all_available_gains": 6,
+            "all_available_losses": 0,
+            "all_filled": 0,
+            "all_filled_gains": 0,
+            "all_filled_losses": 22,
+            "available": 842,
+            "fields": 851,
+            "filled": 76,
+            "jobs": 241,
+            "policy_bytes": 35379
+          },
+          "shuffled": {
+            "actual_bytes": 206981,
+            "all_available": 239,
+            "all_available_gains": 6,
+            "all_available_losses": 0,
+            "all_filled": 28,
+            "all_filled_gains": 7,
+            "all_filled_losses": 1,
+            "available": 843,
+            "fields": 851,
+            "filled": 372,
+            "jobs": 241,
+            "policy_bytes": 32294
+          }
+        }
+      },
+      "interaction": {
+        "0": 31214,
+        "1": 3583,
+        "2": 753
+      },
+      "jobs": 241,
+      "truncation": {
+        "order1_address_errors": 408,
+        "order1_threshold_errors": 65,
+        "order2_address_errors": 0,
+        "order2_threshold_errors": 0,
+        "targets": 837
+      }
+    }
+  }
+}
