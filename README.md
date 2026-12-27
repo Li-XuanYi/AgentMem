@@ -15,8 +15,9 @@ They run separately from the baseline and require the optional studies extra.
 
 Two studies explore how to [discover missing distinctions](experiments/invention/)
 and [upgrade a running job without replay](experiments/retrofit/). Both use
-synthetic event streams. The [research note](docs/ideas/live-credit.md)
-separates the two feedback models and the limits of their results.
+synthetic event streams. A third asks [when to allocate temporary state](experiments/refinement/)
+to measure the effects of earlier writes. The [research note](docs/ideas/live-credit.md)
+separates the feedback models and the limits of their results.
 
 See the [current research plan](docs/research.md) for the proposed MemGPT
 comparison and the [compression checks](experiments/protection/) for a

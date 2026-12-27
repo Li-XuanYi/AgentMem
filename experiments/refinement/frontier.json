@@ -1,0 +1,52 @@
+{
+  "early": 7971615.0,
+  "near": 352107.0,
+  "loan_all_interior": 13119.0,
+  "third_at_terminal_with_survival": 6561.0,
+  "direct_signed": 1,
+  "baseline_weighted": 18049311.0,
+  "scheduled": 1409883.0,
+  "leases": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      1,
+      6,
+      8
+    ],
+    [
+      2,
+      9,
+      10
+    ]
+  ],
+  "address": [
+    {
+      "rank": 8,
+      "noise_optimal_extras": 256,
+      "block_extras": 16,
+      "relative_moment": 8
+    },
+    {
+      "rank": 8,
+      "noise_optimal_extras": 256,
+      "block_extras": 16,
+      "relative_moment": 4
+    },
+    {
+      "rank": 8,
+      "noise_optimal_extras": 256,
+      "block_extras": 32,
+      "relative_moment": 2
+    },
+    {
+      "rank": 8,
+      "noise_optimal_extras": 256,
+      "block_extras": 256,
+      "relative_moment": 1
+    }
+  ]
+}

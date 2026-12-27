@@ -1,0 +1,130 @@
+{
+  "pilot_trials": 384000,
+  "trials_per_control_per_job": 30000,
+  "target": 0.5,
+  "budgets": {
+    "slots": 7,
+    "schedules": 162,
+    "fixed_priority": 37.323134785804896,
+    "uniform_mean": 39.382357482643215,
+    "best": 37.323134785804896,
+    "worst": 40.06293326000085,
+    "best_count": 1,
+    "direct_signed": 4.0,
+    "permanent_loss_flag": 22.474622770919066
+  },
+  "sweep": [
+    {
+      "stay": 0.5,
+      "worlds": 81,
+      "beats_priority": 0,
+      "mean_best": 821.6598521410625,
+      "mean_priority": 821.6598521410625,
+      "mean_uniform": 1238.9821026371949
+    },
+    {
+      "stay": 0.75,
+      "worlds": 81,
+      "beats_priority": 0,
+      "mean_best": 35.615675687023355,
+      "mean_priority": 35.615675687023355,
+      "mean_uniform": 36.98104743184605
+    },
+    {
+      "stay": 0.9,
+      "worlds": 81,
+      "beats_priority": 5,
+      "mean_best": 8.221466800895483,
+      "mean_priority": 8.221487842595332,
+      "mean_uniform": 8.229203308262214
+    }
+  ],
+  "tasks": [
+    {
+      "job": 0,
+      "offset": 0,
+      "last": 4,
+      "lease": [
+        1,
+        2,
+        3
+      ],
+      "correct": true,
+      "fixed": {
+        "mean": 0.49951,
+        "se": 0.01752,
+        "predicted_moment": 9.5077,
+        "empirical_moment": 9.46285
+      },
+      "scheduled": {
+        "mean": 0.49234,
+        "se": 0.0165,
+        "predicted_moment": 8.55685,
+        "empirical_moment": 8.41107
+      }
+    },
+    {
+      "job": 1,
+      "offset": 1,
+      "last": 6,
+      "lease": [
+        3,
+        4,
+        5
+      ],
+      "correct": true,
+      "fixed": {
+        "mean": 0.50743,
+        "se": 0.01917,
+        "predicted_moment": 11.29665,
+        "empirical_moment": 11.27869
+      },
+      "scheduled": {
+        "mean": 0.45683,
+        "se": 0.01691,
+        "predicted_moment": 8.87504,
+        "empirical_moment": 8.78317
+      }
+    },
+    {
+      "job": 2,
+      "offset": 2,
+      "last": 6,
+      "lease": [
+        5
+      ],
+      "correct": true,
+      "fixed": {
+        "mean": 0.51294,
+        "se": 0.01934,
+        "predicted_moment": 11.29665,
+        "empirical_moment": 11.47935
+      },
+      "scheduled": {
+        "mean": 0.47269,
+        "se": 0.01837,
+        "predicted_moment": 10.38355,
+        "empirical_moment": 10.34225
+      }
+    },
+    {
+      "job": 3,
+      "offset": 3,
+      "last": 4,
+      "lease": [],
+      "correct": true,
+      "fixed": {
+        "mean": 0.4928,
+        "se": 0.0175,
+        "predicted_moment": 9.5077,
+        "empirical_moment": 9.43233
+      },
+      "scheduled": {
+        "mean": 0.45688,
+        "se": 0.0175,
+        "predicted_moment": 9.5077,
+        "empirical_moment": 9.3982
+      }
+    }
+  ]
+}

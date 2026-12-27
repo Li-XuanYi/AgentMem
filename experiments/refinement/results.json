@@ -1,0 +1,330 @@
+{
+  "pilots": [
+    {
+      "seed": 0,
+      "length": 4096,
+      "pilots": 192000,
+      "held_out": 120000,
+      "true_table": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "learned_table": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "ranks": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "public_states": 6,
+      "refined_states": 8,
+      "expected_signed_value": 0.5,
+      "compiled": [
+        0.514202,
+        0.01807
+      ],
+      "direct": [
+        0.50125,
+        0.002498
+      ],
+      "unmodified": [
+        0.00485,
+        0.002887
+      ],
+      "expected_unmodified": 0.0
+    },
+    {
+      "seed": 1,
+      "length": 4096,
+      "pilots": 192000,
+      "held_out": 120000,
+      "true_table": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "learned_table": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ranks": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "public_states": 6,
+      "refined_states": 8,
+      "expected_signed_value": 0.5,
+      "compiled": [
+        0.499908,
+        0.018104
+      ],
+      "direct": [
+        0.504117,
+        0.002493
+      ],
+      "unmodified": [
+        0.2511,
+        0.002794
+      ],
+      "expected_unmodified": 0.25
+    },
+    {
+      "seed": 2,
+      "length": 4096,
+      "pilots": 192000,
+      "held_out": 120000,
+      "true_table": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "learned_table": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "public_states": 6,
+      "refined_states": 8,
+      "expected_signed_value": 0.5,
+      "compiled": [
+        0.539991,
+        0.036253
+      ],
+      "direct": [
+        0.495683,
+        0.002507
+      ],
+      "unmodified": [
+        -0.0018,
+        0.002887
+      ],
+      "expected_unmodified": 0.0
+    },
+    {
+      "seed": 3,
+      "length": 4096,
+      "pilots": 192000,
+      "held_out": 120000,
+      "true_table": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "learned_table": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "ranks": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "public_states": 6,
+      "refined_states": 8,
+      "expected_signed_value": 0.5,
+      "compiled": [
+        0.516319,
+        0.018042
+      ],
+      "direct": [
+        0.5019,
+        0.002497
+      ],
+      "unmodified": [
+        0.250683,
+        0.002795
+      ],
+      "expected_unmodified": 0.25
+    },
+    {
+      "seed": 4,
+      "length": 4096,
+      "pilots": 192000,
+      "held_out": 120000,
+      "true_table": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "learned_table": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "ranks": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "public_states": 6,
+      "refined_states": 8,
+      "expected_signed_value": 0.5,
+      "compiled": [
+        0.50074,
+        0.018066
+      ],
+      "direct": [
+        0.501717,
+        0.002497
+      ],
+      "unmodified": [
+        0.00085,
+        0.002887
+      ],
+      "expected_unmodified": 0.0
+    }
+  ],
+  "units": "mean and standard error, half the context-weighted treatment effect"
+}
