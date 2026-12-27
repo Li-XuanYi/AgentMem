@@ -49,6 +49,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Early writes and later decisions](experiments/displacement/) | Scores after varying the timing and source of tool calls | A keyed memory program, tests for masked errors and a search for receipts that change decisions on other items |
 | [Memory v0](experiments/nexttask/) | One randomized outcome per pair of attempts | A streaming test for an earlier event and a check of which outcomes it changes. The pilot found no clear gain. |
 | [Which evidence should survive compression?](experiments/grounding/) | Paired argument changes and a skipped-call control on retail logs | A compiler for evidence withdrawal tests. It preserved the tests, but the learned edits caused more failures than repairs. |
+| [What is known when memory is written?](experiments/rebirth/) | New programs installed after writes, with a shared budget for testing evidence | A storage bound and an audit of future decision opportunities across eight DC-Bench domains. A recent window with persistent variables remained stronger. |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.

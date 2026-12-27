@@ -1,0 +1,1449 @@
+{
+  "by_domain": {
+    "carousel": {
+      "cost": {
+        "beyond_first": 1115,
+        "chosen": 1845,
+        "draws": 2400,
+        "example_tape_bytes": 391771,
+        "flipped": 622,
+        "full_bytes": 633137,
+        "raw_rows": 200,
+        "retained": 42708,
+        "steps": 7639
+      },
+      "folds": [
+        {
+          "holdout": 16,
+          "policy_bytes": {
+            "credit": 226426,
+            "direct": 531118,
+            "shuffle": 226426
+          },
+          "tests": 54
+        },
+        {
+          "holdout": 19,
+          "policy_bytes": {
+            "credit": 235313,
+            "direct": 548913,
+            "shuffle": 235313
+          },
+          "tests": 56
+        },
+        {
+          "holdout": 19,
+          "policy_bytes": {
+            "credit": 226174,
+            "direct": 536347,
+            "shuffle": 226174
+          },
+          "tests": 51
+        },
+        {
+          "holdout": 26,
+          "policy_bytes": {
+            "credit": 238315,
+            "direct": 562568,
+            "shuffle": 238315
+          },
+          "tests": 49
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 233554,
+            "direct": 553488,
+            "shuffle": 233554
+          },
+          "tests": 51
+        }
+      ],
+      "groups": 45,
+      "long_count": 19,
+      "metrics": {
+        "blind": {
+          "arms": 960,
+          "better_recent": 188,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 347
+        },
+        "challenged": {
+          "arms": 1028,
+          "better_recent": 206,
+          "broken": 207,
+          "fixed": 275,
+          "long_pairs": 5,
+          "pairs": 127,
+          "worse_recent": 297
+        },
+        "credit": {
+          "arms": 1236,
+          "better_recent": 310,
+          "broken": 216,
+          "fixed": 492,
+          "long_pairs": 36,
+          "pairs": 324,
+          "worse_recent": 193
+        },
+        "delayed": {
+          "arms": 1094,
+          "better_recent": 76,
+          "broken": 159,
+          "fixed": 293,
+          "long_pairs": 12,
+          "pairs": 189,
+          "worse_recent": 101
+        },
+        "direct": {
+          "arms": 1368,
+          "better_recent": 506,
+          "broken": 300,
+          "fixed": 708,
+          "long_pairs": 60,
+          "pairs": 360,
+          "worse_recent": 257
+        },
+        "from_start": {
+          "arms": 1084,
+          "better_recent": 181,
+          "broken": 160,
+          "fixed": 284,
+          "long_pairs": 7,
+          "pairs": 164,
+          "worse_recent": 216
+        },
+        "full_challenge": {
+          "arms": 1027,
+          "better_recent": 239,
+          "broken": 214,
+          "fixed": 281,
+          "long_pairs": 3,
+          "pairs": 119,
+          "worse_recent": 331
+        },
+        "full_robust": {
+          "arms": 1077,
+          "better_recent": 215,
+          "broken": 155,
+          "fixed": 272,
+          "long_pairs": 7,
+          "pairs": 145,
+          "worse_recent": 257
+        },
+        "recent": {
+          "arms": 1119,
+          "better_recent": 0,
+          "broken": 188,
+          "fixed": 347,
+          "long_pairs": 13,
+          "pairs": 222,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1063,
+          "better_recent": 129,
+          "broken": 145,
+          "fixed": 248,
+          "long_pairs": 11,
+          "pairs": 151,
+          "worse_recent": 185
+        },
+        "shuffle": {
+          "arms": 1080,
+          "better_recent": 357,
+          "broken": 264,
+          "fixed": 384,
+          "long_pairs": 12,
+          "pairs": 204,
+          "worse_recent": 396
+        }
+      },
+      "training_reward_bits": 1764
+    },
+    "deskflow": {
+      "cost": {
+        "beyond_first": 895,
+        "chosen": 1753,
+        "draws": 2400,
+        "example_tape_bytes": 587830,
+        "flipped": 713,
+        "full_bytes": 1263688,
+        "raw_rows": 200,
+        "retained": 44832,
+        "steps": 11489
+      },
+      "folds": [
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 156204,
+            "direct": 359834,
+            "shuffle": 156204
+          },
+          "tests": 74
+        },
+        {
+          "holdout": 17,
+          "policy_bytes": {
+            "credit": 173862,
+            "direct": 396956,
+            "shuffle": 173862
+          },
+          "tests": 71
+        },
+        {
+          "holdout": 23,
+          "policy_bytes": {
+            "credit": 175257,
+            "direct": 400953,
+            "shuffle": 175257
+          },
+          "tests": 71
+        },
+        {
+          "holdout": 19,
+          "policy_bytes": {
+            "credit": 176969,
+            "direct": 398938,
+            "shuffle": 176969
+          },
+          "tests": 77
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 175299,
+            "direct": 402282,
+            "shuffle": 175299
+          },
+          "tests": 71
+        }
+      ],
+      "groups": 43,
+      "long_count": 21,
+      "metrics": {
+        "blind": {
+          "arms": 1176,
+          "better_recent": 476,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 358
+        },
+        "challenged": {
+          "arms": 1091,
+          "better_recent": 319,
+          "broken": 284,
+          "fixed": 199,
+          "long_pairs": 10,
+          "pairs": 114,
+          "worse_recent": 286
+        },
+        "credit": {
+          "arms": 1152,
+          "better_recent": 313,
+          "broken": 456,
+          "fixed": 432,
+          "long_pairs": 84,
+          "pairs": 204,
+          "worse_recent": 219
+        },
+        "delayed": {
+          "arms": 1054,
+          "better_recent": 102,
+          "broken": 413,
+          "fixed": 291,
+          "long_pairs": 11,
+          "pairs": 144,
+          "worse_recent": 106
+        },
+        "direct": {
+          "arms": 1188,
+          "better_recent": 437,
+          "broken": 420,
+          "fixed": 432,
+          "long_pairs": 84,
+          "pairs": 204,
+          "worse_recent": 307
+        },
+        "from_start": {
+          "arms": 1040,
+          "better_recent": 248,
+          "broken": 422,
+          "fixed": 286,
+          "long_pairs": 12,
+          "pairs": 126,
+          "worse_recent": 266
+        },
+        "full_challenge": {
+          "arms": 1097,
+          "better_recent": 375,
+          "broken": 288,
+          "fixed": 209,
+          "long_pairs": 3,
+          "pairs": 109,
+          "worse_recent": 336
+        },
+        "full_robust": {
+          "arms": 1116,
+          "better_recent": 344,
+          "broken": 300,
+          "fixed": 240,
+          "long_pairs": 13,
+          "pairs": 125,
+          "worse_recent": 286
+        },
+        "recent": {
+          "arms": 1058,
+          "better_recent": 0,
+          "broken": 476,
+          "fixed": 358,
+          "long_pairs": 15,
+          "pairs": 159,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1100,
+          "better_recent": 232,
+          "broken": 318,
+          "fixed": 242,
+          "long_pairs": 14,
+          "pairs": 119,
+          "worse_recent": 190
+        },
+        "shuffle": {
+          "arms": 912,
+          "better_recent": 417,
+          "broken": 648,
+          "fixed": 384,
+          "long_pairs": 24,
+          "pairs": 96,
+          "worse_recent": 563
+        }
+      },
+      "training_reward_bits": 1838
+    },
+    "gatefold": {
+      "cost": {
+        "beyond_first": 694,
+        "chosen": 1736,
+        "draws": 2400,
+        "example_tape_bytes": 372621,
+        "flipped": 577,
+        "full_bytes": 714559,
+        "raw_rows": 200,
+        "retained": 43375,
+        "steps": 10141
+      },
+      "folds": [
+        {
+          "holdout": 17,
+          "policy_bytes": {
+            "credit": 317778,
+            "direct": 656607,
+            "shuffle": 317778
+          },
+          "tests": 70
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 281689,
+            "direct": 600747,
+            "shuffle": 281689
+          },
+          "tests": 68
+        },
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 280183,
+            "direct": 599541,
+            "shuffle": 280183
+          },
+          "tests": 63
+        },
+        {
+          "holdout": 16,
+          "policy_bytes": {
+            "credit": 331617,
+            "direct": 683968,
+            "shuffle": 331617
+          },
+          "tests": 67
+        },
+        {
+          "holdout": 26,
+          "policy_bytes": {
+            "credit": 325031,
+            "direct": 663647,
+            "shuffle": 325031
+          },
+          "tests": 70
+        }
+      ],
+      "groups": 47,
+      "long_count": 29,
+      "metrics": {
+        "blind": {
+          "arms": 960,
+          "better_recent": 203,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 307
+        },
+        "challenged": {
+          "arms": 1026,
+          "better_recent": 211,
+          "broken": 135,
+          "fixed": 201,
+          "long_pairs": 17,
+          "pairs": 111,
+          "worse_recent": 249
+        },
+        "credit": {
+          "arms": 1368,
+          "better_recent": 383,
+          "broken": 204,
+          "fixed": 612,
+          "long_pairs": 132,
+          "pairs": 324,
+          "worse_recent": 79
+        },
+        "delayed": {
+          "arms": 1040,
+          "better_recent": 58,
+          "broken": 166,
+          "fixed": 246,
+          "long_pairs": 15,
+          "pairs": 116,
+          "worse_recent": 82
+        },
+        "direct": {
+          "arms": 1500,
+          "better_recent": 619,
+          "broken": 204,
+          "fixed": 744,
+          "long_pairs": 168,
+          "pairs": 456,
+          "worse_recent": 183
+        },
+        "from_start": {
+          "arms": 1056,
+          "better_recent": 171,
+          "broken": 175,
+          "fixed": 271,
+          "long_pairs": 14,
+          "pairs": 132,
+          "worse_recent": 179
+        },
+        "full_challenge": {
+          "arms": 1005,
+          "better_recent": 237,
+          "broken": 157,
+          "fixed": 202,
+          "long_pairs": 17,
+          "pairs": 110,
+          "worse_recent": 296
+        },
+        "full_robust": {
+          "arms": 1089,
+          "better_recent": 252,
+          "broken": 143,
+          "fixed": 272,
+          "long_pairs": 23,
+          "pairs": 142,
+          "worse_recent": 227
+        },
+        "recent": {
+          "arms": 1064,
+          "better_recent": 0,
+          "broken": 203,
+          "fixed": 307,
+          "long_pairs": 18,
+          "pairs": 129,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1090,
+          "better_recent": 186,
+          "broken": 131,
+          "fixed": 261,
+          "long_pairs": 22,
+          "pairs": 138,
+          "worse_recent": 160
+        },
+        "shuffle": {
+          "arms": 900,
+          "better_recent": 392,
+          "broken": 480,
+          "fixed": 420,
+          "long_pairs": 72,
+          "pairs": 144,
+          "worse_recent": 556
+        }
+      },
+      "training_reward_bits": 2112
+    },
+    "northwind": {
+      "cost": {
+        "beyond_first": 888,
+        "chosen": 1801,
+        "draws": 2400,
+        "example_tape_bytes": 406123,
+        "flipped": 674,
+        "full_bytes": 789574,
+        "raw_rows": 200,
+        "retained": 42828,
+        "steps": 9311
+      },
+      "folds": [
+        {
+          "holdout": 18,
+          "policy_bytes": {
+            "credit": 431471,
+            "direct": 1011636,
+            "shuffle": 431471
+          },
+          "tests": 69
+        },
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 426775,
+            "direct": 1003594,
+            "shuffle": 426775
+          },
+          "tests": 76
+        },
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 425430,
+            "direct": 988921,
+            "shuffle": 425430
+          },
+          "tests": 74
+        },
+        {
+          "holdout": 22,
+          "policy_bytes": {
+            "credit": 465583,
+            "direct": 1071969,
+            "shuffle": 465583
+          },
+          "tests": 71
+        },
+        {
+          "holdout": 18,
+          "policy_bytes": {
+            "credit": 417015,
+            "direct": 967707,
+            "shuffle": 417015
+          },
+          "tests": 76
+        }
+      ],
+      "groups": 49,
+      "long_count": 21,
+      "metrics": {
+        "blind": {
+          "arms": 1008,
+          "better_recent": 274,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 362
+        },
+        "challenged": {
+          "arms": 1025,
+          "better_recent": 227,
+          "broken": 214,
+          "fixed": 231,
+          "long_pairs": 9,
+          "pairs": 147,
+          "worse_recent": 298
+        },
+        "credit": {
+          "arms": 1356,
+          "better_recent": 403,
+          "broken": 180,
+          "fixed": 528,
+          "long_pairs": 24,
+          "pairs": 372,
+          "worse_recent": 143
+        },
+        "delayed": {
+          "arms": 1082,
+          "better_recent": 85,
+          "broken": 237,
+          "fixed": 311,
+          "long_pairs": 6,
+          "pairs": 177,
+          "worse_recent": 99
+        },
+        "direct": {
+          "arms": 1296,
+          "better_recent": 419,
+          "broken": 264,
+          "fixed": 552,
+          "long_pairs": 24,
+          "pairs": 312,
+          "worse_recent": 219
+        },
+        "from_start": {
+          "arms": 1082,
+          "better_recent": 205,
+          "broken": 237,
+          "fixed": 311,
+          "long_pairs": 6,
+          "pairs": 166,
+          "worse_recent": 219
+        },
+        "full_challenge": {
+          "arms": 985,
+          "better_recent": 233,
+          "broken": 253,
+          "fixed": 230,
+          "long_pairs": 9,
+          "pairs": 129,
+          "worse_recent": 344
+        },
+        "full_robust": {
+          "arms": 1035,
+          "better_recent": 224,
+          "broken": 222,
+          "fixed": 249,
+          "long_pairs": 9,
+          "pairs": 137,
+          "worse_recent": 285
+        },
+        "recent": {
+          "arms": 1096,
+          "better_recent": 0,
+          "broken": 274,
+          "fixed": 362,
+          "long_pairs": 8,
+          "pairs": 196,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1058,
+          "better_recent": 180,
+          "broken": 206,
+          "fixed": 256,
+          "long_pairs": 8,
+          "pairs": 155,
+          "worse_recent": 218
+        },
+        "shuffle": {
+          "arms": 888,
+          "better_recent": 328,
+          "broken": 372,
+          "fixed": 252,
+          "long_pairs": 12,
+          "pairs": 96,
+          "worse_recent": 536
+        }
+      },
+      "training_reward_bits": 2330
+    },
+    "pocketflow": {
+      "cost": {
+        "beyond_first": 667,
+        "chosen": 1714,
+        "draws": 2400,
+        "example_tape_bytes": 639773,
+        "flipped": 600,
+        "full_bytes": 1717863,
+        "raw_rows": 200,
+        "retained": 44756,
+        "steps": 10537
+      },
+      "folds": [
+        {
+          "holdout": 24,
+          "policy_bytes": {
+            "credit": 154384,
+            "direct": 352079,
+            "shuffle": 154384
+          },
+          "tests": 51
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 170197,
+            "direct": 383707,
+            "shuffle": 170197
+          },
+          "tests": 58
+        },
+        {
+          "holdout": 22,
+          "policy_bytes": {
+            "credit": 169774,
+            "direct": 383699,
+            "shuffle": 169774
+          },
+          "tests": 56
+        },
+        {
+          "holdout": 16,
+          "policy_bytes": {
+            "credit": 172195,
+            "direct": 387443,
+            "shuffle": 172195
+          },
+          "tests": 57
+        },
+        {
+          "holdout": 18,
+          "policy_bytes": {
+            "credit": 160238,
+            "direct": 363837,
+            "shuffle": 160238
+          },
+          "tests": 57
+        }
+      ],
+      "groups": 45,
+      "long_count": 22,
+      "metrics": {
+        "blind": {
+          "arms": 1140,
+          "better_recent": 342,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 329
+        },
+        "challenged": {
+          "arms": 1063,
+          "better_recent": 251,
+          "broken": 306,
+          "fixed": 229,
+          "long_pairs": 12,
+          "pairs": 132,
+          "worse_recent": 315
+        },
+        "credit": {
+          "arms": 1176,
+          "better_recent": 286,
+          "broken": 408,
+          "fixed": 444,
+          "long_pairs": 84,
+          "pairs": 216,
+          "worse_recent": 237
+        },
+        "delayed": {
+          "arms": 1095,
+          "better_recent": 81,
+          "broken": 313,
+          "fixed": 268,
+          "long_pairs": 18,
+          "pairs": 135,
+          "worse_recent": 113
+        },
+        "direct": {
+          "arms": 1140,
+          "better_recent": 394,
+          "broken": 312,
+          "fixed": 312,
+          "long_pairs": 72,
+          "pairs": 144,
+          "worse_recent": 381
+        },
+        "from_start": {
+          "arms": 1103,
+          "better_recent": 202,
+          "broken": 309,
+          "fixed": 272,
+          "long_pairs": 17,
+          "pairs": 138,
+          "worse_recent": 226
+        },
+        "full_challenge": {
+          "arms": 1080,
+          "better_recent": 296,
+          "broken": 313,
+          "fixed": 253,
+          "long_pairs": 14,
+          "pairs": 142,
+          "worse_recent": 343
+        },
+        "full_robust": {
+          "arms": 1075,
+          "better_recent": 252,
+          "broken": 302,
+          "fixed": 237,
+          "long_pairs": 18,
+          "pairs": 114,
+          "worse_recent": 304
+        },
+        "recent": {
+          "arms": 1127,
+          "better_recent": 0,
+          "broken": 342,
+          "fixed": 329,
+          "long_pairs": 22,
+          "pairs": 147,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1063,
+          "better_recent": 182,
+          "broken": 288,
+          "fixed": 211,
+          "long_pairs": 17,
+          "pairs": 109,
+          "worse_recent": 246
+        },
+        "shuffle": {
+          "arms": 840,
+          "better_recent": 333,
+          "broken": 636,
+          "fixed": 336,
+          "long_pairs": 24,
+          "pairs": 84,
+          "worse_recent": 620
+        }
+      },
+      "training_reward_bits": 1828
+    },
+    "railplan": {
+      "cost": {
+        "beyond_first": 1039,
+        "chosen": 1972,
+        "draws": 2400,
+        "example_tape_bytes": 379447,
+        "flipped": 696,
+        "full_bytes": 796673,
+        "raw_rows": 200,
+        "retained": 43779,
+        "steps": 13337
+      },
+      "folds": [
+        {
+          "holdout": 19,
+          "policy_bytes": {
+            "credit": 250541,
+            "direct": 520389,
+            "shuffle": 250541
+          },
+          "tests": 66
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 292513,
+            "direct": 602046,
+            "shuffle": 292513
+          },
+          "tests": 64
+        },
+        {
+          "holdout": 23,
+          "policy_bytes": {
+            "credit": 293603,
+            "direct": 598205,
+            "shuffle": 293603
+          },
+          "tests": 62
+        },
+        {
+          "holdout": 22,
+          "policy_bytes": {
+            "credit": 299318,
+            "direct": 618441,
+            "shuffle": 299318
+          },
+          "tests": 57
+        },
+        {
+          "holdout": 16,
+          "policy_bytes": {
+            "credit": 281887,
+            "direct": 584526,
+            "shuffle": 281887
+          },
+          "tests": 60
+        }
+      ],
+      "groups": 44,
+      "long_count": 19,
+      "metrics": {
+        "blind": {
+          "arms": 996,
+          "better_recent": 285,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 401
+        },
+        "challenged": {
+          "arms": 1047,
+          "better_recent": 222,
+          "broken": 266,
+          "fixed": 317,
+          "long_pairs": 12,
+          "pairs": 169,
+          "worse_recent": 287
+        },
+        "credit": {
+          "arms": 1320,
+          "better_recent": 378,
+          "broken": 276,
+          "fixed": 600,
+          "long_pairs": 84,
+          "pairs": 324,
+          "worse_recent": 170
+        },
+        "delayed": {
+          "arms": 1106,
+          "better_recent": 80,
+          "broken": 245,
+          "fixed": 355,
+          "long_pairs": 9,
+          "pairs": 177,
+          "worse_recent": 86
+        },
+        "direct": {
+          "arms": 1428,
+          "better_recent": 515,
+          "broken": 216,
+          "fixed": 648,
+          "long_pairs": 96,
+          "pairs": 444,
+          "worse_recent": 199
+        },
+        "from_start": {
+          "arms": 1108,
+          "better_recent": 208,
+          "broken": 246,
+          "fixed": 358,
+          "long_pairs": 18,
+          "pairs": 176,
+          "worse_recent": 212
+        },
+        "full_challenge": {
+          "arms": 1044,
+          "better_recent": 287,
+          "broken": 268,
+          "fixed": 316,
+          "long_pairs": 15,
+          "pairs": 166,
+          "worse_recent": 355
+        },
+        "full_robust": {
+          "arms": 1099,
+          "better_recent": 256,
+          "broken": 233,
+          "fixed": 336,
+          "long_pairs": 20,
+          "pairs": 179,
+          "worse_recent": 269
+        },
+        "recent": {
+          "arms": 1112,
+          "better_recent": 0,
+          "broken": 285,
+          "fixed": 401,
+          "long_pairs": 8,
+          "pairs": 187,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1087,
+          "better_recent": 170,
+          "broken": 235,
+          "fixed": 326,
+          "long_pairs": 13,
+          "pairs": 167,
+          "worse_recent": 195
+        },
+        "shuffle": {
+          "arms": 1080,
+          "better_recent": 408,
+          "broken": 372,
+          "fixed": 456,
+          "long_pairs": 24,
+          "pairs": 204,
+          "worse_recent": 440
+        }
+      },
+      "training_reward_bits": 2008
+    },
+    "retaildesk": {
+      "cost": {
+        "beyond_first": 897,
+        "chosen": 1735,
+        "draws": 2400,
+        "example_tape_bytes": 374910,
+        "flipped": 726,
+        "full_bytes": 710858,
+        "raw_rows": 200,
+        "retained": 45199,
+        "steps": 10669
+      },
+      "folds": [
+        {
+          "holdout": 18,
+          "policy_bytes": {
+            "credit": 179630,
+            "direct": 244598,
+            "shuffle": 179630
+          },
+          "tests": 69
+        },
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 178311,
+            "direct": 243340,
+            "shuffle": 178311
+          },
+          "tests": 68
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 180866,
+            "direct": 245428,
+            "shuffle": 180866
+          },
+          "tests": 68
+        },
+        {
+          "holdout": 20,
+          "policy_bytes": {
+            "credit": 183848,
+            "direct": 248407,
+            "shuffle": 183848
+          },
+          "tests": 73
+        },
+        {
+          "holdout": 21,
+          "policy_bytes": {
+            "credit": 173116,
+            "direct": 240757,
+            "shuffle": 173116
+          },
+          "tests": 57
+        }
+      ],
+      "groups": 44,
+      "long_count": 18,
+      "metrics": {
+        "blind": {
+          "arms": 1128,
+          "better_recent": 334,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 386
+        },
+        "challenged": {
+          "arms": 1092,
+          "better_recent": 252,
+          "broken": 238,
+          "fixed": 202,
+          "long_pairs": 11,
+          "pairs": 130,
+          "worse_recent": 340
+        },
+        "credit": {
+          "arms": 1248,
+          "better_recent": 336,
+          "broken": 396,
+          "fixed": 516,
+          "long_pairs": 84,
+          "pairs": 264,
+          "worse_recent": 268
+        },
+        "delayed": {
+          "arms": 1151,
+          "better_recent": 82,
+          "broken": 287,
+          "fixed": 310,
+          "long_pairs": 17,
+          "pairs": 187,
+          "worse_recent": 111
+        },
+        "direct": {
+          "arms": 1380,
+          "better_recent": 426,
+          "broken": 288,
+          "fixed": 540,
+          "long_pairs": 96,
+          "pairs": 312,
+          "worse_recent": 226
+        },
+        "from_start": {
+          "arms": 1144,
+          "better_recent": 217,
+          "broken": 307,
+          "fixed": 323,
+          "long_pairs": 17,
+          "pairs": 179,
+          "worse_recent": 253
+        },
+        "full_challenge": {
+          "arms": 1110,
+          "better_recent": 318,
+          "broken": 245,
+          "fixed": 227,
+          "long_pairs": 18,
+          "pairs": 144,
+          "worse_recent": 388
+        },
+        "full_robust": {
+          "arms": 1168,
+          "better_recent": 280,
+          "broken": 234,
+          "fixed": 274,
+          "long_pairs": 17,
+          "pairs": 175,
+          "worse_recent": 292
+        },
+        "recent": {
+          "arms": 1180,
+          "better_recent": 0,
+          "broken": 334,
+          "fixed": 386,
+          "long_pairs": 18,
+          "pairs": 213,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 1174,
+          "better_recent": 189,
+          "broken": 210,
+          "fixed": 256,
+          "long_pairs": 18,
+          "pairs": 177,
+          "worse_recent": 195
+        },
+        "shuffle": {
+          "arms": 1020,
+          "better_recent": 447,
+          "broken": 564,
+          "fixed": 456,
+          "long_pairs": 36,
+          "pairs": 180,
+          "worse_recent": 607
+        }
+      },
+      "training_reward_bits": 2158
+    },
+    "tabletop": {
+      "cost": {
+        "beyond_first": 1063,
+        "chosen": 1640,
+        "draws": 2400,
+        "example_tape_bytes": 364983,
+        "flipped": 518,
+        "full_bytes": 704390,
+        "raw_rows": 200,
+        "retained": 41533,
+        "steps": 7951
+      },
+      "folds": [
+        {
+          "holdout": 22,
+          "policy_bytes": {
+            "credit": 368675,
+            "direct": 812689,
+            "shuffle": 368675
+          },
+          "tests": 59
+        },
+        {
+          "holdout": 13,
+          "policy_bytes": {
+            "credit": 388175,
+            "direct": 822221,
+            "shuffle": 388175
+          },
+          "tests": 72
+        },
+        {
+          "holdout": 25,
+          "policy_bytes": {
+            "credit": 364621,
+            "direct": 790573,
+            "shuffle": 364621
+          },
+          "tests": 63
+        },
+        {
+          "holdout": 16,
+          "policy_bytes": {
+            "credit": 406583,
+            "direct": 866812,
+            "shuffle": 406583
+          },
+          "tests": 61
+        },
+        {
+          "holdout": 24,
+          "policy_bytes": {
+            "credit": 402308,
+            "direct": 863700,
+            "shuffle": 402308
+          },
+          "tests": 61
+        }
+      ],
+      "groups": 46,
+      "long_count": 26,
+      "metrics": {
+        "blind": {
+          "arms": 960,
+          "better_recent": 283,
+          "broken": 0,
+          "fixed": 0,
+          "long_pairs": 0,
+          "pairs": 0,
+          "worse_recent": 255
+        },
+        "challenged": {
+          "arms": 906,
+          "better_recent": 176,
+          "broken": 255,
+          "fixed": 201,
+          "long_pairs": 23,
+          "pairs": 120,
+          "worse_recent": 202
+        },
+        "credit": {
+          "arms": 1152,
+          "better_recent": 381,
+          "broken": 312,
+          "fixed": 504,
+          "long_pairs": 108,
+          "pairs": 264,
+          "worse_recent": 161
+        },
+        "delayed": {
+          "arms": 940,
+          "better_recent": 87,
+          "broken": 229,
+          "fixed": 209,
+          "long_pairs": 24,
+          "pairs": 135,
+          "worse_recent": 79
+        },
+        "direct": {
+          "arms": 1164,
+          "better_recent": 452,
+          "broken": 276,
+          "fixed": 480,
+          "long_pairs": 96,
+          "pairs": 228,
+          "worse_recent": 220
+        },
+        "from_start": {
+          "arms": 927,
+          "better_recent": 219,
+          "broken": 254,
+          "fixed": 221,
+          "long_pairs": 21,
+          "pairs": 117,
+          "worse_recent": 224
+        },
+        "full_challenge": {
+          "arms": 912,
+          "better_recent": 266,
+          "broken": 286,
+          "fixed": 238,
+          "long_pairs": 17,
+          "pairs": 133,
+          "worse_recent": 286
+        },
+        "full_robust": {
+          "arms": 948,
+          "better_recent": 247,
+          "broken": 223,
+          "fixed": 211,
+          "long_pairs": 19,
+          "pairs": 114,
+          "worse_recent": 231
+        },
+        "recent": {
+          "arms": 932,
+          "better_recent": 0,
+          "broken": 283,
+          "fixed": 255,
+          "long_pairs": 22,
+          "pairs": 145,
+          "worse_recent": 0
+        },
+        "robust": {
+          "arms": 932,
+          "better_recent": 146,
+          "broken": 219,
+          "fixed": 191,
+          "long_pairs": 21,
+          "pairs": 111,
+          "worse_recent": 146
+        },
+        "shuffle": {
+          "arms": 948,
+          "better_recent": 353,
+          "broken": 312,
+          "fixed": 300,
+          "long_pairs": 48,
+          "pairs": 156,
+          "worse_recent": 337
+        }
+      },
+      "training_reward_bits": 2122
+    }
+  },
+  "cost": {
+    "beyond_first": 7258,
+    "chosen": 14196,
+    "draws": 19200,
+    "example_tape_bytes": 3517458,
+    "flipped": 5126,
+    "full_bytes": 7330742,
+    "raw_rows": 1600,
+    "retained": 349010,
+    "steps": 81074
+  },
+  "d": 16,
+  "files": {
+    "carousel_mem.jsonl": "db4ce0e698beba95acee88ec7149feaf660459259b9913acaab5cafcb61ed5a4",
+    "carousel_pairs.jsonl": "4dbc44148ba030586507f515115415fad7581b8cab6a6be831724b1c3f3ec8b3",
+    "deskflow_mem.jsonl": "81ee94e5cad3f4ab8620d9ec30f7ec67cef93f46919960abbf5695f8b50775c6",
+    "deskflow_pairs.jsonl": "300360022b61a91634796e8b599f8c5a0aca45154fe287caff19cca211df9251",
+    "gatefold_mem.jsonl": "8e84bb08b9a00797b5b34241f488019d2164ea991cac55f6bff88326f2e5d253",
+    "gatefold_pairs.jsonl": "39835bee727b97154a58b741ee05e3fba1e7074a767e3056926d0cfa5895ab05",
+    "northwind_mem.jsonl": "b65b4156c624cfdc2f2492883f0ed9a0532f5ee90a29bc9d75d19e37981ae800",
+    "northwind_pairs.jsonl": "5ac4740bfc14b67d7e968b09afbdd5bd93146d83487f9c3c515c1784d6164804",
+    "pocketflow_mem.jsonl": "98646ff475466a4c1cd100a169324aee05b7065f5f39a431532415a5ebfa42b8",
+    "pocketflow_pairs.jsonl": "2914d98bf46e0cb8add342bedf02103bce62136ff5c742b6cdaa2424fe5fc4df",
+    "railplan_mem.jsonl": "36d2324037aca547a2eb2a87451ec99112f68005cba21dd9a724615f9143fc9a",
+    "railplan_pairs.jsonl": "0b8df299b1fa471b8b34c9eb2f460a73a417895c39a5f34f40003dc9b3cc6f1a",
+    "retaildesk_mem.jsonl": "8ef9db7d267d1100ec2ab8d08b738afd7a0e448f0431376e889588d1907ec5d5",
+    "retaildesk_pairs.jsonl": "ed3ca3dd587184a2b20ac2f7d4c8b8fed1a09500d805320f78cff1b8fea82c85",
+    "tabletop_mem.jsonl": "20e8b2b73eb8dfe0e45226dcb47dad1e3c6f627bb6f38e5e034b5309e7ba61cc",
+    "tabletop_pairs.jsonl": "3420864ea7c3925c5e58579cd1cba14db67862145d55a09e9b04fc4b4c94aafa"
+  },
+  "k": 4,
+  "repeats": 12,
+  "total": {
+    "blind": {
+      "arms": 8328,
+      "better_recent": 2385,
+      "broken": 0,
+      "fixed": 0,
+      "long_pairs": 0,
+      "pairs": 0,
+      "worse_recent": 2745
+    },
+    "challenged": {
+      "arms": 8278,
+      "better_recent": 1864,
+      "broken": 1905,
+      "fixed": 1855,
+      "long_pairs": 99,
+      "pairs": 1050,
+      "worse_recent": 2274
+    },
+    "credit": {
+      "arms": 10008,
+      "better_recent": 2790,
+      "broken": 2448,
+      "fixed": 4128,
+      "long_pairs": 636,
+      "pairs": 2292,
+      "worse_recent": 1470
+    },
+    "delayed": {
+      "arms": 8562,
+      "better_recent": 651,
+      "broken": 2049,
+      "fixed": 2283,
+      "long_pairs": 112,
+      "pairs": 1260,
+      "worse_recent": 777
+    },
+    "direct": {
+      "arms": 10464,
+      "better_recent": 3768,
+      "broken": 2280,
+      "fixed": 4416,
+      "long_pairs": 696,
+      "pairs": 2460,
+      "worse_recent": 1992
+    },
+    "from_start": {
+      "arms": 8544,
+      "better_recent": 1651,
+      "broken": 2110,
+      "fixed": 2326,
+      "long_pairs": 112,
+      "pairs": 1198,
+      "worse_recent": 1795
+    },
+    "full_challenge": {
+      "arms": 8260,
+      "better_recent": 2251,
+      "broken": 2024,
+      "fixed": 1956,
+      "long_pairs": 96,
+      "pairs": 1052,
+      "worse_recent": 2679
+    },
+    "full_robust": {
+      "arms": 8607,
+      "better_recent": 2070,
+      "broken": 1812,
+      "fixed": 2091,
+      "long_pairs": 126,
+      "pairs": 1131,
+      "worse_recent": 2151
+    },
+    "recent": {
+      "arms": 8688,
+      "better_recent": 0,
+      "broken": 2385,
+      "fixed": 2745,
+      "long_pairs": 124,
+      "pairs": 1398,
+      "worse_recent": 0
+    },
+    "robust": {
+      "arms": 8567,
+      "better_recent": 1414,
+      "broken": 1752,
+      "fixed": 1991,
+      "long_pairs": 124,
+      "pairs": 1127,
+      "worse_recent": 1535
+    },
+    "shuffle": {
+      "arms": 7668,
+      "better_recent": 3035,
+      "broken": 3648,
+      "fixed": 2988,
+      "long_pairs": 252,
+      "pairs": 1164,
+      "worse_recent": 4055
+    }
+  }
+}

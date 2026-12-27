@@ -1,0 +1,79 @@
+{
+  "cost": {
+    "changed": 303,
+    "expanded": 447,
+    "final": 2568,
+    "fits": 40,
+    "installs": 12800,
+    "protected": 1594,
+    "requested": 13694,
+    "retained": 148115,
+    "sum_model_bytes": 27711714
+  },
+  "counts": {
+    "adaptive": {
+      "arms": 3075,
+      "better_window": 166,
+      "broken": 618,
+      "fixed": 873,
+      "long_pairs": 142,
+      "pairs": 611,
+      "worse_window": 252
+    },
+    "earlier_new_head": {
+      "arms": 2928,
+      "better_window": 408,
+      "broken": 708,
+      "fixed": 816,
+      "long_pairs": 136,
+      "pairs": 516,
+      "worse_window": 641
+    },
+    "first": {
+      "arms": 2953,
+      "better_window": 426,
+      "broken": 515,
+      "fixed": 648,
+      "long_pairs": 138,
+      "pairs": 592,
+      "worse_window": 634
+    },
+    "full": {
+      "arms": 3336,
+      "better_window": 378,
+      "broken": 492,
+      "fixed": 1008,
+      "long_pairs": 212,
+      "pairs": 764,
+      "worse_window": 203
+    },
+    "old": {
+      "arms": 2820,
+      "better_window": 571,
+      "broken": 0,
+      "fixed": 0,
+      "long_pairs": 160,
+      "pairs": 568,
+      "worse_window": 912
+    },
+    "only_recent": {
+      "arms": 2999,
+      "better_window": 416,
+      "broken": 829,
+      "fixed": 1008,
+      "long_pairs": 56,
+      "pairs": 527,
+      "worse_window": 578
+    },
+    "persistent_recent": {
+      "arms": 3161,
+      "better_window": 0,
+      "broken": 571,
+      "fixed": 912,
+      "long_pairs": 157,
+      "pairs": 658,
+      "worse_window": 0
+    }
+  },
+  "repeats": 4
+}

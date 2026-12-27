@@ -1,0 +1,1230 @@
+{
+  "by_cut": {
+    "2": {
+      "a": 8,
+      "any_side": 8,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 9,
+      "matched": 0
+    },
+    "3": {
+      "a": 32,
+      "any_side": 32,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 36,
+      "matched": 0
+    },
+    "4": {
+      "a": 57,
+      "any_side": 57,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 67,
+      "matched": 0
+    },
+    "5": {
+      "a": 86,
+      "any_side": 86,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 99,
+      "matched": 0
+    },
+    "6": {
+      "a": 114,
+      "any_side": 114,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 134,
+      "matched": 0
+    },
+    "7": {
+      "a": 142,
+      "any_side": 142,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 173,
+      "matched": 0
+    },
+    "8": {
+      "a": 156,
+      "any_side": 156,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 190,
+      "matched": 0
+    },
+    "9": {
+      "a": 161,
+      "any_side": 161,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 195,
+      "matched": 0
+    },
+    "10": {
+      "a": 168,
+      "any_side": 168,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 204,
+      "matched": 0
+    },
+    "11": {
+      "a": 171,
+      "any_side": 171,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 208,
+      "matched": 0
+    },
+    "12": {
+      "a": 175,
+      "any_side": 175,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 212,
+      "matched": 0
+    },
+    "13": {
+      "a": 180,
+      "any_side": 180,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 217,
+      "matched": 0
+    },
+    "14": {
+      "a": 180,
+      "any_side": 180,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 217,
+      "matched": 0
+    },
+    "15": {
+      "a": 182,
+      "any_side": 182,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 220,
+      "matched": 0
+    },
+    "16": {
+      "a": 186,
+      "any_side": 186,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 226,
+      "matched": 0
+    },
+    "17": {
+      "a": 186,
+      "any_side": 186,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 227,
+      "matched": 0
+    },
+    "18": {
+      "a": 182,
+      "any_side": 182,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 222,
+      "matched": 0
+    },
+    "19": {
+      "a": 183,
+      "any_side": 183,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 225,
+      "matched": 0
+    },
+    "20": {
+      "a": 176,
+      "any_side": 176,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 217,
+      "matched": 0
+    },
+    "21": {
+      "a": 169,
+      "any_side": 169,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 210,
+      "matched": 0
+    },
+    "22": {
+      "a": 162,
+      "any_side": 162,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 205,
+      "matched": 0
+    },
+    "23": {
+      "a": 158,
+      "any_side": 158,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 198,
+      "matched": 0
+    },
+    "24": {
+      "a": 153,
+      "any_side": 153,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 194,
+      "matched": 0
+    },
+    "25": {
+      "a": 150,
+      "any_side": 150,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 188,
+      "matched": 0
+    },
+    "26": {
+      "a": 146,
+      "any_side": 146,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 186,
+      "matched": 0
+    },
+    "27": {
+      "a": 141,
+      "any_side": 141,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 180,
+      "matched": 0
+    },
+    "28": {
+      "a": 141,
+      "any_side": 141,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 178,
+      "matched": 0
+    },
+    "29": {
+      "a": 139,
+      "any_side": 139,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 174,
+      "matched": 0
+    },
+    "30": {
+      "a": 141,
+      "any_side": 141,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 174,
+      "matched": 0
+    },
+    "31": {
+      "a": 143,
+      "any_side": 143,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 181,
+      "matched": 0
+    },
+    "32": {
+      "a": 148,
+      "any_side": 148,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 189,
+      "matched": 0
+    },
+    "33": {
+      "a": 151,
+      "any_side": 151,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 190,
+      "matched": 0
+    },
+    "34": {
+      "a": 144,
+      "any_side": 144,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 185,
+      "matched": 0
+    },
+    "35": {
+      "a": 136,
+      "any_side": 136,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 176,
+      "matched": 0
+    },
+    "36": {
+      "a": 123,
+      "any_side": 123,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 168,
+      "matched": 0
+    },
+    "37": {
+      "a": 117,
+      "any_side": 117,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 160,
+      "matched": 0
+    },
+    "38": {
+      "a": 112,
+      "any_side": 112,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 158,
+      "matched": 0
+    },
+    "39": {
+      "a": 107,
+      "any_side": 107,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 153,
+      "matched": 0
+    },
+    "40": {
+      "a": 109,
+      "any_side": 109,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 158,
+      "matched": 0
+    },
+    "41": {
+      "a": 109,
+      "any_side": 109,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 157,
+      "matched": 0
+    },
+    "42": {
+      "a": 103,
+      "any_side": 103,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 161,
+      "matched": 0
+    },
+    "43": {
+      "a": 98,
+      "any_side": 98,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 156,
+      "matched": 0
+    },
+    "44": {
+      "a": 95,
+      "any_side": 95,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 153,
+      "matched": 0
+    },
+    "45": {
+      "a": 91,
+      "any_side": 91,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 146,
+      "matched": 0
+    },
+    "46": {
+      "a": 89,
+      "any_side": 89,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 141,
+      "matched": 0
+    },
+    "47": {
+      "a": 86,
+      "any_side": 86,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 132,
+      "matched": 0
+    },
+    "48": {
+      "a": 83,
+      "any_side": 83,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 130,
+      "matched": 0
+    },
+    "49": {
+      "a": 83,
+      "any_side": 83,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 129,
+      "matched": 0
+    },
+    "50": {
+      "a": 79,
+      "any_side": 79,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 116,
+      "matched": 0
+    },
+    "51": {
+      "a": 69,
+      "any_side": 69,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 105,
+      "matched": 0
+    },
+    "52": {
+      "a": 64,
+      "any_side": 64,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 91,
+      "matched": 0
+    },
+    "53": {
+      "a": 58,
+      "any_side": 58,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 87,
+      "matched": 0
+    },
+    "54": {
+      "a": 52,
+      "any_side": 52,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 78,
+      "matched": 0
+    },
+    "55": {
+      "a": 52,
+      "any_side": 52,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 77,
+      "matched": 0
+    },
+    "56": {
+      "a": 43,
+      "any_side": 43,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 75,
+      "matched": 0
+    },
+    "57": {
+      "a": 42,
+      "any_side": 42,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 71,
+      "matched": 0
+    },
+    "58": {
+      "a": 37,
+      "any_side": 37,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 65,
+      "matched": 0
+    },
+    "59": {
+      "a": 38,
+      "any_side": 38,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 57,
+      "matched": 0
+    },
+    "60": {
+      "a": 34,
+      "any_side": 34,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 52,
+      "matched": 0
+    },
+    "61": {
+      "a": 33,
+      "any_side": 33,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 49,
+      "matched": 0
+    },
+    "62": {
+      "a": 36,
+      "any_side": 36,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 51,
+      "matched": 0
+    },
+    "63": {
+      "a": 36,
+      "any_side": 36,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 50,
+      "matched": 0
+    },
+    "64": {
+      "a": 33,
+      "any_side": 33,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 47,
+      "matched": 0
+    },
+    "65": {
+      "a": 34,
+      "any_side": 34,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 50,
+      "matched": 0
+    },
+    "66": {
+      "a": 30,
+      "any_side": 30,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 48,
+      "matched": 0
+    },
+    "67": {
+      "a": 29,
+      "any_side": 29,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 50,
+      "matched": 0
+    },
+    "68": {
+      "a": 28,
+      "any_side": 28,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 48,
+      "matched": 0
+    },
+    "69": {
+      "a": 25,
+      "any_side": 25,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 44,
+      "matched": 0
+    },
+    "70": {
+      "a": 19,
+      "any_side": 19,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 39,
+      "matched": 0
+    },
+    "71": {
+      "a": 17,
+      "any_side": 17,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 36,
+      "matched": 0
+    },
+    "72": {
+      "a": 17,
+      "any_side": 17,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 30,
+      "matched": 0
+    },
+    "73": {
+      "a": 16,
+      "any_side": 16,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 27,
+      "matched": 0
+    },
+    "74": {
+      "a": 17,
+      "any_side": 17,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 25,
+      "matched": 0
+    },
+    "75": {
+      "a": 16,
+      "any_side": 16,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 23,
+      "matched": 0
+    },
+    "76": {
+      "a": 15,
+      "any_side": 15,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 21,
+      "matched": 0
+    },
+    "77": {
+      "a": 14,
+      "any_side": 14,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 19,
+      "matched": 0
+    },
+    "78": {
+      "a": 15,
+      "any_side": 15,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 19,
+      "matched": 0
+    },
+    "79": {
+      "a": 16,
+      "any_side": 16,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 17,
+      "matched": 0
+    },
+    "80": {
+      "a": 15,
+      "any_side": 15,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 18,
+      "matched": 0
+    },
+    "81": {
+      "a": 18,
+      "any_side": 18,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 22,
+      "matched": 0
+    },
+    "82": {
+      "a": 17,
+      "any_side": 17,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 22,
+      "matched": 0
+    },
+    "83": {
+      "a": 17,
+      "any_side": 17,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 22,
+      "matched": 0
+    },
+    "84": {
+      "a": 15,
+      "any_side": 15,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 19,
+      "matched": 0
+    },
+    "85": {
+      "a": 13,
+      "any_side": 13,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 18,
+      "matched": 0
+    },
+    "86": {
+      "a": 12,
+      "any_side": 12,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 15,
+      "matched": 0
+    },
+    "87": {
+      "a": 11,
+      "any_side": 11,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 17,
+      "matched": 0
+    },
+    "88": {
+      "a": 9,
+      "any_side": 9,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 15,
+      "matched": 0
+    },
+    "89": {
+      "a": 10,
+      "any_side": 10,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 14,
+      "matched": 0
+    },
+    "90": {
+      "a": 6,
+      "any_side": 6,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 12,
+      "matched": 0
+    },
+    "91": {
+      "a": 10,
+      "any_side": 10,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 14,
+      "matched": 0
+    },
+    "92": {
+      "a": 10,
+      "any_side": 10,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 13,
+      "matched": 0
+    },
+    "93": {
+      "a": 12,
+      "any_side": 12,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 15,
+      "matched": 0
+    },
+    "94": {
+      "a": 12,
+      "any_side": 12,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 14,
+      "matched": 0
+    },
+    "95": {
+      "a": 13,
+      "any_side": 13,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 14,
+      "matched": 0
+    },
+    "96": {
+      "a": 13,
+      "any_side": 13,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 13,
+      "matched": 0
+    },
+    "97": {
+      "a": 12,
+      "any_side": 12,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 12,
+      "matched": 0
+    },
+    "98": {
+      "a": 10,
+      "any_side": 10,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 12,
+      "matched": 0
+    },
+    "99": {
+      "a": 9,
+      "any_side": 9,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 11,
+      "matched": 0
+    },
+    "100": {
+      "a": 5,
+      "any_side": 5,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 7,
+      "matched": 0
+    },
+    "101": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 6,
+      "matched": 0
+    },
+    "102": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 6,
+      "matched": 0
+    },
+    "103": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 7,
+      "matched": 0
+    },
+    "104": {
+      "a": 2,
+      "any_side": 2,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 5,
+      "matched": 0
+    },
+    "105": {
+      "a": 3,
+      "any_side": 3,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 4,
+      "matched": 0
+    },
+    "106": {
+      "a": 3,
+      "any_side": 3,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 4,
+      "matched": 0
+    },
+    "107": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 5,
+      "matched": 0
+    },
+    "108": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 5,
+      "matched": 0
+    },
+    "109": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 5,
+      "matched": 0
+    },
+    "110": {
+      "a": 4,
+      "any_side": 4,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 5,
+      "matched": 0
+    },
+    "111": {
+      "a": 3,
+      "any_side": 3,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 4,
+      "matched": 0
+    },
+    "112": {
+      "a": 1,
+      "any_side": 1,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 2,
+      "matched": 0
+    },
+    "113": {
+      "a": 1,
+      "any_side": 1,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "114": {
+      "a": 2,
+      "any_side": 2,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 2,
+      "matched": 0
+    },
+    "115": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "161": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "162": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "163": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "164": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "165": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "166": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "167": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "168": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "169": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "170": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "171": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "172": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    },
+    "173": {
+      "a": 0,
+      "any_side": 0,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1,
+      "matched": 0
+    }
+  },
+  "by_domain_pair_cuts": {
+    "carousel": {
+      "a": 742,
+      "any_side": 742,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 970,
+      "matched": 0
+    },
+    "deskflow": {
+      "a": 1108,
+      "any_side": 1108,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1349,
+      "matched": 0
+    },
+    "gatefold": {
+      "a": 1101,
+      "any_side": 1101,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1476,
+      "matched": 0
+    },
+    "northwind": {
+      "a": 946,
+      "any_side": 946,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1412,
+      "matched": 0
+    },
+    "pocketflow": {
+      "a": 984,
+      "any_side": 984,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1292,
+      "matched": 0
+    },
+    "railplan": {
+      "a": 920,
+      "any_side": 920,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1342,
+      "matched": 0
+    },
+    "retaildesk": {
+      "a": 903,
+      "any_side": 903,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1184,
+      "matched": 0
+    },
+    "tabletop": {
+      "a": 954,
+      "any_side": 954,
+      "b": 0,
+      "both": 0,
+      "common": 0,
+      "eligible": 1144,
+      "matched": 0
+    }
+  },
+  "summary_pair_cuts": {
+    "a": 7658,
+    "any_side": 7658,
+    "b": 0,
+    "both": 0,
+    "common": 0,
+    "eligible": 10169,
+    "matched": 0
+  }
+}
