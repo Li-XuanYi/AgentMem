@@ -1,0 +1,672 @@
+[
+  {
+    "credit_table_bytes": 2456,
+    "generated": 8,
+    "jobs": 128,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 105,
+    "proof": {
+      "counterexample": [
+        3
+      ],
+      "pairs": 1
+    },
+    "runtime_bytes": 1,
+    "seed": 11,
+    "symbols": 12,
+    "uncovered": 2,
+    "waves": [
+      [
+        3,
+        69
+      ],
+      [
+        4,
+        45
+      ],
+      [
+        1,
+        12
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 2392,
+    "generated": 6,
+    "jobs": 128,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 81,
+    "proof": {
+      "counterexample": [
+        0
+      ],
+      "pairs": 1
+    },
+    "runtime_bytes": 1,
+    "seed": 29,
+    "symbols": 12,
+    "uncovered": 18,
+    "waves": [
+      [
+        4,
+        86
+      ],
+      [
+        2,
+        24
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 2458,
+    "generated": 6,
+    "jobs": 128,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 82,
+    "proof": {
+      "counterexample": [
+        5
+      ],
+      "pairs": 1
+    },
+    "runtime_bytes": 1,
+    "seed": 43,
+    "symbols": 12,
+    "uncovered": 19,
+    "waves": [
+      [
+        3,
+        74
+      ],
+      [
+        2,
+        27
+      ],
+      [
+        1,
+        8
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 2567,
+    "generated": 8,
+    "jobs": 128,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 96,
+    "proof": {
+      "counterexample": [
+        4
+      ],
+      "pairs": 2
+    },
+    "runtime_bytes": 1,
+    "seed": 11,
+    "symbols": 16,
+    "uncovered": 20,
+    "waves": [
+      [
+        4,
+        74
+      ],
+      [
+        4,
+        34
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 2534,
+    "generated": 11,
+    "jobs": 128,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 145,
+    "proof": {
+      "counterexample": [
+        13
+      ],
+      "pairs": 3
+    },
+    "runtime_bytes": 2,
+    "seed": 29,
+    "symbols": 16,
+    "uncovered": 10,
+    "waves": [
+      [
+        4,
+        71
+      ],
+      [
+        3,
+        25
+      ],
+      [
+        4,
+        22
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 2664,
+    "generated": 8,
+    "jobs": 128,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 112,
+    "proof": {
+      "counterexample": [
+        0
+      ],
+      "pairs": 1
+    },
+    "runtime_bytes": 1,
+    "seed": 43,
+    "symbols": 16,
+    "uncovered": 20,
+    "waves": [
+      [
+        5,
+        79
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        1,
+        5
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 64083,
+    "decoded_example": {
+      "adapter": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "program": [
+        [
+          0,
+          [
+            2,
+            6,
+            8
+          ],
+          2
+        ],
+        [
+          6,
+          [
+            0,
+            2,
+            8
+          ],
+          1
+        ],
+        [
+          2,
+          [
+            0,
+            6,
+            8
+          ],
+          0
+        ],
+        [
+          5,
+          [
+            1,
+            4,
+            7
+          ],
+          1
+        ],
+        [
+          1,
+          [
+            4,
+            5,
+            7
+          ],
+          2
+        ],
+        [
+          7,
+          [
+            1,
+            4,
+            5
+          ],
+          0
+        ],
+        [
+          11,
+          [
+            3,
+            10
+          ],
+          1
+        ],
+        [
+          3,
+          [
+            10,
+            11
+          ],
+          0
+        ],
+        [
+          10,
+          [
+            3,
+            11
+          ],
+          2
+        ]
+      ]
+    },
+    "falsification": {
+      "counts": {
+        "deletions": 24,
+        "no_separation": 9,
+        "supported": 15,
+        "trials": 15
+      },
+      "example": {
+        "choice": 0,
+        "other": 2,
+        "outcome": 1,
+        "remove": 2,
+        "rule": 0,
+        "test": [
+          3,
+          0,
+          2
+        ]
+      }
+    },
+    "generated": 9,
+    "jobs": 4000,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 127,
+    "proof": {
+      "counterexample": null,
+      "pairs": 48
+    },
+    "runtime_bytes": 2,
+    "seed": 11,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 4,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 12,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        2209
+      ],
+      [
+        3,
+        1002
+      ],
+      [
+        3,
+        789
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 63615,
+    "falsification": {
+      "counts": {
+        "deletions": 24,
+        "no_separation": 9,
+        "supported": 15,
+        "trials": 15
+      },
+      "example": {
+        "choice": 0,
+        "other": 1,
+        "outcome": 1,
+        "remove": 1,
+        "rule": 0,
+        "test": [
+          3,
+          10,
+          1
+        ]
+      }
+    },
+    "generated": 9,
+    "jobs": 4000,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 127,
+    "proof": {
+      "counterexample": null,
+      "pairs": 48
+    },
+    "runtime_bytes": 2,
+    "seed": 29,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 6,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 12,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        2246
+      ],
+      [
+        3,
+        995
+      ],
+      [
+        3,
+        759
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 62608,
+    "falsification": {
+      "counts": {
+        "deletions": 24,
+        "no_separation": 9,
+        "supported": 15,
+        "trials": 15
+      },
+      "example": {
+        "choice": 0,
+        "other": 1,
+        "outcome": 1,
+        "remove": 2,
+        "rule": 0,
+        "test": [
+          5,
+          1,
+          2
+        ]
+      }
+    },
+    "generated": 9,
+    "jobs": 4000,
+    "layers": 3,
+    "orderless_dead": 12,
+    "program_bytes": 127,
+    "proof": {
+      "counterexample": null,
+      "pairs": 48
+    },
+    "runtime_bytes": 2,
+    "seed": 43,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 4,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 12,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        2172
+      ],
+      [
+        3,
+        1026
+      ],
+      [
+        3,
+        802
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 70855,
+    "falsification": {
+      "counts": {
+        "deletions": 33,
+        "no_separation": 12,
+        "supported": 21,
+        "trials": 21
+      },
+      "example": {
+        "choice": 1,
+        "other": 0,
+        "outcome": 1,
+        "remove": 3,
+        "rule": 0,
+        "test": [
+          0,
+          2,
+          3
+        ]
+      }
+    },
+    "generated": 12,
+    "jobs": 4000,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 181,
+    "proof": {
+      "counterexample": null,
+      "pairs": 192
+    },
+    "runtime_bytes": 2,
+    "seed": 11,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 5,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 16,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        1827
+      ],
+      [
+        3,
+        1031
+      ],
+      [
+        3,
+        562
+      ],
+      [
+        3,
+        580
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 71033,
+    "falsification": {
+      "counts": {
+        "deletions": 33,
+        "no_separation": 12,
+        "supported": 21,
+        "trials": 21
+      },
+      "example": {
+        "choice": 2,
+        "other": 1,
+        "outcome": 1,
+        "remove": 4,
+        "rule": 0,
+        "test": [
+          3,
+          10,
+          4
+        ]
+      }
+    },
+    "generated": 12,
+    "jobs": 4000,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 181,
+    "proof": {
+      "counterexample": null,
+      "pairs": 192
+    },
+    "runtime_bytes": 2,
+    "seed": 29,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 7,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 16,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        1878
+      ],
+      [
+        3,
+        976
+      ],
+      [
+        3,
+        513
+      ],
+      [
+        3,
+        633
+      ]
+    ]
+  },
+  {
+    "credit_table_bytes": 70940,
+    "falsification": {
+      "counts": {
+        "deletions": 33,
+        "no_separation": 12,
+        "supported": 21,
+        "trials": 21
+      },
+      "example": {
+        "choice": 2,
+        "other": 0,
+        "outcome": 1,
+        "remove": 11,
+        "rule": 0,
+        "test": [
+          0,
+          3,
+          11
+        ]
+      }
+    },
+    "generated": 12,
+    "jobs": 4000,
+    "layers": 4,
+    "orderless_dead": 16,
+    "program_bytes": 181,
+    "proof": {
+      "counterexample": null,
+      "pairs": 192
+    },
+    "runtime_bytes": 2,
+    "seed": 43,
+    "stress": {
+      "jobs": 16,
+      "latest_value": 4,
+      "learner": 16,
+      "no_resets": 0,
+      "snapshot_before_override": 8
+    },
+    "symbols": 16,
+    "uncovered": 0,
+    "waves": [
+      [
+        3,
+        1919
+      ],
+      [
+        3,
+        937
+      ],
+      [
+        3,
+        563
+      ],
+      [
+        3,
+        581
+      ]
+    ]
+  }
+]

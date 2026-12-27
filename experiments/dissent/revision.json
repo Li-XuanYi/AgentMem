@@ -1,0 +1,167 @@
+{
+  "exploratory": true,
+  "leave_one_repository_out": [
+    {
+      "audit": {
+        "bytes_flat": 1399,
+        "bytes_pooled": 1377,
+        "groups": 45,
+        "offline_min": 14,
+        "queries": {
+          "all": 151,
+          "backward": 39,
+          "contrast": 18,
+          "coverage": 18,
+          "forward": 43
+        },
+        "survivors": 12,
+        "terms": 48
+      },
+      "held_out": "fastapi/fastapi",
+      "new_terms": 1375,
+      "program_bytes": 17716,
+      "scores": {
+        "cases": 33,
+        "default": 17,
+        "expanded": 17,
+        "expanded_fix": 3,
+        "expanded_loss": 0,
+        "expanded_nondefault": 0,
+        "original": 14,
+        "revised": 17,
+        "revised_fix": 3,
+        "revised_loss": 0,
+        "revised_nondefault": 1
+      }
+    },
+    {
+      "audit": {
+        "bytes_flat": 1295,
+        "bytes_pooled": 1315,
+        "groups": 47,
+        "offline_min": 20,
+        "queries": {
+          "all": 135,
+          "backward": 46,
+          "contrast": 26,
+          "coverage": 27,
+          "forward": 45
+        },
+        "survivors": 12,
+        "terms": 48
+      },
+      "held_out": "langchain-ai/langchain",
+      "new_terms": 1291,
+      "program_bytes": 16556,
+      "scores": {
+        "cases": 49,
+        "default": 28,
+        "expanded": 28,
+        "expanded_fix": 1,
+        "expanded_loss": 0,
+        "expanded_nondefault": 0,
+        "original": 27,
+        "revised": 28,
+        "revised_fix": 1,
+        "revised_loss": 0,
+        "revised_nondefault": 1
+      }
+    },
+    {
+      "audit": {
+        "bytes_flat": 1334,
+        "bytes_pooled": 1354,
+        "groups": 47,
+        "offline_min": 19,
+        "queries": {
+          "all": 141,
+          "backward": 44,
+          "contrast": 22,
+          "coverage": 23,
+          "forward": 54
+        },
+        "survivors": 11,
+        "terms": 48
+      },
+      "held_out": "pydantic/pydantic",
+      "new_terms": 1131,
+      "program_bytes": 14737,
+      "scores": {
+        "cases": 43,
+        "default": 27,
+        "expanded": 27,
+        "expanded_fix": 3,
+        "expanded_loss": 0,
+        "expanded_nondefault": 0,
+        "original": 24,
+        "revised": 27,
+        "revised_fix": 3,
+        "revised_loss": 0,
+        "revised_nondefault": 0
+      }
+    },
+    {
+      "audit": {
+        "bytes_flat": 1230,
+        "bytes_pooled": 1218,
+        "groups": 45,
+        "offline_min": 17,
+        "queries": {
+          "all": 125,
+          "backward": 37,
+          "contrast": 20,
+          "coverage": 18,
+          "forward": 43
+        },
+        "survivors": 14,
+        "terms": 48
+      },
+      "held_out": "run-llama/llama_index",
+      "new_terms": 1117,
+      "program_bytes": 14106,
+      "scores": {
+        "cases": 59,
+        "default": 33,
+        "expanded": 33,
+        "expanded_fix": 12,
+        "expanded_loss": 0,
+        "expanded_nondefault": 0,
+        "original": 21,
+        "revised": 30,
+        "revised_fix": 10,
+        "revised_loss": 1,
+        "revised_nondefault": 5
+      }
+    }
+  ],
+  "old_only": {
+    "bytes_flat": 1613,
+    "bytes_pooled": 1627,
+    "groups": 47,
+    "offline_min": 17,
+    "queries": {
+      "all": 184,
+      "backward": 44,
+      "contrast": 20,
+      "coverage": 21,
+      "forward": 47,
+      "random_mean": 38.875,
+      "random_min": 30
+    },
+    "survivors": 11,
+    "terms": 48
+  },
+  "transferred": {
+    "cases": 184,
+    "default": 105,
+    "expanded": 105,
+    "expanded_fix": 19,
+    "expanded_loss": 0,
+    "expanded_nondefault": 0,
+    "original": 86,
+    "revised": 102,
+    "revised_fix": 17,
+    "revised_loss": 1,
+    "revised_nondefault": 7
+  }
+}

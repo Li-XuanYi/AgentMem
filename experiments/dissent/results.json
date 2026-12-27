@@ -1,0 +1,292 @@
+{
+  "predictions": "1cfb051685d09596f02a2848c57d41f05b24d8f21da69ccdb5fff2fa6de6b422",
+  "scores": {
+    "hard": {
+      "hits": {
+        "BLOCK": 46,
+        "DELETE_OR_FORGET": 45,
+        "ESCALATE": 45,
+        "MARK_UNRESOLVED": 46,
+        "NO_WRITE": 45,
+        "REJECT_NEW_MEMORY": 45,
+        "RESTORE_OR_RELEASE": 45,
+        "RESTRICT_SCOPE": 46,
+        "REVISE": 137
+      },
+      "policies": {
+        "cells": {
+          "correct": 500,
+          "losses": 0,
+          "repairs": 0
+        },
+        "default": {
+          "correct": 137,
+          "losses": 0,
+          "repairs": 363
+        },
+        "flat": {
+          "correct": 500,
+          "losses": 0,
+          "repairs": 0
+        },
+        "last": {
+          "correct": 137,
+          "losses": 0,
+          "repairs": 363
+        },
+        "locked": {
+          "correct": 500,
+          "losses": 0,
+          "repairs": 0
+        },
+        "nearest": {
+          "correct": 449,
+          "losses": 0,
+          "repairs": 51
+        },
+        "shuffle": {
+          "correct": 137,
+          "losses": 0,
+          "repairs": 363
+        }
+      },
+      "tasks": 500,
+      "truth": {
+        "BLOCK": 46,
+        "DELETE_OR_FORGET": 45,
+        "ESCALATE": 45,
+        "MARK_UNRESOLVED": 46,
+        "NO_WRITE": 45,
+        "REJECT_NEW_MEMORY": 45,
+        "RESTORE_OR_RELEASE": 45,
+        "RESTRICT_SCOPE": 46,
+        "REVISE": 137
+      }
+    },
+    "real_world": {
+      "hits": {
+        "REVISE": 86
+      },
+      "policies": {
+        "cells": {
+          "correct": 86,
+          "losses": 0,
+          "repairs": 0
+        },
+        "default": {
+          "correct": 105,
+          "losses": 19,
+          "repairs": 0
+        },
+        "flat": {
+          "correct": 86,
+          "losses": 0,
+          "repairs": 0
+        },
+        "last": {
+          "correct": 60,
+          "losses": 6,
+          "repairs": 32
+        },
+        "locked": {
+          "correct": 86,
+          "losses": 0,
+          "repairs": 0
+        },
+        "nearest": {
+          "correct": 50,
+          "losses": 12,
+          "repairs": 48
+        },
+        "shuffle": {
+          "correct": 105,
+          "losses": 19,
+          "repairs": 0
+        }
+      },
+      "tasks": 184,
+      "truth": {
+        "REJECT_NEW_MEMORY": 29,
+        "RESTORE_OR_RELEASE": 26,
+        "RESTRICT_SCOPE": 24,
+        "REVISE": 105
+      }
+    },
+    "synthetic": {
+      "hits": {
+        "BLOCK": 273,
+        "DELETE_OR_FORGET": 272,
+        "ESCALATE": 273,
+        "MARK_UNRESOLVED": 273,
+        "NO_WRITE": 272,
+        "REJECT_NEW_MEMORY": 273,
+        "RESTORE_OR_RELEASE": 272,
+        "RESTRICT_SCOPE": 273,
+        "REVISE": 819
+      },
+      "policies": {
+        "cells": {
+          "correct": 3000,
+          "losses": 0,
+          "repairs": 0
+        },
+        "default": {
+          "correct": 819,
+          "losses": 0,
+          "repairs": 2181
+        },
+        "flat": {
+          "correct": 3000,
+          "losses": 0,
+          "repairs": 0
+        },
+        "last": {
+          "correct": 819,
+          "losses": 0,
+          "repairs": 2181
+        },
+        "locked": {
+          "correct": 3000,
+          "losses": 0,
+          "repairs": 0
+        },
+        "nearest": {
+          "correct": 2694,
+          "losses": 0,
+          "repairs": 306
+        },
+        "shuffle": {
+          "correct": 819,
+          "losses": 0,
+          "repairs": 2181
+        }
+      },
+      "tasks": 3000,
+      "truth": {
+        "BLOCK": 273,
+        "DELETE_OR_FORGET": 272,
+        "ESCALATE": 273,
+        "MARK_UNRESOLVED": 273,
+        "NO_WRITE": 272,
+        "REJECT_NEW_MEMORY": 273,
+        "RESTORE_OR_RELEASE": 272,
+        "RESTRICT_SCOPE": 273,
+        "REVISE": 819
+      }
+    }
+  },
+  "training": {
+    "attempts": "4d7facf8ce10ee67a2a75033df49c9416794e2de3d317d8de968e3b5d1eed44d",
+    "checkpoints": [
+      [
+        1,
+        384,
+        891
+      ],
+      [
+        33,
+        3060,
+        6679
+      ],
+      [
+        33,
+        3192,
+        7881
+      ],
+      [
+        32,
+        3174,
+        8444
+      ],
+      [
+        34,
+        3362,
+        8804
+      ],
+      [
+        41,
+        3942,
+        9882
+      ],
+      [
+        43,
+        4112,
+        10240
+      ],
+      [
+        43,
+        4170,
+        10674
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ],
+      [
+        46,
+        4391,
+        10956
+      ]
+    ],
+    "correct_attempts": 51,
+    "merges": 53,
+    "program_digest": "c30b1d772e048b35cd1b6b8c9c2a3536e0a94e9fa944bce4c4117ae0dd30fff4",
+    "settled_groups": 10,
+    "splits": 35,
+    "success_archive_bytes": 30914,
+    "vocabulary": 151,
+    "voter_json_bytes": 552,
+    "voter_terms": 48
+  }
+}

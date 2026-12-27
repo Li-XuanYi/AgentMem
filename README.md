@@ -58,6 +58,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Learning updates from joint outcomes](experiments/twins/) | Coupled random inputs, one delayed reward per stream and separately billed calibration | Tests that compose into a memory update under a finite group assumption. A separate [60-order audit](experiments/twins/REFUNDS.md) checks which refund details a normal lookup can recover. |
 | [Memory that supports later credit tests](experiments/faults/) | Independent jobs, one-bit streaming tests and a final binary response | A compiler for archives with reproducible tests, a certificate when a larger archive cannot help, and separate tests on SQLite transactions. |
 | [Which version still applies?](experiments/versions/) | Logged calendar decisions, constructed refund branches and selectively revealed outcomes | Seven matched retrieval failures and an estimator for gains and losses from a changed acceptance rule. A fixed latest-value ledger solves both template checks. |
+| [Learning from pending feedback](experiments/dissent/) | One attempted operation and one delayed bit per task | A compiler for distinguishing hypotheses, a query bound and a separate experiment that induces reset rules. Public-source transfer remains below the default action. |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.

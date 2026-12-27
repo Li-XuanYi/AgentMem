@@ -1,0 +1,43 @@
+{
+  "exploratory": true,
+  "extra_json_bytes": 480,
+  "full_blocks": 12,
+  "opened": {
+    "backward": 500,
+    "contrast": 500,
+    "forward": 500
+  },
+  "prediction_digest": "b6da38f86f5b17e645a1c7b7daf3f913729369ba380d2ea61de07336e3a4f2e7",
+  "splits": {
+    "hard": {
+      "any_whole": 500,
+      "changed": 0,
+      "correct": 500,
+      "losses": 0,
+      "nondefault": 363,
+      "partial": 0,
+      "repairs": 0,
+      "tasks": 500
+    },
+    "real_world": {
+      "any_whole": 1,
+      "changed": 25,
+      "correct": 104,
+      "losses": 0,
+      "nondefault": 1,
+      "partial": 184,
+      "repairs": 18,
+      "tasks": 184
+    },
+    "synthetic": {
+      "any_whole": 3000,
+      "changed": 0,
+      "correct": 3000,
+      "losses": 0,
+      "nondefault": 2181,
+      "partial": 0,
+      "repairs": 0,
+      "tasks": 3000
+    }
+  }
+}
