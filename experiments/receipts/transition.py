@@ -8,6 +8,7 @@ from itertools import product
 import json
 from pathlib import Path
 
+from .attribution import attempt
 from .replay import Sandbox, requests
 
 ERRORS = ("duplicate_attempts", "omitted", "wrong_withdrawal")
@@ -15,9 +16,12 @@ COUNTS = ("omitted_orders", "revoked_orders")
 MODES = ("history", "order", "stale")
 
 
-def replay(sim, pair, state, action):
+def replay(sim, pair, state, action, *, events=None, proposals=None):
     if len(action) != 2 or any(bit not in (0, 1) for bit in action):
         raise ValueError("invalid plan")
+    proposals = pair if proposals is None else proposals
+    if len(proposals) != 2 or any(p["order_id"] != r["order_id"] for p, r in zip(proposals, pair)):
+        raise ValueError("proposals must preserve the two selected orders")
     db, goal = sim.fresh(pair), sim.fresh(pair)
     for req, status in zip(pair, state, strict=True):
         if status == "d":
@@ -26,10 +30,14 @@ def replay(sim, pair, state, action):
             sim.apply(goal, req)
     duplicates = errors = 0
     omitted = revoked = 0
-    for req, status, submit in zip(pair, state, action, strict=True):
+    for index, (req, status, submit) in enumerate(zip(pair, state, action, strict=True)):
         if submit:
-            duplicates += status == "d"
-            errors += sim.exchange(db, **req).startswith("Error")
+            event = attempt(sim, db, req, proposals[index], goal["orders"][req["order_id"]],
+                            authorized=status != "w")
+            duplicates += event["prior_exchange"]
+            errors += event["tool_error"]
+            if events is not None:
+                events.append(dict(order=index, **event))
         ref = req["order_id"]
         actual = db["orders"][ref]
         omitted += status != "w" and actual.get("exchange_items") != goal["orders"][ref]["exchange_items"]
@@ -61,10 +69,19 @@ def audit(root, records, details=False):
             raise ValueError(f"unexpected or repeated case: {key}")
         remaining.remove(key)
         group = report[mode]
-        results = []
+        results, attempts = [], {}
         for name in ("direct", "protected"):
             plan = plans[name]
-            result = replay(sim, pairs[task], state, plan["action"])
+            attempts[name] = []
+            result = replay(sim, pairs[task], state, plan["action"], events=attempts[name])
+            stats = group.setdefault("attempts", {}).setdefault(name, Counter(
+                correct_after_exchange=0, wrong_after_exchange=0))
+            for event in attempts[name]:
+                stats["n"] += 1
+                stats.update({k: int(v) for k, v in event.items() if k != "order"})
+                if event["prior_exchange"]:
+                    field = "correct_after_exchange" if event["parameters_correct"] else "wrong_after_exchange"
+                    stats[field] += 1
             if {k: result[k] for k in ("solved", *ERRORS)} != plan["expected"]:
                 raise ValueError(f"disagreement: {key} {name}: {result} vs {plan['expected']}")
             group.setdefault(name, Counter()).update(result)
@@ -77,7 +94,7 @@ def audit(root, records, details=False):
         counts = [sum(r[k] for k in ("duplicate_attempts", *COUNTS)) for r in results]
         group.setdefault("affected_orders", Counter())[f"{counts[0]}->{counts[1]}"] += 1
         if details:
-            rows.append(dict(key=key, transition=transition, old=old, new=new, changes=delta))
+            rows.append(dict(key=key, transition=transition, old=old, new=new, changes=delta, attempts=attempts))
     if remaining:
         raise ValueError(f"missing {len(remaining)} pairs")
     if details:
