@@ -1,0 +1,1023 @@
+{
+  "deployment": {
+    "reader_bits": 32,
+    "record_bits": 1,
+    "writer_bits": 4
+  },
+  "per_writer": 128,
+  "posthoc_overlap": {
+    "1": {
+      "optimal_writers": [
+        10,
+        12
+      ],
+      "outcomes": {
+        "0": {
+          "calls": 56,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 4,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 0,
+          "success": 124
+        },
+        "10": {
+          "calls": 28,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 2,
+          "success": 126
+        },
+        "12": {
+          "calls": 28,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 126
+        },
+        "14": {
+          "calls": 42,
+          "cases": 128,
+          "false_execute": 2,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 2,
+          "success": 126
+        },
+        "2": {
+          "calls": 42,
+          "cases": 128,
+          "false_execute": 1,
+          "miss": 1,
+          "redundant": 0,
+          "regressed": 1,
+          "repaired": 1,
+          "success": 126
+        },
+        "4": {
+          "calls": 42,
+          "cases": 128,
+          "false_execute": 1,
+          "miss": 1,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 2,
+          "success": 126
+        },
+        "6": {
+          "calls": 64,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 128
+        },
+        "8": {
+          "calls": 42,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 1,
+          "repaired": 1,
+          "success": 126
+        }
+      },
+      "weighted_cases": 128
+    },
+    "7": {
+      "optimal_writers": [
+        6
+      ],
+      "outcomes": {
+        "0": {
+          "calls": 8,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 28,
+          "redundant": 0,
+          "regressed": 14,
+          "repaired": 0,
+          "success": 100
+        },
+        "10": {
+          "calls": 4,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 14,
+          "redundant": 0,
+          "regressed": 14,
+          "repaired": 14,
+          "success": 114
+        },
+        "12": {
+          "calls": 4,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 14,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 114
+        },
+        "14": {
+          "calls": 6,
+          "cases": 128,
+          "false_execute": 14,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 14,
+          "repaired": 14,
+          "success": 114
+        },
+        "2": {
+          "calls": 6,
+          "cases": 128,
+          "false_execute": 7,
+          "miss": 7,
+          "redundant": 0,
+          "regressed": 7,
+          "repaired": 7,
+          "success": 114
+        },
+        "4": {
+          "calls": 6,
+          "cases": 128,
+          "false_execute": 7,
+          "miss": 7,
+          "redundant": 0,
+          "regressed": 14,
+          "repaired": 14,
+          "success": 114
+        },
+        "6": {
+          "calls": 64,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 14,
+          "success": 128
+        },
+        "8": {
+          "calls": 6,
+          "cases": 128,
+          "false_execute": 0,
+          "miss": 14,
+          "redundant": 0,
+          "regressed": 7,
+          "repaired": 7,
+          "success": 114
+        }
+      },
+      "weighted_cases": 128
+    }
+  },
+  "regimes": {
+    "cross": {
+      "fixed": {
+        "always_verify": {
+          "calls": 16,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 8,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 16
+        },
+        "full_history": {
+          "calls": 0,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 16
+        },
+        "ledger_A": {
+          "calls": 0,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 2,
+          "success": 14
+        },
+        "no_memory": {
+          "calls": 0,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 4,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 0,
+          "success": 12
+        },
+        "parity": {
+          "calls": 8,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 16
+        },
+        "parity_ignore_scope": {
+          "calls": 16,
+          "cases": 16,
+          "false_execute": 4,
+          "miss": 0,
+          "redundant": 8,
+          "regressed": 4,
+          "repaired": 2,
+          "success": 12
+        },
+        "recent_B": {
+          "calls": 0,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 14
+        }
+      },
+      "oracle": {
+        "calls": 8,
+        "errors": 0,
+        "optimal_writers": [
+          6
+        ]
+      },
+      "posthoc_refit": {
+        "cross": {
+          "6": {
+            "calls": 8,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 2,
+            "success": 16
+          }
+        },
+        "direct": {
+          "6": {
+            "calls": 8,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 16
+          }
+        },
+        "independent": {
+          "6": {
+            "calls": 16,
+            "cases": 32,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 2,
+            "success": 32
+          }
+        }
+      },
+      "runs": {
+        "learned": {
+          "evaluations": {
+            "cross": {
+              "calls": 384,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 96,
+              "success": 768
+            },
+            "direct": {
+              "calls": 0,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 192,
+              "repaired": 0,
+              "success": 576
+            },
+            "independent": {
+              "calls": 384,
+              "cases": 1536,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 192,
+              "repaired": 96,
+              "success": 1344
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 384,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 96,
+              "success": 768
+            },
+            "direct": {
+              "calls": 384,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 768,
+              "cases": 1536,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 96,
+              "success": 1536
+            }
+          },
+          "selected": {
+            "6": 48
+          }
+        },
+        "shuffled": {
+          "evaluations": {
+            "cross": {
+              "calls": 30,
+              "cases": 768,
+              "false_execute": 14,
+              "miss": 181,
+              "redundant": 24,
+              "regressed": 104,
+              "repaired": 5,
+              "success": 573
+            },
+            "direct": {
+              "calls": 0,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 192,
+              "repaired": 0,
+              "success": 576
+            },
+            "independent": {
+              "calls": 30,
+              "cases": 1536,
+              "false_execute": 14,
+              "miss": 373,
+              "redundant": 24,
+              "regressed": 296,
+              "repaired": 5,
+              "success": 1149
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 64,
+              "cases": 768,
+              "false_execute": 13,
+              "miss": 75,
+              "redundant": 0,
+              "regressed": 50,
+              "repaired": 58,
+              "success": 680
+            },
+            "direct": {
+              "calls": 284,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 348,
+              "cases": 1536,
+              "false_execute": 13,
+              "miss": 75,
+              "redundant": 0,
+              "regressed": 50,
+              "repaired": 58,
+              "success": 1448
+            }
+          },
+          "selected": {
+            "0": 4,
+            "10": 8,
+            "12": 6,
+            "14": 1,
+            "2": 8,
+            "4": 3,
+            "6": 8,
+            "8": 10
+          }
+        }
+      },
+      "support": 16
+    },
+    "direct": {
+      "fixed": {
+        "always_verify": {
+          "calls": 16,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 8,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        },
+        "full_history": {
+          "calls": 0,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        },
+        "ledger_A": {
+          "calls": 4,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        },
+        "no_memory": {
+          "calls": 8,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        },
+        "parity": {
+          "calls": 8,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        },
+        "parity_ignore_scope": {
+          "calls": 16,
+          "cases": 16,
+          "false_execute": 4,
+          "miss": 0,
+          "redundant": 8,
+          "regressed": 4,
+          "repaired": 0,
+          "success": 12
+        },
+        "recent_B": {
+          "calls": 4,
+          "cases": 16,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 16
+        }
+      },
+      "oracle": {
+        "calls": 4,
+        "errors": 0,
+        "optimal_writers": [
+          10,
+          12
+        ]
+      },
+      "posthoc_refit": {
+        "cross": {
+          "10": {
+            "calls": 0,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 2,
+            "redundant": 0,
+            "regressed": 2,
+            "repaired": 2,
+            "success": 14
+          },
+          "12": {
+            "calls": 0,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 2,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 14
+          }
+        },
+        "direct": {
+          "10": {
+            "calls": 4,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 16
+          },
+          "12": {
+            "calls": 4,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 16
+          }
+        },
+        "independent": {
+          "10": {
+            "calls": 4,
+            "cases": 32,
+            "false_execute": 0,
+            "miss": 2,
+            "redundant": 0,
+            "regressed": 2,
+            "repaired": 2,
+            "success": 30
+          },
+          "12": {
+            "calls": 4,
+            "cases": 32,
+            "false_execute": 0,
+            "miss": 2,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 30
+          }
+        }
+      },
+      "runs": {
+        "learned": {
+          "evaluations": {
+            "cross": {
+              "calls": 0,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 96,
+              "repaired": 0,
+              "success": 576
+            },
+            "direct": {
+              "calls": 192,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 192,
+              "cases": 1536,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 96,
+              "repaired": 0,
+              "success": 1344
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 0,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 96,
+              "redundant": 0,
+              "regressed": 36,
+              "repaired": 36,
+              "success": 672
+            },
+            "direct": {
+              "calls": 192,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 192,
+              "cases": 1536,
+              "false_execute": 0,
+              "miss": 96,
+              "redundant": 0,
+              "regressed": 36,
+              "repaired": 36,
+              "success": 1440
+            }
+          },
+          "selected": {
+            "10": 18,
+            "12": 30
+          }
+        },
+        "shuffled": {
+          "evaluations": {
+            "cross": {
+              "calls": 0,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 192,
+              "redundant": 0,
+              "regressed": 96,
+              "repaired": 0,
+              "success": 576
+            },
+            "direct": {
+              "calls": 36,
+              "cases": 768,
+              "false_execute": 19,
+              "miss": 183,
+              "redundant": 12,
+              "regressed": 202,
+              "repaired": 0,
+              "success": 566
+            },
+            "independent": {
+              "calls": 36,
+              "cases": 1536,
+              "false_execute": 19,
+              "miss": 375,
+              "redundant": 12,
+              "regressed": 298,
+              "repaired": 0,
+              "success": 1142
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 72,
+              "cases": 768,
+              "false_execute": 10,
+              "miss": 76,
+              "redundant": 0,
+              "regressed": 49,
+              "repaired": 59,
+              "success": 682
+            },
+            "direct": {
+              "calls": 284,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 356,
+              "cases": 1536,
+              "false_execute": 10,
+              "miss": 76,
+              "redundant": 0,
+              "regressed": 49,
+              "repaired": 59,
+              "success": 1450
+            }
+          },
+          "selected": {
+            "0": 4,
+            "10": 9,
+            "12": 6,
+            "14": 1,
+            "2": 6,
+            "4": 2,
+            "6": 9,
+            "8": 11
+          }
+        }
+      },
+      "support": 16
+    },
+    "independent": {
+      "fixed": {
+        "always_verify": {
+          "calls": 32,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 16,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 32
+        },
+        "full_history": {
+          "calls": 0,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 32
+        },
+        "ledger_A": {
+          "calls": 4,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 2,
+          "success": 30
+        },
+        "no_memory": {
+          "calls": 8,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 4,
+          "redundant": 0,
+          "regressed": 2,
+          "repaired": 0,
+          "success": 28
+        },
+        "parity": {
+          "calls": 16,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 0,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 2,
+          "success": 32
+        },
+        "parity_ignore_scope": {
+          "calls": 32,
+          "cases": 32,
+          "false_execute": 8,
+          "miss": 0,
+          "redundant": 16,
+          "regressed": 8,
+          "repaired": 2,
+          "success": 24
+        },
+        "recent_B": {
+          "calls": 4,
+          "cases": 32,
+          "false_execute": 0,
+          "miss": 2,
+          "redundant": 0,
+          "regressed": 0,
+          "repaired": 0,
+          "success": 30
+        }
+      },
+      "oracle": {
+        "calls": 16,
+        "errors": 0,
+        "optimal_writers": [
+          6
+        ]
+      },
+      "posthoc_refit": {
+        "cross": {
+          "6": {
+            "calls": 8,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 2,
+            "success": 16
+          }
+        },
+        "direct": {
+          "6": {
+            "calls": 8,
+            "cases": 16,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 0,
+            "success": 16
+          }
+        },
+        "independent": {
+          "6": {
+            "calls": 16,
+            "cases": 32,
+            "false_execute": 0,
+            "miss": 0,
+            "redundant": 0,
+            "regressed": 0,
+            "repaired": 2,
+            "success": 32
+          }
+        }
+      },
+      "runs": {
+        "learned": {
+          "evaluations": {
+            "cross": {
+              "calls": 370,
+              "cases": 768,
+              "false_execute": 3,
+              "miss": 4,
+              "redundant": 0,
+              "regressed": 5,
+              "repaired": 94,
+              "success": 761
+            },
+            "direct": {
+              "calls": 370,
+              "cases": 768,
+              "false_execute": 3,
+              "miss": 4,
+              "redundant": 0,
+              "regressed": 7,
+              "repaired": 0,
+              "success": 761
+            },
+            "independent": {
+              "calls": 740,
+              "cases": 1536,
+              "false_execute": 6,
+              "miss": 8,
+              "redundant": 0,
+              "regressed": 12,
+              "repaired": 94,
+              "success": 1522
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 384,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 96,
+              "success": 768
+            },
+            "direct": {
+              "calls": 384,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 768,
+              "cases": 1536,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 96,
+              "success": 1536
+            }
+          },
+          "selected": {
+            "6": 48
+          }
+        },
+        "shuffled": {
+          "evaluations": {
+            "cross": {
+              "calls": 75,
+              "cases": 768,
+              "false_execute": 32,
+              "miss": 167,
+              "redundant": 51,
+              "regressed": 115,
+              "repaired": 12,
+              "success": 569
+            },
+            "direct": {
+              "calls": 76,
+              "cases": 768,
+              "false_execute": 35,
+              "miss": 176,
+              "redundant": 28,
+              "regressed": 211,
+              "repaired": 0,
+              "success": 557
+            },
+            "independent": {
+              "calls": 151,
+              "cases": 1536,
+              "false_execute": 67,
+              "miss": 343,
+              "redundant": 79,
+              "regressed": 326,
+              "repaired": 12,
+              "success": 1126
+            }
+          },
+          "posthoc_refit": {
+            "cross": {
+              "calls": 120,
+              "cases": 768,
+              "false_execute": 13,
+              "miss": 55,
+              "redundant": 0,
+              "regressed": 41,
+              "repaired": 69,
+              "success": 700
+            },
+            "direct": {
+              "calls": 302,
+              "cases": 768,
+              "false_execute": 0,
+              "miss": 0,
+              "redundant": 0,
+              "regressed": 0,
+              "repaired": 0,
+              "success": 768
+            },
+            "independent": {
+              "calls": 422,
+              "cases": 1536,
+              "false_execute": 13,
+              "miss": 55,
+              "redundant": 0,
+              "regressed": 41,
+              "repaired": 69,
+              "success": 1468
+            }
+          },
+          "selected": {
+            "0": 1,
+            "10": 7,
+            "12": 2,
+            "2": 11,
+            "4": 2,
+            "6": 15,
+            "8": 10
+          }
+        }
+      },
+      "support": 32
+    }
+  },
+  "seeds": 48,
+  "training_tasks_per_run": 1024
+}
