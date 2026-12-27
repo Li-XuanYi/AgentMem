@@ -1,0 +1,155 @@
+{
+  "d1": {
+    "checklist": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 667,
+      "revisions": 200,
+      "tools": 701
+    },
+    "full": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 667,
+      "revisions": 200,
+      "tools": 701
+    },
+    "latest": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 667,
+      "revisions": 200,
+      "tools": 701
+    },
+    "none": {
+      "arcs": 100,
+      "complete": 0,
+      "dependent": 200,
+      "early": 0,
+      "earned": 0,
+      "episodes": 500,
+      "missing": 200,
+      "passed": 300,
+      "requests": 667,
+      "revisions": 200,
+      "tools": 501
+    }
+  },
+  "d2": {
+    "checklist": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "full": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "latest": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "none": {
+      "arcs": 100,
+      "complete": 0,
+      "dependent": 200,
+      "early": 0,
+      "earned": 0,
+      "episodes": 500,
+      "missing": 200,
+      "passed": 300,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 468
+    }
+  },
+  "d3": {
+    "checklist": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "full": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "latest": {
+      "arcs": 100,
+      "complete": 100,
+      "dependent": 200,
+      "early": 0,
+      "earned": 200,
+      "episodes": 500,
+      "passed": 500,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 668
+    },
+    "none": {
+      "arcs": 100,
+      "complete": 0,
+      "dependent": 200,
+      "early": 0,
+      "earned": 0,
+      "episodes": 500,
+      "missing": 200,
+      "passed": 300,
+      "requests": 668,
+      "revisions": 200,
+      "tools": 468
+    }
+  }
+}
