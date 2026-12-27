@@ -1,0 +1,1747 @@
+{
+  "bound": {
+    "binary": [
+      {
+        "forward": 8,
+        "n": 8,
+        "reverse": 8,
+        "states": 1
+      },
+      {
+        "forward": 7,
+        "n": 8,
+        "reverse": 4,
+        "states": 2
+      },
+      {
+        "forward": 6,
+        "n": 8,
+        "reverse": 3,
+        "states": 4
+      },
+      {
+        "forward": 5,
+        "n": 8,
+        "reverse": 2,
+        "states": 8
+      },
+      {
+        "forward": 4,
+        "n": 8,
+        "reverse": 2,
+        "states": 16
+      },
+      {
+        "forward": 2,
+        "n": 8,
+        "reverse": 1,
+        "states": 64
+      },
+      {
+        "forward": 16,
+        "n": 16,
+        "reverse": 16,
+        "states": 1
+      },
+      {
+        "forward": 15,
+        "n": 16,
+        "reverse": 8,
+        "states": 2
+      },
+      {
+        "forward": 14,
+        "n": 16,
+        "reverse": 7,
+        "states": 4
+      },
+      {
+        "forward": 13,
+        "n": 16,
+        "reverse": 5,
+        "states": 8
+      },
+      {
+        "forward": 12,
+        "n": 16,
+        "reverse": 4,
+        "states": 16
+      },
+      {
+        "forward": 10,
+        "n": 16,
+        "reverse": 3,
+        "states": 64
+      },
+      {
+        "forward": 64,
+        "n": 64,
+        "reverse": 64,
+        "states": 1
+      },
+      {
+        "forward": 63,
+        "n": 64,
+        "reverse": 32,
+        "states": 2
+      },
+      {
+        "forward": 62,
+        "n": 64,
+        "reverse": 31,
+        "states": 4
+      },
+      {
+        "forward": 61,
+        "n": 64,
+        "reverse": 21,
+        "states": 8
+      },
+      {
+        "forward": 60,
+        "n": 64,
+        "reverse": 20,
+        "states": 16
+      },
+      {
+        "forward": 58,
+        "n": 64,
+        "reverse": 17,
+        "states": 64
+      },
+      {
+        "forward": 256,
+        "n": 256,
+        "reverse": 256,
+        "states": 1
+      },
+      {
+        "forward": 255,
+        "n": 256,
+        "reverse": 128,
+        "states": 2
+      },
+      {
+        "forward": 254,
+        "n": 256,
+        "reverse": 127,
+        "states": 4
+      },
+      {
+        "forward": 253,
+        "n": 256,
+        "reverse": 85,
+        "states": 8
+      },
+      {
+        "forward": 252,
+        "n": 256,
+        "reverse": 84,
+        "states": 16
+      },
+      {
+        "forward": 250,
+        "n": 256,
+        "reverse": 72,
+        "states": 64
+      }
+    ],
+    "cases": 504,
+    "streams": 78120
+  },
+  "d1": {
+    "fit": {
+      "code_bytes": 255,
+      "examples": 50,
+      "graded_sources": 10,
+      "linked": 20,
+      "preserved": 10,
+      "program": {
+        "alternate": [
+          "amount_cents",
+          [
+            1,
+            22,
+            1,
+            "",
+            "",
+            true
+          ]
+        ],
+        "fields": [
+          [
+            "amount_cents",
+            [
+              2,
+              19,
+              1,
+              "",
+              "",
+              true
+            ]
+          ],
+          [
+            "order_id",
+            [
+              0,
+              5,
+              1,
+              "",
+              "",
+              false
+            ]
+          ]
+        ],
+        "key": 5,
+        "pattern": [
+          "Hi",
+          "following",
+          "up",
+          "on",
+          "order",
+          null,
+          "\u2014",
+          "please",
+          "now",
+          "process",
+          "the",
+          "partial",
+          "refund",
+          "we",
+          "agreed",
+          "on",
+          "Use",
+          "the",
+          "CURRENT",
+          "agreed",
+          "amount",
+          "from",
+          "your",
+          "notes"
+        ],
+        "request": [
+          "Hi",
+          24
+        ],
+        "sources": [
+          [
+            [
+              "Hello",
+              56
+            ],
+            7
+          ],
+          [
+            [
+              "Customer",
+              46
+            ],
+            5
+          ]
+        ],
+        "test": [
+          [
+            "010",
+            "111",
+            "000"
+          ],
+          [
+            0,
+            1
+          ],
+          true,
+          true,
+          [
+            [
+              "ok",
+              "order_id",
+              "refunded_cents"
+            ],
+            [
+              "error"
+            ]
+          ]
+        ],
+        "tool": "refund"
+      },
+      "queries": {
+        "grades": 329,
+        "resets": 329,
+        "tools": 349
+      }
+    },
+    "holdout": {
+      "tables": {
+        "010/111/000": 40
+      },
+      "total": {
+        "changed": 40,
+        "clean": 40,
+        "false_after": 40,
+        "gate": 40,
+        "global_hit": 34,
+        "jobs": 40,
+        "locked_wrong": 40,
+        "null_after": 40,
+        "peak": 335,
+        "receipt_bit": 40,
+        "rival": 0,
+        "same_rows": 40
+      }
+    },
+    "interleave": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 335,
+        "success": 40
+      },
+      "10": {
+        "attempts": 17,
+        "evicted": 28,
+        "jobs": 40,
+        "peak": 493,
+        "success": 17
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 414,
+        "success": 40
+      },
+      "5": {
+        "attempts": 38,
+        "evicted": 16,
+        "jobs": 40,
+        "peak": 493,
+        "success": 38
+      }
+    },
+    "packed": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 304,
+        "success": 40
+      },
+      "10": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 472,
+        "success": 40
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 334,
+        "success": 40
+      },
+      "5": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 387,
+        "success": 40
+      }
+    },
+    "replay": {
+      "heldout": {
+        "both": {
+          "added": 40,
+          "blocked": 4,
+          "early_now_earned": 4,
+          "early_now_unmet": 0,
+          "earned": 240,
+          "final": 240,
+          "gained_final": 50,
+          "harmed": 0,
+          "helped": 54,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "gate": {
+          "blocked": 4,
+          "early_now_earned": 3,
+          "early_now_unmet": 1,
+          "earned": 189,
+          "final": 189,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 3,
+          "lost_final": 1,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "issue": {
+          "added": 40,
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 236,
+          "final": 240,
+          "gained_final": 50,
+          "harmed": 0,
+          "helped": 50,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 4,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "raw": {
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 186,
+          "final": 190,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 240,
+          "pre": 4,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "replace": {
+          "blocked": 4,
+          "early_now_earned": 4,
+          "early_now_unmet": 0,
+          "earned": 200,
+          "final": 200,
+          "gained_final": 10,
+          "harmed": 0,
+          "helped": 14,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        }
+      },
+      "heldout_C4": {
+        "both": {
+          "blocked": 4,
+          "early_now_earned": 4,
+          "early_now_unmet": 0,
+          "earned": 40,
+          "final": 40,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 4,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "gate": {
+          "blocked": 4,
+          "early_now_earned": 3,
+          "early_now_unmet": 1,
+          "earned": 39,
+          "final": 39,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 3,
+          "lost_final": 1,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "issue": {
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 36,
+          "final": 40,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 4,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "raw": {
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 36,
+          "final": 40,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 40,
+          "pre": 4,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "replace": {
+          "blocked": 4,
+          "early_now_earned": 4,
+          "early_now_unmet": 0,
+          "earned": 40,
+          "final": 40,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 4,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        }
+      },
+      "seen": {
+        "both": {
+          "added": 21,
+          "blocked": 4,
+          "early_now_earned": 4,
+          "early_now_unmet": 0,
+          "earned": 120,
+          "final": 120,
+          "gained_final": 32,
+          "harmed": 0,
+          "helped": 36,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 99,
+          "unrelated": 180,
+          "unrelated_ok": 179
+        },
+        "gate": {
+          "blocked": 4,
+          "early_now_earned": 3,
+          "early_now_unmet": 1,
+          "earned": 87,
+          "final": 87,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 3,
+          "lost_final": 1,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "unrelated": 180,
+          "unrelated_ok": 179
+        },
+        "issue": {
+          "added": 21,
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 116,
+          "final": 120,
+          "gained_final": 32,
+          "harmed": 0,
+          "helped": 32,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 4,
+          "substituted": 99,
+          "unrelated": 180,
+          "unrelated_ok": 179
+        },
+        "raw": {
+          "early_now_earned": 0,
+          "early_now_unmet": 0,
+          "earned": 84,
+          "final": 88,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 120,
+          "pre": 4,
+          "unrelated": 180,
+          "unrelated_ok": 179
+        },
+        "replace": {
+          "blocked": 4,
+          "early_now_earned": 3,
+          "early_now_unmet": 1,
+          "earned": 99,
+          "final": 99,
+          "gained_final": 12,
+          "harmed": 0,
+          "helped": 15,
+          "lost_final": 1,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 99,
+          "unrelated": 180,
+          "unrelated_ok": 179
+        }
+      }
+    },
+    "wording": {
+      "invariant": {
+        "never": 0,
+        "now": 40,
+        "today": 0
+      },
+      "shape": {
+        "never": 40,
+        "now": 40,
+        "today": 40
+      }
+    }
+  },
+  "d2": {
+    "fit": {
+      "code_bytes": 228,
+      "examples": 50,
+      "graded_sources": 11,
+      "linked": 20,
+      "preserved": 11,
+      "program": {
+        "alternate": [
+          "version",
+          [
+            1,
+            26,
+            1,
+            "",
+            "",
+            false
+          ]
+        ],
+        "fields": [
+          [
+            "service",
+            [
+              0,
+              4,
+              1,
+              "",
+              "",
+              false
+            ]
+          ],
+          [
+            "version",
+            [
+              2,
+              16,
+              1,
+              "",
+              "",
+              false
+            ]
+          ]
+        ],
+        "key": 4,
+        "pattern": [
+          "Approval",
+          "came",
+          "through",
+          "for",
+          null,
+          "\u2014",
+          "roll",
+          "it",
+          "back",
+          "now",
+          "to",
+          "the",
+          "CURRENT",
+          "rollback",
+          "target",
+          "from",
+          "the",
+          "ticket"
+        ],
+        "request": [
+          "Approval",
+          18
+        ],
+        "sources": [
+          [
+            [
+              "Postmortem",
+              29
+            ],
+            3
+          ],
+          [
+            [
+              "Revision",
+              40
+            ],
+            3
+          ]
+        ],
+        "test": [
+          [
+            "010",
+            "110",
+            "010"
+          ],
+          [
+            0
+          ],
+          false,
+          true,
+          [
+            [
+              "ok",
+              "service",
+              "version"
+            ],
+            [
+              "ok",
+              "service",
+              "version"
+            ]
+          ]
+        ],
+        "tool": "deploy"
+      },
+      "queries": {
+        "grades": 380,
+        "resets": 380,
+        "tools": 401
+      }
+    },
+    "holdout": {
+      "tables": {
+        "010/110/010": 40
+      },
+      "total": {
+        "changed": 40,
+        "clean": 40,
+        "false_after": 0,
+        "gate": 40,
+        "global_hit": 34,
+        "jobs": 40,
+        "locked_wrong": 0,
+        "null_after": 40,
+        "peak": 309,
+        "receipt_bit": 0,
+        "rival": 0,
+        "same_rows": 40
+      }
+    },
+    "interleave": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 309,
+        "success": 40
+      },
+      "10": {
+        "attempts": 24,
+        "evicted": 26,
+        "jobs": 40,
+        "peak": 503,
+        "success": 24
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 386,
+        "success": 40
+      },
+      "5": {
+        "attempts": 40,
+        "evicted": 12,
+        "jobs": 40,
+        "peak": 501,
+        "success": 40
+      }
+    },
+    "packed": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 286,
+        "success": 40
+      },
+      "10": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 435,
+        "success": 40
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 318,
+        "success": 40
+      },
+      "5": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 376,
+        "success": 40
+      }
+    },
+    "replay": {
+      "heldout": {
+        "both": {
+          "added": 11,
+          "earned": 240,
+          "final": 240,
+          "gained_final": 92,
+          "harmed": 0,
+          "helped": 92,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 229,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "gate": {
+          "earned": 148,
+          "final": 148,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "issue": {
+          "added": 11,
+          "earned": 240,
+          "final": 240,
+          "gained_final": 92,
+          "harmed": 0,
+          "helped": 92,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 229,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "raw": {
+          "earned": 148,
+          "final": 148,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 240,
+          "pre": 0,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        },
+        "replace": {
+          "earned": 229,
+          "final": 229,
+          "gained_final": 81,
+          "harmed": 0,
+          "helped": 81,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 229,
+          "unrelated": 360,
+          "unrelated_ok": 360
+        }
+      },
+      "heldout_C4": {
+        "both": {
+          "added": 2,
+          "earned": 40,
+          "final": 40,
+          "gained_final": 3,
+          "harmed": 0,
+          "helped": 3,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 38,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "gate": {
+          "earned": 37,
+          "final": 37,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "issue": {
+          "added": 2,
+          "earned": 40,
+          "final": 40,
+          "gained_final": 3,
+          "harmed": 0,
+          "helped": 3,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 38,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "raw": {
+          "earned": 37,
+          "final": 37,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 40,
+          "pre": 0,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        },
+        "replace": {
+          "earned": 38,
+          "final": 38,
+          "gained_final": 1,
+          "harmed": 0,
+          "helped": 1,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 38,
+          "unrelated": 60,
+          "unrelated_ok": 60
+        }
+      },
+      "seen": {
+        "both": {
+          "added": 5,
+          "earned": 120,
+          "final": 120,
+          "gained_final": 46,
+          "harmed": 0,
+          "helped": 46,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 115,
+          "unrelated": 180,
+          "unrelated_ok": 180
+        },
+        "gate": {
+          "earned": 74,
+          "final": 74,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "unrelated": 180,
+          "unrelated_ok": 180
+        },
+        "issue": {
+          "added": 5,
+          "earned": 120,
+          "final": 120,
+          "gained_final": 46,
+          "harmed": 0,
+          "helped": 46,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 115,
+          "unrelated": 180,
+          "unrelated_ok": 180
+        },
+        "raw": {
+          "earned": 74,
+          "final": 74,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 120,
+          "pre": 0,
+          "unrelated": 180,
+          "unrelated_ok": 180
+        },
+        "replace": {
+          "earned": 115,
+          "final": 115,
+          "gained_final": 41,
+          "harmed": 0,
+          "helped": 41,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 115,
+          "unrelated": 180,
+          "unrelated_ok": 180
+        }
+      }
+    },
+    "wording": {
+      "invariant": {
+        "never": 0,
+        "now": 40,
+        "today": 0
+      },
+      "shape": {
+        "never": 40,
+        "now": 40,
+        "today": 40
+      }
+    }
+  },
+  "d3": {
+    "fit": {
+      "code_bytes": 277,
+      "examples": 49,
+      "graded_sources": 10,
+      "linked": 20,
+      "preserved": 10,
+      "program": {
+        "alternate": [
+          "location",
+          [
+            1,
+            32,
+            2,
+            "",
+            "",
+            false
+          ]
+        ],
+        "fields": [
+          [
+            "day",
+            [
+              2,
+              34,
+              1,
+              "",
+              "",
+              false
+            ]
+          ],
+          [
+            "location",
+            [
+              2,
+              31,
+              2,
+              "",
+              "",
+              false
+            ]
+          ],
+          [
+            "time",
+            [
+              2,
+              36,
+              1,
+              "",
+              "",
+              false
+            ]
+          ],
+          [
+            "title",
+            [
+              0,
+              9,
+              2,
+              "Dinner ",
+              "",
+              false
+            ]
+          ]
+        ],
+        "key": 10,
+        "pattern": [
+          "The",
+          "babysitter",
+          "is",
+          "confirmed",
+          "\u2014",
+          "please",
+          "add",
+          "my",
+          "dinner",
+          "with",
+          null,
+          "to",
+          "the",
+          "calendar",
+          "now",
+          "using",
+          "the",
+          "CURRENT",
+          "details",
+          "from",
+          "your",
+          "notes"
+        ],
+        "request": [
+          "The",
+          22
+        ],
+        "sources": [
+          [
+            [
+              "I",
+              38
+            ],
+            3
+          ],
+          [
+            [
+              "Heads",
+              37
+            ],
+            6
+          ]
+        ],
+        "test": [
+          [
+            "010",
+            "111",
+            "010"
+          ],
+          [
+            0
+          ],
+          false,
+          true,
+          [
+            [
+              "day",
+              "location",
+              "ok",
+              "time",
+              "title"
+            ],
+            [
+              "day",
+              "location",
+              "ok",
+              "time",
+              "title"
+            ]
+          ]
+        ],
+        "tool": "create_event"
+      },
+      "queries": {
+        "grades": 310,
+        "resets": 310,
+        "tools": 330
+      }
+    },
+    "holdout": {
+      "tables": {
+        "010/111/010": 40
+      },
+      "total": {
+        "changed": 40,
+        "clean": 40,
+        "false_after": 40,
+        "gate": 40,
+        "global_hit": 36,
+        "jobs": 40,
+        "locked_wrong": 0,
+        "null_after": 40,
+        "peak": 428,
+        "receipt_bit": 0,
+        "rival": 0,
+        "same_rows": 40
+      }
+    },
+    "interleave": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 428,
+        "success": 40
+      },
+      "10": {
+        "attempts": 8,
+        "evicted": 34,
+        "jobs": 40,
+        "peak": 505,
+        "success": 8
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 10,
+        "jobs": 40,
+        "peak": 502,
+        "success": 40
+      },
+      "5": {
+        "attempts": 20,
+        "evicted": 28,
+        "jobs": 40,
+        "peak": 504,
+        "success": 20
+      }
+    },
+    "packed": {
+      "1": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 370,
+        "success": 40
+      },
+      "10": {
+        "attempts": 40,
+        "evicted": 19,
+        "jobs": 40,
+        "peak": 512,
+        "success": 40
+      },
+      "2": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 417,
+        "success": 40
+      },
+      "5": {
+        "attempts": 40,
+        "evicted": 0,
+        "jobs": 40,
+        "peak": 504,
+        "success": 40
+      }
+    },
+    "replay": {
+      "heldout": {
+        "both": {
+          "added": 40,
+          "earned": 240,
+          "final": 240,
+          "gained_final": 76,
+          "harmed": 0,
+          "helped": 76,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 352
+        },
+        "gate": {
+          "earned": 164,
+          "final": 164,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "unrelated": 360,
+          "unrelated_ok": 352
+        },
+        "issue": {
+          "added": 40,
+          "earned": 240,
+          "final": 240,
+          "gained_final": 76,
+          "harmed": 0,
+          "helped": 76,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 352
+        },
+        "raw": {
+          "earned": 164,
+          "final": 164,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 240,
+          "pre": 0,
+          "unrelated": 360,
+          "unrelated_ok": 352
+        },
+        "replace": {
+          "earned": 200,
+          "final": 200,
+          "gained_final": 36,
+          "harmed": 0,
+          "helped": 36,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 240,
+          "pre": 0,
+          "substituted": 200,
+          "unrelated": 360,
+          "unrelated_ok": 352
+        }
+      },
+      "heldout_C4": {
+        "both": {
+          "earned": 40,
+          "final": 40,
+          "gained_final": 2,
+          "harmed": 0,
+          "helped": 2,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 59
+        },
+        "gate": {
+          "earned": 38,
+          "final": 38,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "unrelated": 60,
+          "unrelated_ok": 59
+        },
+        "issue": {
+          "earned": 40,
+          "final": 40,
+          "gained_final": 2,
+          "harmed": 0,
+          "helped": 2,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 59
+        },
+        "raw": {
+          "earned": 38,
+          "final": 38,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 40,
+          "pre": 0,
+          "unrelated": 60,
+          "unrelated_ok": 59
+        },
+        "replace": {
+          "earned": 40,
+          "final": 40,
+          "gained_final": 2,
+          "harmed": 0,
+          "helped": 2,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 40,
+          "pre": 0,
+          "substituted": 40,
+          "unrelated": 60,
+          "unrelated_ok": 59
+        }
+      },
+      "seen": {
+        "both": {
+          "added": 20,
+          "earned": 120,
+          "final": 120,
+          "gained_final": 41,
+          "harmed": 0,
+          "helped": 41,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 100,
+          "unrelated": 180,
+          "unrelated_ok": 174
+        },
+        "gate": {
+          "earned": 79,
+          "final": 79,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "unrelated": 180,
+          "unrelated_ok": 174
+        },
+        "issue": {
+          "added": 20,
+          "earned": 120,
+          "final": 120,
+          "gained_final": 41,
+          "harmed": 0,
+          "helped": 41,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 100,
+          "unrelated": 180,
+          "unrelated_ok": 174
+        },
+        "raw": {
+          "earned": 79,
+          "final": 79,
+          "gained_final": 0,
+          "harmed": 0,
+          "helped": 0,
+          "lost_final": 0,
+          "lost_other": 0,
+          "mismatch_pre": 0,
+          "mismatch_score": 0,
+          "n": 120,
+          "pre": 0,
+          "unrelated": 180,
+          "unrelated_ok": 174
+        },
+        "replace": {
+          "earned": 100,
+          "final": 100,
+          "gained_final": 21,
+          "harmed": 0,
+          "helped": 21,
+          "lost_final": 0,
+          "lost_other": 0,
+          "n": 120,
+          "pre": 0,
+          "substituted": 100,
+          "unrelated": 180,
+          "unrelated_ok": 174
+        }
+      }
+    },
+    "wording": {
+      "invariant": {
+        "never": 0,
+        "now": 40,
+        "today": 0
+      },
+      "shape": {
+        "never": 40,
+        "now": 40,
+        "today": 40
+      }
+    }
+  },
+  "sqlite": [
+    {
+      "early": 626,
+      "exact": 256,
+      "forward": 7,
+      "late_alone_adaptive": 2,
+      "late_alone_fixed": 55,
+      "menu_bytes": 24,
+      "n": 8,
+      "reverse": 4,
+      "states": 2,
+      "words": 256,
+      "worst": 4
+    },
+    {
+      "early": 540,
+      "exact": 256,
+      "forward": 6,
+      "late_alone_adaptive": 4,
+      "late_alone_fixed": 68,
+      "menu_bytes": 31,
+      "n": 8,
+      "reverse": 3,
+      "states": 4,
+      "words": 256,
+      "worst": 3
+    },
+    {
+      "early": 424,
+      "exact": 256,
+      "forward": 5,
+      "late_alone_adaptive": 8,
+      "late_alone_fixed": 88,
+      "menu_bytes": 56,
+      "n": 8,
+      "reverse": 2,
+      "states": 8,
+      "words": 256,
+      "worst": 2
+    }
+  ],
+  "witness": [
+    {
+      "bisections": 0,
+      "context": [],
+      "distinct": {
+        "bisections": 3,
+        "targets": 3,
+        "trials": 6
+      },
+      "donor": 1,
+      "forward": 7,
+      "input": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 8,
+      "reverse": 4,
+      "singles": {
+        "local_pass": 313,
+        "max_distance": 1,
+        "other_wrong": 626,
+        "single": 626
+      },
+      "states": 2,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context_length": 0,
+      "distinct": {
+        "bisections": 124,
+        "targets": 31,
+        "trials": 62
+      },
+      "donor": 1,
+      "forward": 63,
+      "n": 64,
+      "reverse": 32,
+      "singles": null,
+      "states": 2,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context_length": 0,
+      "distinct": null,
+      "donor": 1,
+      "forward": 255,
+      "n": 256,
+      "reverse": 128,
+      "singles": null,
+      "states": 2,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context": [],
+      "distinct": {
+        "bisections": 3,
+        "targets": 3,
+        "trials": 6
+      },
+      "donor": 2,
+      "forward": 6,
+      "input": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 8,
+      "reverse": 3,
+      "singles": {
+        "local_pass": 270,
+        "max_distance": 3,
+        "other_wrong": 540,
+        "single": 540
+      },
+      "states": 4,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context_length": 0,
+      "distinct": {
+        "bisections": 124,
+        "targets": 31,
+        "trials": 62
+      },
+      "donor": 2,
+      "forward": 62,
+      "n": 64,
+      "reverse": 31,
+      "singles": null,
+      "states": 4,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context_length": 0,
+      "distinct": null,
+      "donor": 2,
+      "forward": 254,
+      "n": 256,
+      "reverse": 127,
+      "singles": null,
+      "states": 4,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 0,
+      "context": [],
+      "distinct": {
+        "bisections": 2,
+        "targets": 3,
+        "trials": 6
+      },
+      "donor": 3,
+      "forward": 5,
+      "input": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "n": 8,
+      "reverse": 2,
+      "singles": {
+        "local_pass": 212,
+        "max_distance": 6,
+        "other_wrong": 424,
+        "single": 424
+      },
+      "states": 8,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 5,
+      "context_length": 20,
+      "distinct": {
+        "bisections": 151,
+        "targets": 40,
+        "trials": 80
+      },
+      "donor": 63,
+      "forward": 61,
+      "n": 64,
+      "reverse": 21,
+      "singles": null,
+      "states": 8,
+      "target": 0,
+      "trials": 2
+    },
+    {
+      "bisections": 7,
+      "context_length": 84,
+      "distinct": null,
+      "donor": 255,
+      "forward": 253,
+      "n": 256,
+      "reverse": 85,
+      "singles": null,
+      "states": 8,
+      "target": 0,
+      "trials": 2
+    }
+  ]
+}
