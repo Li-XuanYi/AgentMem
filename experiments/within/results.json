@@ -1,0 +1,111 @@
+{
+  "calibration": {
+    "1": {
+      "worlds": 48,
+      "order_correct": 48,
+      "law_correct": 48,
+      "abstain": 0,
+      "jobs": 576,
+      "decisions": 1152,
+      "events": 576
+    },
+    "2": {
+      "worlds": 48,
+      "order_correct": 48,
+      "law_correct": 48,
+      "abstain": 0,
+      "jobs": 1936,
+      "decisions": 5024,
+      "events": 8272
+    },
+    "3": {
+      "worlds": 48,
+      "order_correct": 48,
+      "law_correct": 48,
+      "abstain": 0,
+      "jobs": 5620,
+      "decisions": 19304,
+      "events": 64984
+    },
+    "4": {
+      "worlds": 48,
+      "order_correct": 48,
+      "law_correct": 48,
+      "abstain": 0,
+      "jobs": 16204,
+      "decisions": 68120,
+      "events": 491856
+    }
+  },
+  "comparison": {
+    "seeds": 48,
+    "degrees": 3,
+    "alphabet": 3,
+    "length": 2048,
+    "by_cap": {
+      "1": {
+        "jobs": 4608,
+        "decisions": 4608,
+        "events": 0,
+        "rank": 0,
+        "random_rank": 0,
+        "split_rank": 0,
+        "split_events": 0,
+        "inherited_unresolved": 1296,
+        "clean_certified": 0,
+        "clean_zero_fill_correct": 27,
+        "controller_bits": 1872,
+        "program_bits": 280272
+      },
+      "2": {
+        "jobs": 2304,
+        "decisions": 4608,
+        "events": 35712,
+        "rank": 384,
+        "random_rank": 25,
+        "split_rank": 0,
+        "split_events": 35712,
+        "inherited_certified": 384,
+        "inherited_unresolved": 912,
+        "clean_certified": 0,
+        "clean_zero_fill_correct": 25,
+        "controller_bits": 1536,
+        "program_bits": 185280
+      },
+      "4": {
+        "jobs": 1440,
+        "decisions": 4608,
+        "events": 17568,
+        "rank": 1248,
+        "random_rank": 34,
+        "split_rank": 0,
+        "split_events": 27072,
+        "inherited_certified": 1248,
+        "inherited_unresolved": 48,
+        "clean_certified": 48,
+        "clean_zero_fill_correct": 48,
+        "controller_bits": 523,
+        "program_bits": 20343
+      },
+      "8": {
+        "jobs": 1296,
+        "decisions": 4608,
+        "events": 16080,
+        "rank": 1296,
+        "random_rank": 44,
+        "split_rank": 0,
+        "split_events": 27456,
+        "inherited_certified": 1296,
+        "clean_certified": 48,
+        "clean_zero_fill_correct": 48,
+        "controller_bits": 335,
+        "program_bits": 8740
+      }
+    }
+  },
+  "failures": {
+    "worlds": 48,
+    "noise_abstain": 48,
+    "repeated_initial_wrong": 48
+  }
+}

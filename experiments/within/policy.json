@@ -1,0 +1,103 @@
+[
+  {
+    "pairs": 4,
+    "order": 2,
+    "runs": 16,
+    "merge": {
+      "active_bits": [
+        16,
+        14,
+        12,
+        10,
+        8
+      ],
+      "events": 16,
+      "decisions": 16,
+      "jobs": 4,
+      "length": 2048
+    },
+    "joint": {
+      "active_bits": [
+        16,
+        16,
+        16,
+        16,
+        8
+      ],
+      "events": 28,
+      "decisions": 16,
+      "jobs": 4,
+      "length": 2048
+    }
+  },
+  {
+    "pairs": 8,
+    "order": 3,
+    "runs": 16,
+    "merge": {
+      "active_bits": [
+        48,
+        45,
+        42,
+        39,
+        36,
+        33,
+        30,
+        27,
+        24
+      ],
+      "events": 104,
+      "decisions": 64,
+      "jobs": 8,
+      "length": 2048
+    },
+    "joint": {
+      "active_bits": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        24
+      ],
+      "events": 195,
+      "decisions": 64,
+      "jobs": 8,
+      "length": 2048
+    }
+  },
+  {
+    "pairs": 4,
+    "order": 4,
+    "runs": 16,
+    "merge": {
+      "active_bits": [
+        32,
+        28,
+        24,
+        20,
+        16
+      ],
+      "events": 160,
+      "decisions": 64,
+      "jobs": 4,
+      "length": 2048
+    },
+    "joint": {
+      "active_bits": [
+        32,
+        32,
+        32,
+        32,
+        16
+      ],
+      "events": 280,
+      "decisions": 64,
+      "jobs": 4,
+      "length": 2048
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "seeds": 48,
+  "lengths": {
+    "even": {
+      "certified": 48,
+      "zero_fill_correct": 48
+    },
+    "odd": {
+      "certified": 31,
+      "zero_fill_correct": 42
+    },
+    "all_odd": {
+      "certified": 0,
+      "zero_fill_correct": 25
+    }
+  },
+  "merges": {
+    "selected": 2,
+    "refused_at_seven": 2,
+    "test_jobs": 2,
+    "decisions": 16,
+    "safe": 1,
+    "counterexample": 1,
+    "max_suffix_per_case_sum": 0,
+    "no_pair": 46
+  }
+}
