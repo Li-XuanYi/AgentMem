@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "branches": 240,
+    "conflicting_views": 60,
+    "local_messages": 2400,
+    "local_writes": 600,
+    "orders": 60,
+    "queries": 1200,
+    "unordered_ceiling": 180
+  },
+  "policies": {
+    "ignore_hold": {
+      "correct": 120,
+      "missed": 0,
+      "premature": 120,
+      "wrong_amount": 0
+    },
+    "ledger": {
+      "correct": 240,
+      "missed": 0,
+      "premature": 0,
+      "wrong_amount": 0
+    },
+    "lower": {
+      "correct": 180,
+      "missed": 0,
+      "premature": 0,
+      "wrong_amount": 60
+    },
+    "order_total": {
+      "correct": 120,
+      "missed": 0,
+      "premature": 0,
+      "wrong_amount": 120
+    },
+    "skip": {
+      "correct": 120,
+      "missed": 120,
+      "premature": 0,
+      "wrong_amount": 0
+    }
+  }
+}
