@@ -2,6 +2,8 @@
 
 同一订单的两个商品要一起申请换货。两张独立订单则可能只剩一张待办。**批准表示意图，受理回执表示一次申请已经成功，漏回执时仍须核实。** 本实验在一个压缩边界上检验 Agent 留下的信息能否支持这个决定。
 
+[新增：双订单策略更新后，失败是否变得更严重？](TRANSITIONS.md)
+
 [研究页](../../docs/research.md) · [生成规则、理论与失败条件](METHOD.md) · [接口示例](example.py) · [XLC 提议](https://github.com/Li-XuanYi/AgentMem/issues/1#issuecomment-8090237048) · [XLC 回放记录](https://github.com/Li-XuanYi/AgentMem/issues/1#issuecomment-8090676854)
 
 ## 给评测端的最小接口
