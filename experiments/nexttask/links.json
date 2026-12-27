@@ -1,0 +1,348 @@
+{
+  "aggregate": {
+    "learned": {
+      "broken": 0.006155,
+      "calls": 7.419886,
+      "ok": 0.593892,
+      "repaired": 0.00535,
+      "switched": 0.055256
+    },
+    "off": {
+      "broken": 0.0,
+      "calls": 7.054545,
+      "ok": 0.594697,
+      "repaired": 0.0,
+      "switched": 0.0
+    },
+    "spread": {
+      "broken": 0.002794,
+      "calls": 7.259328,
+      "ok": 0.594697,
+      "repaired": 0.002794,
+      "switched": 0.028977
+    },
+    "tail": {
+      "broken": 0.007055,
+      "calls": 7.519744,
+      "ok": 0.595313,
+      "repaired": 0.00767,
+      "switched": 0.069744
+    },
+    "unchecked": {
+      "broken": 0.025426,
+      "calls": 8.606061,
+      "ok": 0.596449,
+      "repaired": 0.027178,
+      "switched": 0.218987
+    }
+  },
+  "gpt-4o-airline": {
+    "check": {
+      "expected": {
+        "aligned": [
+          1.0,
+          4.0
+        ],
+        "original": null,
+        "spread": [
+          1.0,
+          4.0
+        ]
+      },
+      "m": 2,
+      "truth": [
+        1,
+        4
+      ]
+    },
+    "program_example": {
+      "fold": 4,
+      "seed": 0,
+      "tests": {
+        "+cancel_reservation": [],
+        "+update_reservation_flights": [
+          "+search_onestop_flight"
+        ]
+      }
+    },
+    "scores": {
+      "aligned": {
+        "broken": 0.014375,
+        "calls": 6.18875,
+        "ok": 0.40625,
+        "repaired": 0.010625,
+        "switched": 0.08875
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 5.72,
+        "ok": 0.41,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "spread": {
+        "broken": 0.00375,
+        "calls": 5.8975,
+        "ok": 0.410625,
+        "repaired": 0.004375,
+        "switched": 0.03375
+      },
+      "tail": {
+        "broken": 0.015625,
+        "calls": 6.265,
+        "ok": 0.4075,
+        "repaired": 0.013125,
+        "switched": 0.1
+      },
+      "unchecked": {
+        "broken": 0.043125,
+        "calls": 7.369375,
+        "ok": 0.414375,
+        "repaired": 0.0475,
+        "switched": 0.275625
+      }
+    },
+    "stats": {
+      "accepted": 50,
+      "candidates": 231,
+      "fits": 80,
+      "with_history": 5
+    }
+  },
+  "gpt-4o-retail": {
+    "check": {
+      "expected": {
+        "aligned": [
+          10.0,
+          5.0
+        ],
+        "original": null,
+        "spread": [
+          10.0,
+          5.0
+        ]
+      },
+      "m": 2,
+      "truth": [
+        10,
+        5
+      ]
+    },
+    "program_example": {
+      "fold": 0,
+      "seed": 0,
+      "tests": {
+        "+cancel_pending_order": [
+          "-find_user_id_by_email"
+        ],
+        "+modify_user_address": []
+      }
+    },
+    "scores": {
+      "aligned": {
+        "broken": 0.002446,
+        "calls": 7.282065,
+        "ok": 0.607065,
+        "repaired": 0.000815,
+        "switched": 0.035326
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 7.052174,
+        "ok": 0.608696,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "spread": {
+        "broken": 0.001087,
+        "calls": 7.151902,
+        "ok": 0.60788,
+        "repaired": 0.000272,
+        "switched": 0.014674
+      },
+      "tail": {
+        "broken": 0.003261,
+        "calls": 7.388587,
+        "ok": 0.607337,
+        "repaired": 0.001902,
+        "switched": 0.049728
+      },
+      "unchecked": {
+        "broken": 0.020924,
+        "calls": 8.437772,
+        "ok": 0.607337,
+        "repaired": 0.019565,
+        "switched": 0.197554
+      }
+    },
+    "stats": {
+      "accepted": 50,
+      "candidates": 305,
+      "fits": 80,
+      "with_history": 12
+    }
+  },
+  "paired_intervals": {
+    "off": [
+      -0.005161,
+      0.003362
+    ],
+    "spread": [
+      -0.003598,
+      0.001799
+    ],
+    "tail": [
+      -0.002888,
+      0.0
+    ],
+    "unchecked": [
+      -0.011032,
+      0.006392
+    ]
+  },
+  "sonnet-35-new-airline": {
+    "check": {
+      "expected": {
+        "aligned": [
+          4.0,
+          2.0
+        ],
+        "original": null,
+        "spread": [
+          4.0,
+          2.0
+        ]
+      },
+      "m": 4,
+      "truth": [
+        4,
+        2
+      ]
+    },
+    "program_example": {
+      "fold": 2,
+      "seed": 0,
+      "tests": {
+        "+book_reservation": [
+          "+get_reservation_details"
+        ]
+      }
+    },
+    "scores": {
+      "aligned": {
+        "broken": 0.015938,
+        "calls": 7.555,
+        "ok": 0.454062,
+        "repaired": 0.015,
+        "switched": 0.106563
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 6.79,
+        "ok": 0.455,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "spread": {
+        "broken": 0.0075,
+        "calls": 7.274375,
+        "ok": 0.458125,
+        "repaired": 0.010625,
+        "switched": 0.064687
+      },
+      "tail": {
+        "broken": 0.019688,
+        "calls": 7.85875,
+        "ok": 0.459375,
+        "repaired": 0.024063,
+        "switched": 0.151562
+      },
+      "unchecked": {
+        "broken": 0.032813,
+        "calls": 8.852187,
+        "ok": 0.464687,
+        "repaired": 0.0425,
+        "switched": 0.284062
+      }
+    },
+    "stats": {
+      "accepted": 54,
+      "candidates": 245,
+      "fits": 80,
+      "with_history": 8
+    }
+  },
+  "sonnet-35-new-retail": {
+    "check": {
+      "expected": {
+        "aligned": [
+          13.0,
+          25.0
+        ],
+        "original": null,
+        "spread": [
+          13.0,
+          25.0
+        ]
+      },
+      "m": 4,
+      "truth": [
+        13,
+        25
+      ]
+    },
+    "program_example": {
+      "fold": 3,
+      "seed": 0,
+      "tests": {
+        "+modify_pending_order_items": [
+          "0think"
+        ],
+        "+transfer_to_human_agents": []
+      }
+    },
+    "scores": {
+      "aligned": {
+        "broken": 0.002038,
+        "calls": 8.034239,
+        "ok": 0.723098,
+        "repaired": 0.003397,
+        "switched": 0.038315
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 7.752174,
+        "ok": 0.721739,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "spread": {
+        "broken": 0.002038,
+        "calls": 7.95231,
+        "ok": 0.720924,
+        "repaired": 0.001223,
+        "switched": 0.025679
+      },
+      "tail": {
+        "broken": 0.00163,
+        "calls": 8.049049,
+        "ok": 0.724049,
+        "repaired": 0.00394,
+        "switched": 0.041033
+      },
+      "unchecked": {
+        "broken": 0.019022,
+        "calls": 9.205027,
+        "ok": 0.722011,
+        "repaired": 0.019293,
+        "switched": 0.1875
+      }
+    },
+    "stats": {
+      "accepted": 61,
+      "candidates": 391,
+      "fits": 80,
+      "with_history": 15
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "gpt-4o-airline": {
+    "counts": {},
+    "repeated_paths": {}
+  },
+  "gpt-4o-retail": {
+    "counts": {
+      "all_separated_args": 2,
+      "all_separated_either": 2,
+      "all_separated_links": 0,
+      "contrasts": 3,
+      "different_args": 2,
+      "different_either": 2,
+      "different_links": 0,
+      "groups": 3,
+      "opposite": 0,
+      "records": 6
+    },
+    "repeated_paths": {}
+  },
+  "sonnet-35-new-airline": {
+    "counts": {
+      "all_separated_args": 2,
+      "all_separated_either": 2,
+      "all_separated_links": 0,
+      "contrasts": 5,
+      "different_args": 5,
+      "different_either": 5,
+      "different_links": 0,
+      "groups": 2,
+      "opposite": 1,
+      "records": 7
+    },
+    "repeated_paths": {
+      "update_reservation_baggages.nonfree_baggages": 3
+    }
+  },
+  "sonnet-35-new-retail": {
+    "counts": {
+      "all_separated_args": 9,
+      "all_separated_either": 9,
+      "all_separated_links": 3,
+      "contrasts": 16,
+      "different_args": 14,
+      "different_either": 14,
+      "different_links": 4,
+      "groups": 10,
+      "opposite": 2,
+      "records": 26
+    },
+    "repeated_paths": {
+      "cancel_pending_order.reason": 3,
+      "get_product_details.product_id": 2,
+      "modify_pending_order_items.payment_method_id": 3
+    }
+  }
+}

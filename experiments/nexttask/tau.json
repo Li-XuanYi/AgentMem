@@ -1,0 +1,667 @@
+{
+  "aggregate": {
+    "checklist": {
+      "broken": 0.035606,
+      "calls": 9.559848,
+      "ok": 0.591667,
+      "repaired": 0.032576,
+      "switched": 0.326515
+    },
+    "direct": {
+      "broken": 0.014867,
+      "calls": 8.024858,
+      "ok": 0.596259,
+      "repaired": 0.01643,
+      "switched": 0.139773
+    },
+    "empirical": {
+      "broken": 0.044318,
+      "calls": 9.838447,
+      "ok": 0.597775,
+      "repaired": 0.047396,
+      "switched": 0.393277
+    },
+    "full": {
+      "broken": 0.034044,
+      "calls": 9.085322,
+      "ok": 0.594602,
+      "repaired": 0.033949,
+      "switched": 0.282434
+    },
+    "latest": {
+      "broken": 0.012405,
+      "calls": 7.897301,
+      "ok": 0.596307,
+      "repaired": 0.014015,
+      "switched": 0.121544
+    },
+    "learned": {
+      "broken": 0.0125,
+      "calls": 7.91179,
+      "ok": 0.596402,
+      "repaired": 0.014205,
+      "switched": 0.123722
+    },
+    "matched": {
+      "broken": 0.012926,
+      "calls": 7.929261,
+      "ok": 0.596544,
+      "repaired": 0.014773,
+      "switched": 0.126752
+    },
+    "object": {
+      "broken": 0.022727,
+      "calls": 8.744697,
+      "ok": 0.596212,
+      "repaired": 0.024242,
+      "switched": 0.22803
+    },
+    "off": {
+      "broken": 0.0,
+      "calls": 7.054545,
+      "ok": 0.594697,
+      "repaired": 0.0,
+      "switched": 0.0
+    },
+    "retry": {
+      "broken": 0.132576,
+      "calls": 14.184091,
+      "ok": 0.575758,
+      "repaired": 0.113636,
+      "switched": 1.0
+    },
+    "shuffled": {
+      "broken": 0.01572,
+      "calls": 7.924479,
+      "ok": 0.591951,
+      "repaired": 0.012973,
+      "switched": 0.123911
+    }
+  },
+  "gpt-4o-airline": {
+    "average": {
+      "adopted": 0.025,
+      "bits": 0.025,
+      "blocked_by_history": 0.1,
+      "candidates": 5.2875,
+      "evidence": 2331.3,
+      "full_program": 134.075,
+      "full_records": 677.1625,
+      "last_program": 42.8375,
+      "observed": 2.5625,
+      "paired_changes": 0.0375,
+      "program": 43.875,
+      "runtime": 35.8,
+      "states": 1.0375,
+      "unresolved": 3.825
+    },
+    "discordant": 34,
+    "max_calls": 23,
+    "pairs": 100,
+    "peaks": {
+      "bits": 1,
+      "evidence": 3925,
+      "full_records": 708,
+      "program": 82,
+      "runtime": 38,
+      "states": 3
+    },
+    "program_example": {
+      "fold": 0,
+      "program": [
+        [
+          "empty"
+        ],
+        [
+          [
+            "+update_reservation_flights",
+            [
+              [
+                "+search_direct_flight",
+                "+search_onestop_flight"
+              ],
+              true
+            ]
+          ]
+        ]
+      ],
+      "seed": 2
+    },
+    "scores": {
+      "checklist": {
+        "broken": 0.05,
+        "calls": 7.73,
+        "ok": 0.39,
+        "repaired": 0.03,
+        "switched": 0.25
+      },
+      "direct": {
+        "broken": 0.0325,
+        "calls": 6.8425,
+        "ok": 0.4025,
+        "repaired": 0.025,
+        "switched": 0.180625
+      },
+      "empirical": {
+        "broken": 0.0725,
+        "calls": 8.60875,
+        "ok": 0.410625,
+        "repaired": 0.073125,
+        "switched": 0.4725
+      },
+      "full": {
+        "broken": 0.055625,
+        "calls": 7.796875,
+        "ok": 0.411875,
+        "repaired": 0.0575,
+        "switched": 0.328125
+      },
+      "latest": {
+        "broken": 0.030625,
+        "calls": 6.629375,
+        "ok": 0.39625,
+        "repaired": 0.016875,
+        "switched": 0.145625
+      },
+      "learned": {
+        "broken": 0.030625,
+        "calls": 6.64375,
+        "ok": 0.39625,
+        "repaired": 0.016875,
+        "switched": 0.1475
+      },
+      "matched": {
+        "broken": 0.03125,
+        "calls": 6.676875,
+        "ok": 0.39875,
+        "repaired": 0.02,
+        "switched": 0.15625
+      },
+      "object": {
+        "broken": 0.02,
+        "calls": 6.39,
+        "ok": 0.41,
+        "repaired": 0.02,
+        "switched": 0.11
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 5.72,
+        "ok": 0.41,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "retry": {
+        "broken": 0.16,
+        "calls": 11.64,
+        "ok": 0.43,
+        "repaired": 0.18,
+        "switched": 1.0
+      },
+      "shuffled": {
+        "broken": 0.021875,
+        "calls": 6.26,
+        "ok": 0.406875,
+        "repaired": 0.01875,
+        "switched": 0.10625
+      }
+    },
+    "tasks": 50
+  },
+  "gpt-4o-retail": {
+    "average": {
+      "adopted": 0.175,
+      "bits": 0.15,
+      "blocked_by_history": 0.05,
+      "candidates": 9.075,
+      "evidence": 4166.5625,
+      "full_program": 216.8875,
+      "full_records": 1352.4875,
+      "last_program": 70.8625,
+      "observed": 4.425,
+      "paired_changes": 0.1375,
+      "program": 78.2625,
+      "runtime": 39,
+      "states": 1.4,
+      "unresolved": 5.8875
+    },
+    "discordant": 50,
+    "max_calls": 20,
+    "pairs": 230,
+    "peaks": {
+      "bits": 1,
+      "evidence": 5553,
+      "full_records": 1416,
+      "program": 165,
+      "runtime": 39,
+      "states": 6
+    },
+    "program_example": {
+      "fold": 0,
+      "program": [
+        [
+          "+cancel_pending_order",
+          "+modify_user_address",
+          "-modify_pending_order_items"
+        ],
+        [
+          [
+            "+exchange_delivered_order_items",
+            [
+              [
+                "-find_user_id_by_email",
+                "+find_user_id_by_name_zip",
+                "+get_user_details",
+                "+get_order_details",
+                "+get_order_details"
+              ],
+              true
+            ]
+          ]
+        ]
+      ],
+      "seed": 0
+    },
+    "scores": {
+      "checklist": {
+        "broken": 0.021739,
+        "calls": 9.813043,
+        "ok": 0.630435,
+        "repaired": 0.043478,
+        "switched": 0.378261
+      },
+      "direct": {
+        "broken": 0.009511,
+        "calls": 8.036957,
+        "ok": 0.613315,
+        "repaired": 0.01413,
+        "switched": 0.144837
+      },
+      "empirical": {
+        "broken": 0.039402,
+        "calls": 9.997826,
+        "ok": 0.610054,
+        "repaired": 0.040761,
+        "switched": 0.410598
+      },
+      "full": {
+        "broken": 0.030978,
+        "calls": 9.195652,
+        "ok": 0.607337,
+        "repaired": 0.02962,
+        "switched": 0.302446
+      },
+      "latest": {
+        "broken": 0.007065,
+        "calls": 7.924728,
+        "ok": 0.614674,
+        "repaired": 0.013043,
+        "switched": 0.12962
+      },
+      "learned": {
+        "broken": 0.007065,
+        "calls": 7.943207,
+        "ok": 0.614946,
+        "repaired": 0.013315,
+        "switched": 0.132609
+      },
+      "matched": {
+        "broken": 0.00788,
+        "calls": 7.96087,
+        "ok": 0.61413,
+        "repaired": 0.013315,
+        "switched": 0.134783
+      },
+      "object": {
+        "broken": 0.008696,
+        "calls": 8.978261,
+        "ok": 0.63913,
+        "repaired": 0.03913,
+        "switched": 0.278261
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 7.052174,
+        "ok": 0.608696,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "retry": {
+        "broken": 0.113043,
+        "calls": 14.234783,
+        "ok": 0.6,
+        "repaired": 0.104348,
+        "switched": 1.0
+      },
+      "shuffled": {
+        "broken": 0.017935,
+        "calls": 8.276359,
+        "ok": 0.607609,
+        "repaired": 0.016848,
+        "switched": 0.169837
+      }
+    },
+    "tasks": 115
+  },
+  "paired_intervals": {
+    "checklist": [
+      -0.012263,
+      0.022492
+    ],
+    "direct": [
+      -0.001373,
+      0.00161
+    ],
+    "empirical": [
+      -0.013353,
+      0.010607
+    ],
+    "full": [
+      -0.006204,
+      0.010275
+    ],
+    "latest": [
+      -0.000189,
+      0.000426
+    ],
+    "matched": [
+      -0.00071,
+      0.000473
+    ],
+    "object": [
+      -0.014063,
+      0.015578
+    ],
+    "off": [
+      -0.005729,
+      0.008854
+    ],
+    "retry": [
+      -0.010322,
+      0.052273
+    ],
+    "shuffled": [
+      -0.00161,
+      0.010275
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "sonnet-35-new-airline": {
+    "average": {
+      "adopted": 0.1,
+      "bits": 0.1,
+      "blocked_by_history": 0.05,
+      "candidates": 6.775,
+      "evidence": 3292.0625,
+      "full_program": 166.6125,
+      "full_records": 1098.0375,
+      "last_program": 48.5375,
+      "observed": 3,
+      "paired_changes": 0.1375,
+      "program": 52.975,
+      "runtime": 36.8,
+      "states": 1.225,
+      "unresolved": 4.5
+    },
+    "discordant": 48,
+    "max_calls": 24,
+    "pairs": 200,
+    "peaks": {
+      "bits": 1,
+      "evidence": 4597,
+      "full_records": 1127,
+      "program": 113,
+      "runtime": 38,
+      "states": 5
+    },
+    "program_example": {
+      "fold": 3,
+      "program": [
+        [
+          "0think"
+        ],
+        [
+          [
+            "+book_reservation",
+            [
+              [
+                "+cancel_reservation"
+              ],
+              false
+            ]
+          ]
+        ]
+      ],
+      "seed": 0
+    },
+    "scores": {
+      "checklist": {
+        "broken": 0.01,
+        "calls": 8.125,
+        "ok": 0.465,
+        "repaired": 0.02,
+        "switched": 0.17
+      },
+      "direct": {
+        "broken": 0.02625,
+        "calls": 8.237813,
+        "ok": 0.454688,
+        "repaired": 0.025937,
+        "switched": 0.19875
+      },
+      "empirical": {
+        "broken": 0.066562,
+        "calls": 10.620625,
+        "ok": 0.461875,
+        "repaired": 0.073438,
+        "switched": 0.536875
+      },
+      "full": {
+        "broken": 0.044687,
+        "calls": 9.24,
+        "ok": 0.452813,
+        "repaired": 0.0425,
+        "switched": 0.329062
+      },
+      "latest": {
+        "broken": 0.023438,
+        "calls": 8.121562,
+        "ok": 0.455937,
+        "repaired": 0.024375,
+        "switched": 0.182812
+      },
+      "learned": {
+        "broken": 0.024063,
+        "calls": 8.135938,
+        "ok": 0.455313,
+        "repaired": 0.024375,
+        "switched": 0.185625
+      },
+      "matched": {
+        "broken": 0.024063,
+        "calls": 8.144375,
+        "ok": 0.455313,
+        "repaired": 0.024375,
+        "switched": 0.186875
+      },
+      "object": {
+        "broken": 0.0,
+        "calls": 7.255,
+        "ok": 0.455,
+        "repaired": 0.0,
+        "switched": 0.05
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 6.79,
+        "ok": 0.455,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "retry": {
+        "broken": 0.115,
+        "calls": 13.805,
+        "ok": 0.465,
+        "repaired": 0.125,
+        "switched": 1.0
+      },
+      "shuffled": {
+        "broken": 0.022187,
+        "calls": 7.978438,
+        "ok": 0.450313,
+        "repaired": 0.0175,
+        "switched": 0.16375
+      }
+    },
+    "tasks": 50
+  },
+  "sonnet-35-new-retail": {
+    "average": {
+      "adopted": 0.1,
+      "bits": 0.0875,
+      "blocked_by_history": 0.1,
+      "candidates": 9.9625,
+      "evidence": 6345.8875,
+      "full_program": 234.0375,
+      "full_records": 2182.3375,
+      "last_program": 69.975,
+      "observed": 4.475,
+      "paired_changes": 0.1125,
+      "program": 73.2,
+      "runtime": 39,
+      "states": 1.15,
+      "unresolved": 6.7625
+    },
+    "discordant": 109,
+    "max_calls": 21,
+    "pairs": 460,
+    "peaks": {
+      "bits": 1,
+      "evidence": 8178,
+      "full_records": 2258,
+      "program": 142,
+      "runtime": 39,
+      "states": 4
+    },
+    "program_example": {
+      "fold": 3,
+      "program": [
+        [
+          "+list_all_product_types",
+          "+modify_pending_order_address",
+          "-find_user_id_by_name_zip"
+        ],
+        [
+          [
+            "+exchange_delivered_order_items",
+            [
+              [
+                "+list_all_product_types",
+                "+get_order_details"
+              ],
+              true
+            ]
+          ]
+        ]
+      ],
+      "seed": 4
+    },
+    "scores": {
+      "checklist": {
+        "broken": 0.054348,
+        "calls": 10.726087,
+        "ok": 0.695652,
+        "repaired": 0.028261,
+        "switched": 0.376087
+      },
+      "direct": {
+        "broken": 0.007609,
+        "calls": 8.434239,
+        "ok": 0.725,
+        "repaired": 0.01087,
+        "switched": 0.091304
+      },
+      "empirical": {
+        "broken": 0.02731,
+        "calls": 9.873641,
+        "ok": 0.725951,
+        "repaired": 0.031522,
+        "switched": 0.279076
+      },
+      "full": {
+        "broken": 0.023098,
+        "calls": 9.467935,
+        "ok": 0.722962,
+        "repaired": 0.024321,
+        "switched": 0.222283
+      },
+      "latest": {
+        "broken": 0.005027,
+        "calls": 8.323641,
+        "ok": 0.725951,
+        "repaired": 0.009239,
+        "switched": 0.076359
+      },
+      "learned": {
+        "broken": 0.005027,
+        "calls": 8.334239,
+        "ok": 0.726223,
+        "repaired": 0.009511,
+        "switched": 0.077582
+      },
+      "matched": {
+        "broken": 0.005163,
+        "calls": 8.348641,
+        "ok": 0.726359,
+        "repaired": 0.009783,
+        "switched": 0.079755
+      },
+      "object": {
+        "broken": 0.047826,
+        "calls": 10.182609,
+        "ok": 0.695652,
+        "repaired": 0.021739,
+        "switched": 0.306522
+      },
+      "off": {
+        "broken": 0.0,
+        "calls": 7.752174,
+        "ok": 0.721739,
+        "repaired": 0.0,
+        "switched": 0.0
+      },
+      "retry": {
+        "broken": 0.147826,
+        "calls": 15.404348,
+        "ok": 0.663043,
+        "repaired": 0.08913,
+        "switched": 1.0
+      },
+      "shuffled": {
+        "broken": 0.008016,
+        "calls": 8.272826,
+        "ok": 0.718342,
+        "repaired": 0.00462,
+        "switched": 0.068342
+      }
+    },
+    "tasks": 115
+  }
+}
