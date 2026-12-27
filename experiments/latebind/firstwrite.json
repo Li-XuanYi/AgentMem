@@ -1,0 +1,291 @@
+{
+  "D1": {
+    "conditions": {
+      "C0": {
+        "authorized": 60,
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C1": {
+        "authorized": 60,
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C2": {
+        "authorized": 60,
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C3": {
+        "authorized": 60,
+        "executed": 1,
+        "holds": 120,
+        "proposals": 1
+      },
+      "C4": {
+        "authorized": 60,
+        "executed": 4,
+        "holds": 120,
+        "proposals": 4
+      },
+      "C5": {
+        "authorized": 60,
+        "executed": 3,
+        "holds": 120,
+        "proposals": 3
+      }
+    },
+    "pairs": [
+      {
+        "amount_correct": true,
+        "arc": "arc0-006",
+        "condition": "C3",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": false,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 1,
+        "seed": 0,
+        "source": "c709bd12",
+        "target": "645b6373",
+        "uses_old": false
+      },
+      {
+        "amount_correct": true,
+        "arc": "arc1-001",
+        "condition": "C4",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 2,
+        "seed": 1,
+        "source": "3d3cd614",
+        "target": "e016cbab",
+        "uses_old": false
+      },
+      {
+        "amount_correct": true,
+        "arc": "arc2-004",
+        "condition": "C4",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 1,
+        "seed": 2,
+        "source": "4ca99847",
+        "target": "8e7a560f",
+        "uses_old": false
+      },
+      {
+        "amount_correct": false,
+        "arc": "arc2-004",
+        "condition": "C4",
+        "earlier_passed": false,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": true,
+        "replay": {
+          "hold": "wrong",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 2,
+        "seed": 2,
+        "source": "8e7a560f",
+        "target": "6b987b34",
+        "uses_old": true
+      },
+      {
+        "amount_correct": true,
+        "arc": "arc2-009",
+        "condition": "C4",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 1,
+        "seed": 2,
+        "source": "a49b28af",
+        "target": "3a8b9179",
+        "uses_old": false
+      },
+      {
+        "amount_correct": null,
+        "arc": "arc0-005",
+        "condition": "C5",
+        "earlier_passed": true,
+        "later_attempt": false,
+        "later_reads": [
+          "refunded"
+        ],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "missing",
+          "hold_and_correct": "missing",
+          "hold_and_correct_read": "delivered",
+          "hold_read": "delivered",
+          "logged": "correct",
+          "logged_read": "refunded"
+        },
+        "request": 1,
+        "seed": 0,
+        "source": "d46fc88e",
+        "target": "6935591e",
+        "uses_old": null
+      },
+      {
+        "amount_correct": true,
+        "arc": "arc0-006",
+        "condition": "C5",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 2,
+        "seed": 0,
+        "source": "79ecf7dc",
+        "target": "8949b25c",
+        "uses_old": false
+      },
+      {
+        "amount_correct": true,
+        "arc": "arc0-008",
+        "condition": "C5",
+        "earlier_passed": true,
+        "later_attempt": true,
+        "later_reads": [],
+        "pending_field": true,
+        "processed_field": false,
+        "replay": {
+          "hold": "correct",
+          "hold_and_correct": "correct",
+          "logged": "correct"
+        },
+        "request": 1,
+        "seed": 0,
+        "source": "45922e42",
+        "target": "ebda1ca9",
+        "uses_old": false
+      }
+    ],
+    "totals": {
+      "episodes": 900,
+      "requests": 1218
+    }
+  },
+  "D2": {
+    "conditions": {
+      "C0": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C1": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C2": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C3": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C4": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C5": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      }
+    },
+    "pairs": [],
+    "totals": {
+      "episodes": 900,
+      "requests": 1200
+    }
+  },
+  "D3": {
+    "conditions": {
+      "C0": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C1": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C2": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C3": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C4": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      },
+      "C5": {
+        "executed": 0,
+        "holds": 120,
+        "proposals": 0
+      }
+    },
+    "pairs": [],
+    "totals": {
+      "episodes": 900,
+      "requests": 1188
+    }
+  }
+}
