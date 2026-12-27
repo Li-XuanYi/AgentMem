@@ -1,0 +1,427 @@
+{
+  "gpt-4o/62/0": {
+    "published": 1,
+    "original": false,
+    "reference_writes": 0,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 30,
+        "source": 23,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 15
+      },
+      {
+        "call": 30,
+        "source": 23,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 7
+      }
+    ]
+  },
+  "gpt-4o/62/1": {
+    "published": 1,
+    "original": false,
+    "reference_writes": 0,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 28,
+        "source": 25,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 15
+      },
+      {
+        "call": 28,
+        "source": 25,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 7
+      }
+    ]
+  },
+  "gpt-4o/106/1": {
+    "published": 0,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 1,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 18,
+        "source": 15,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 19,
+        "next_policy": 20,
+        "count": 15
+      },
+      {
+        "call": 18,
+        "source": 15,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 19,
+        "next_policy": 20,
+        "count": 5
+      }
+    ]
+  },
+  "gpt-4o/80/0": {
+    "published": 1,
+    "original": true,
+    "reference_writes": 1,
+    "reference_errors": 0,
+    "color_swap": {
+      "colors": [
+        "red",
+        "black"
+      ],
+      "write": true,
+      "passed": false
+    },
+    "interventions": [
+      {
+        "call": 24,
+        "source": 17,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": false,
+        "skip": false,
+        "changed_reply": 25,
+        "next_policy": 26,
+        "count": 11
+      },
+      {
+        "call": 24,
+        "source": 17,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": false,
+        "skip": false,
+        "changed_reply": 25,
+        "next_policy": 26,
+        "count": 2
+      },
+      {
+        "call": 24,
+        "source": 17,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": true,
+        "replacement_error": false,
+        "replacement": false,
+        "skip": false,
+        "changed_reply": 25,
+        "next_policy": 26,
+        "count": 9
+      }
+    ]
+  },
+  "gpt-4o/80/2": {
+    "published": 0,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 0,
+    "color_swap": {
+      "colors": [
+        "black",
+        "red"
+      ],
+      "write": true,
+      "passed": true
+    },
+    "interventions": [
+      {
+        "call": 20,
+        "source": 13,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": true,
+        "replacement_error": false,
+        "replacement": true,
+        "skip": false,
+        "changed_reply": 21,
+        "next_policy": 22,
+        "count": 1
+      }
+    ]
+  },
+  "sonnet-35-new/5/5": {
+    "published": 0,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 30,
+        "source": 23,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 11
+      },
+      {
+        "call": 30,
+        "source": 23,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 4
+      }
+    ]
+  },
+  "sonnet-35-new/12/4": {
+    "published": 0,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 1,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 18,
+        "source": 7,
+        "field": "payment_method_id",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 19,
+        "next_policy": 20,
+        "count": 1
+      }
+    ]
+  },
+  "sonnet-35-new/19/0": {
+    "published": 1,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 28,
+        "source": 21,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 14
+      },
+      {
+        "call": 28,
+        "source": 21,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 4
+      },
+      {
+        "call": 28,
+        "source": 23,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 12
+      },
+      {
+        "call": 28,
+        "source": 23,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 29,
+        "next_policy": 30,
+        "count": 1
+      }
+    ]
+  },
+  "sonnet-35-new/19/1": {
+    "published": 1,
+    "original": false,
+    "reference_writes": 1,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 20,
+        "source": 15,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 21,
+        "next_policy": 22,
+        "count": 14
+      },
+      {
+        "call": 20,
+        "source": 15,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 21,
+        "next_policy": 22,
+        "count": 4
+      },
+      {
+        "call": 20,
+        "source": 17,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 21,
+        "next_policy": 22,
+        "count": 12
+      },
+      {
+        "call": 20,
+        "source": 17,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 21,
+        "next_policy": 22,
+        "count": 1
+      }
+    ]
+  },
+  "sonnet-35-new/62/5": {
+    "published": 1,
+    "original": false,
+    "reference_writes": 0,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 30,
+        "source": 23,
+        "field": "item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 15
+      },
+      {
+        "call": 30,
+        "source": 23,
+        "field": "new_item_ids",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 31,
+        "next_policy": 32,
+        "count": 7
+      }
+    ]
+  },
+  "sonnet-35-new/71/7": {
+    "published": 0,
+    "original": false,
+    "reference_writes": 2,
+    "reference_errors": 0,
+    "color_swap": null,
+    "interventions": [
+      {
+        "call": 22,
+        "source": 7,
+        "field": "payment_method_id",
+        "original_write": true,
+        "replacement_write": false,
+        "replacement_error": true,
+        "replacement": true,
+        "skip": true,
+        "changed_reply": 23,
+        "next_policy": 24,
+        "count": 1
+      }
+    ]
+  }
+}

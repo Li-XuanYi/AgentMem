@@ -10,6 +10,12 @@ retains the latest observations in memory and evicts the oldest first. The
 budget counts items. Learned credit assignment and cross-session persistence
 are research goals.
 
+## Current research
+
+[Research question and decisions](https://github.com/Li-XuanYi/AgentMem/issues/3) · [Evidence intervention pilot](experiments/oracle/README.md) · [Paired receipt review](https://github.com/Li-XuanYi/AgentMem/pull/2)
+
+We are testing whether delayed feedback can teach agents which evidence to retain for future tasks. The current pilot tests a prerequisite: does selecting evidence improve a real tool action beyond a fixed rule? It does not train a memory policy.
+
 ## Run locally
 
 Use Python 3.11 or newer in a virtual environment.

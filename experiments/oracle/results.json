@@ -1,0 +1,141 @@
+{
+  "model": "model-text",
+  "distinct_inputs": 30,
+  "rows": [
+    {
+      "task": 23,
+      "trial": 0,
+      "outcomes": {
+        "recorded": "correct",
+        "skip": "skip",
+        "none": "ask",
+        "receipt": "ask",
+        "recent": "correct",
+        "random": "ask",
+        "last_user": "correct",
+        "fixed": "correct",
+        "oracle": "correct",
+        "full": "correct",
+        "fixed_revised": "correct"
+      },
+      "message": {
+        "none": null,
+        "receipt": 23,
+        "recent": 24,
+        "random": 9,
+        "last_user": 21,
+        "fixed": 21,
+        "oracle": 21,
+        "fixed_revised": 21
+      }
+    },
+    {
+      "task": 29,
+      "trial": 0,
+      "outcomes": {
+        "recorded": "correct",
+        "skip": "skip",
+        "none": "ask",
+        "receipt": "ask",
+        "recent": "correct",
+        "random": "ask",
+        "last_user": "ask",
+        "fixed": "correct",
+        "oracle": "correct",
+        "full": "correct",
+        "fixed_revised": "correct"
+      },
+      "message": {
+        "none": null,
+        "receipt": 19,
+        "recent": 20,
+        "random": 17,
+        "last_user": 17,
+        "fixed": 13,
+        "oracle": 13,
+        "fixed_revised": 13
+      }
+    },
+    {
+      "task": 80,
+      "trial": 0,
+      "outcomes": {
+        "recorded": "correct",
+        "skip": "skip",
+        "none": "ask",
+        "receipt": "ask",
+        "recent": "ask",
+        "random": "ask",
+        "last_user": "ask",
+        "fixed": "ask",
+        "oracle": "correct",
+        "full": "correct",
+        "fixed_revised": "correct"
+      },
+      "message": {
+        "none": null,
+        "receipt": 17,
+        "recent": 22,
+        "random": 21,
+        "last_user": 21,
+        "fixed": 21,
+        "oracle": 19,
+        "fixed_revised": 19
+      }
+    },
+    {
+      "task": 80,
+      "trial": 2,
+      "outcomes": {
+        "recorded": "wrong_write",
+        "skip": "skip",
+        "none": "ask",
+        "receipt": "ask",
+        "recent": "ask",
+        "random": "correct",
+        "last_user": "ask",
+        "fixed": "correct",
+        "oracle": "correct",
+        "full": "correct",
+        "fixed_revised": "correct"
+      },
+      "message": {
+        "none": null,
+        "receipt": 13,
+        "recent": 18,
+        "random": 15,
+        "last_user": 17,
+        "fixed": 15,
+        "oracle": 15,
+        "fixed_revised": 15
+      }
+    },
+    {
+      "task": 107,
+      "trial": 0,
+      "outcomes": {
+        "recorded": "correct",
+        "skip": "skip",
+        "none": "ask",
+        "receipt": "wrong_write",
+        "recent": "correct",
+        "random": "ask",
+        "last_user": "correct",
+        "fixed": "correct",
+        "oracle": "correct",
+        "full": "correct",
+        "fixed_revised": "correct"
+      },
+      "message": {
+        "none": null,
+        "receipt": 23,
+        "recent": 26,
+        "random": 9,
+        "last_user": 25,
+        "fixed": 25,
+        "oracle": 25,
+        "fixed_revised": 25
+      }
+    }
+  ]
+}
