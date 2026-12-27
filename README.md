@@ -42,6 +42,7 @@ library. Run the simulations after installing `python -m pip install -e ".[studi
 | [Evidence from failed pairs](experiments/rescue/) | One attempted binary plan per logged pair and optional fresh tests | A register program, a chain of evidence for each read and a check after refinement |
 | [Late corrections](experiments/amend/) | Terminal outcomes from resettable trials with two branches per event | A reference trajectory and a rule to rewrite older memory cells when one-at-a-time checks miss joint effects |
 | [Learning after repeated compression](experiments/panels/) | Terminal feedback on fresh jobs and a constrained final observation | A schedule for collecting delayed evidence, tests that distinguish earlier cues and a state update program |
+| [Delayed corrections](experiments/latebind/) | Outcomes after source choices expire, plus optional tool receipts | Rival keyed writes and a test that distinguishes a faulty rule from an isolated failure |
 
 The [order-level replication](experiments/relational/ORDERWISE.md) tests
 whether protecting a whole task can still harm individual orders.

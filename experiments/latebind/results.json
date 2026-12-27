@@ -1,0 +1,953 @@
+{
+  "merit": {
+    "bytes": {
+      "common_registry": 610,
+      "full_marks": 2,
+      "guarded_audit": 1,
+      "guarded_repair": 1,
+      "policy_bytes": 1
+    },
+    "discovery": [
+      {
+        "candidates": 16,
+        "discovery_input_bytes": 57600,
+        "domain": "d1",
+        "orientation_success": {
+          "0/0": 2,
+          "1/0": 1,
+          "1/1": 56,
+          "None/0": 1
+        },
+        "rule": {
+          "field": "amount_cents",
+          "first": {
+            "key": 7,
+            "signature": [
+              "Hello",
+              56
+            ],
+            "start": 22,
+            "stop": 23
+          },
+          "key": 5,
+          "question": [
+            "Hi",
+            24
+          ],
+          "second": {
+            "key": 5,
+            "signature": [
+              "Customer",
+              46
+            ],
+            "start": 19,
+            "stop": 20
+          },
+          "tool": "refund"
+        },
+        "votes": [
+          7,
+          33
+        ]
+      },
+      {
+        "candidates": 12,
+        "discovery_input_bytes": 47811,
+        "domain": "d2",
+        "orientation_success": {
+          "0/0": 8,
+          "1/1": 39,
+          "None/0": 13
+        },
+        "rule": {
+          "field": "version",
+          "first": {
+            "key": 3,
+            "signature": [
+              "Postmortem",
+              29
+            ],
+            "start": 26,
+            "stop": 27
+          },
+          "key": 4,
+          "question": [
+            "Approval",
+            18
+          ],
+          "second": {
+            "key": 3,
+            "signature": [
+              "Revision",
+              40
+            ],
+            "start": 16,
+            "stop": 17
+          },
+          "tool": "deploy"
+        },
+        "votes": [
+          5,
+          28
+        ]
+      },
+      {
+        "candidates": 4,
+        "discovery_input_bytes": 46381,
+        "domain": "d3",
+        "orientation_success": {
+          "0/0": 10,
+          "1/1": 50
+        },
+        "rule": {
+          "field": "location",
+          "first": {
+            "key": 3,
+            "signature": [
+              "I",
+              38
+            ],
+            "start": 32,
+            "stop": 34
+          },
+          "key": 10,
+          "question": [
+            "The",
+            22
+          ],
+          "second": {
+            "key": 6,
+            "signature": [
+              "Heads",
+              37
+            ],
+            "start": 31,
+            "stop": 33
+          },
+          "tool": "create_event"
+        },
+        "votes": [
+          11,
+          29
+        ]
+      }
+    ],
+    "heldout": {
+      "duplicate": {
+        "accepted": {
+          "correct": [
+            40,
+            40,
+            40
+          ],
+          "gained_vs_latest": 120,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 54,
+          "total": 120
+        },
+        "first": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 54,
+          "total": 120
+        },
+        "global": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 26,
+          "total": 120
+        },
+        "latest": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 56,
+          "total": 120
+        }
+      },
+      "natural": {
+        "accepted": {
+          "correct": [
+            40,
+            40,
+            40
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 54,
+          "total": 120
+        },
+        "first": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 120,
+          "peak_cell_bytes": 54,
+          "total": 120
+        },
+        "global": {
+          "correct": [
+            27,
+            27,
+            29
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 37,
+          "peak_cell_bytes": 26,
+          "total": 120
+        },
+        "latest": {
+          "correct": [
+            40,
+            40,
+            40
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 56,
+          "total": 120
+        }
+      },
+      "prefix": {
+        "accepted": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 2,
+          "total": 120
+        },
+        "first": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 54,
+          "total": 120
+        },
+        "global": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 26,
+          "total": 120
+        },
+        "latest": {
+          "correct": [
+            0,
+            0,
+            0
+          ],
+          "gained_vs_latest": 0,
+          "lost_vs_latest": 0,
+          "peak_cell_bytes": 54,
+          "total": 120
+        }
+      }
+    },
+    "injected_incumbent_errors": {
+      "0": {
+        "guarded_batches": 14,
+        "guarded_gained": 0,
+        "guarded_lost": 0,
+        "guarded_rejected": 0,
+        "guarded_restored": 14,
+        "majority_batches": 14,
+        "majority_gained": 0,
+        "majority_lost": 0,
+        "majority_rejected": 0,
+        "majority_restored": 14,
+        "many_audit_batches": 14,
+        "many_audit_gained": 0,
+        "many_audit_lost": 0,
+        "many_audit_rejected": 0,
+        "many_audit_restored": 14,
+        "many_batches": 14,
+        "many_gained": 0,
+        "many_lost": 0,
+        "many_rejected": 0,
+        "many_restored": 14,
+        "unguarded_batches": 14,
+        "unguarded_gained": 0,
+        "unguarded_lost": 0,
+        "unguarded_rejected": 0,
+        "unguarded_restored": 14
+      },
+      "1": {
+        "guarded_batches": 42,
+        "guarded_gained": 1680,
+        "guarded_lost": 0,
+        "guarded_rejected": 0,
+        "guarded_restored": 42,
+        "majority_batches": 42,
+        "majority_gained": 1680,
+        "majority_lost": 0,
+        "majority_rejected": 0,
+        "majority_restored": 42,
+        "many_audit_batches": 42,
+        "many_audit_gained": 1680,
+        "many_audit_lost": 0,
+        "many_audit_rejected": 0,
+        "many_audit_restored": 42,
+        "many_batches": 42,
+        "many_gained": 1680,
+        "many_lost": 0,
+        "many_rejected": 0,
+        "many_restored": 42,
+        "unguarded_batches": 42,
+        "unguarded_gained": 1680,
+        "unguarded_lost": 0,
+        "unguarded_rejected": 0,
+        "unguarded_restored": 42
+      },
+      "2": {
+        "guarded_batches": 42,
+        "guarded_gained": 0,
+        "guarded_lost": 0,
+        "guarded_rejected": 42,
+        "guarded_restored": 0,
+        "majority_batches": 42,
+        "majority_gained": 3360,
+        "majority_lost": 0,
+        "majority_rejected": 0,
+        "majority_restored": 42,
+        "many_audit_batches": 42,
+        "many_audit_gained": 3360,
+        "many_audit_lost": 0,
+        "many_audit_rejected": 0,
+        "many_audit_restored": 42,
+        "many_batches": 42,
+        "many_gained": 3360,
+        "many_lost": 0,
+        "many_rejected": 0,
+        "many_restored": 42,
+        "unguarded_batches": 42,
+        "unguarded_gained": 0,
+        "unguarded_lost": 1680,
+        "unguarded_rejected": 0,
+        "unguarded_restored": 0
+      },
+      "3": {
+        "guarded_batches": 14,
+        "guarded_gained": 0,
+        "guarded_lost": 0,
+        "guarded_rejected": 14,
+        "guarded_restored": 0,
+        "majority_batches": 14,
+        "majority_gained": 1680,
+        "majority_lost": 0,
+        "majority_rejected": 0,
+        "majority_restored": 14,
+        "many_audit_batches": 14,
+        "many_audit_gained": 1680,
+        "many_audit_lost": 0,
+        "many_audit_rejected": 0,
+        "many_audit_restored": 14,
+        "many_batches": 14,
+        "many_gained": 1680,
+        "many_lost": 0,
+        "many_rejected": 0,
+        "many_restored": 14,
+        "unguarded_batches": 14,
+        "unguarded_gained": 0,
+        "unguarded_lost": 0,
+        "unguarded_rejected": 0,
+        "unguarded_restored": 0
+      }
+    },
+    "pilots": [
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": [
+          1,
+          2
+        ],
+        "repair": 0
+      },
+      {
+        "audit_patch": 0,
+        "majority": [],
+        "pilot": null,
+        "repair": 0
+      }
+    ],
+    "post_review": [
+      {
+        "frame_bytes": 759,
+        "phasec_conditions": {
+          "admitted": {
+            "correct_success": 186,
+            "wrong_failure": 10
+          },
+          "correct_but_already_refunded": 3,
+          "differs_from_ok": 0,
+          "distinct_arc_triples": {
+            "C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C2": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C3": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C4": [
+              7175,
+              1839,
+              105,
+              1
+            ],
+            "C5": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C2": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C3": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C4": [
+              6562,
+              0,
+              0,
+              0
+            ],
+            "echo_C5": [
+              9120,
+              0,
+              0,
+              0
+            ]
+          },
+          "echo_name": "refunded_cents",
+          "fixed_ok": {
+            "correct_success": 186,
+            "wrong_failure": 10
+          },
+          "outcomes": {
+            "correct_failure": 3,
+            "correct_success": 186,
+            "wrong_failure": 11
+          },
+          "refused": {
+            "pre_satisfied": 4
+          }
+        },
+        "probes": {
+          "inside": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40,
+            "unseen_correct": 0,
+            "unseen_keys": 40
+          },
+          "natural": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40,
+            "unseen_correct": 40,
+            "unseen_keys": 40
+          },
+          "rotate": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40,
+            "unseen_correct": 0,
+            "unseen_keys": 40
+          },
+          "wrap": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40,
+            "unseen_correct": 40,
+            "unseen_keys": 40
+          }
+        }
+      },
+      {
+        "frame_bytes": 526,
+        "phasec_conditions": {
+          "admitted": {
+            "correct_success": 148,
+            "wrong_failure": 27
+          },
+          "correct_but_already_refunded": 0,
+          "differs_from_ok": 0,
+          "distinct_arc_triples": {
+            "C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C2": [
+              5536,
+              0,
+              0,
+              0
+            ],
+            "C3": [
+              3668,
+              0,
+              0,
+              0
+            ],
+            "C4": [
+              7175,
+              0,
+              0,
+              0
+            ],
+            "C5": [
+              5536,
+              0,
+              0,
+              0
+            ],
+            "echo_C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C2": [
+              5536,
+              0,
+              0,
+              0
+            ],
+            "echo_C3": [
+              3668,
+              0,
+              0,
+              0
+            ],
+            "echo_C4": [
+              7175,
+              0,
+              0,
+              0
+            ],
+            "echo_C5": [
+              5536,
+              0,
+              0,
+              0
+            ]
+          },
+          "echo_name": "version",
+          "fixed_ok": {
+            "correct_success": 148,
+            "wrong_failure": 27
+          },
+          "outcomes": {
+            "correct_success": 148,
+            "unsupported": 25,
+            "wrong_failure": 27
+          },
+          "refused": {}
+        },
+        "probes": {
+          "inside": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40
+          },
+          "natural": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40
+          },
+          "rotate": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40
+          },
+          "wrap": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40
+          }
+        }
+      },
+      {
+        "frame_bytes": 512,
+        "phasec_conditions": {
+          "admitted": {
+            "correct_success": 164,
+            "wrong_failure": 35
+          },
+          "correct_but_already_refunded": 0,
+          "differs_from_ok": 0,
+          "distinct_arc_triples": {
+            "C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C2": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C3": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "C4": [
+              8436,
+              0,
+              0,
+              0
+            ],
+            "C5": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C1": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C2": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C3": [
+              9120,
+              0,
+              0,
+              0
+            ],
+            "echo_C4": [
+              8436,
+              0,
+              0,
+              0
+            ],
+            "echo_C5": [
+              9120,
+              0,
+              0,
+              0
+            ]
+          },
+          "echo_name": "location",
+          "fixed_ok": {
+            "correct_success": 164,
+            "wrong_failure": 35
+          },
+          "outcomes": {
+            "correct_success": 164,
+            "unsupported": 1,
+            "wrong_failure": 35
+          },
+          "refused": {}
+        },
+        "probes": {
+          "inside": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40
+          },
+          "natural": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40
+          },
+          "rotate": {
+            "latest": 0,
+            "selected": 0,
+            "total": 40
+          },
+          "wrap": {
+            "latest": 40,
+            "selected": 40,
+            "total": 40
+          }
+        }
+      }
+    ],
+    "selected": 126
+  },
+  "theory": {
+    "3": {
+      "bits_and_lower": {
+        "audit": [
+          6,
+          6
+        ],
+        "audit_guard": [
+          7,
+          7
+        ],
+        "many": [
+          6,
+          6
+        ],
+        "many_audit": [
+          7,
+          7
+        ],
+        "repair": [
+          5,
+          5
+        ],
+        "repair_guard": [
+          6,
+          6
+        ]
+      },
+      "individual": 9
+    },
+    "15": {
+      "bits_and_lower": {
+        "audit": [
+          10,
+          10
+        ],
+        "audit_guard": [
+          11,
+          11
+        ],
+        "many": [
+          20,
+          20
+        ],
+        "many_audit": [
+          21,
+          21
+        ],
+        "repair": [
+          8,
+          8
+        ],
+        "repair_guard": [
+          9,
+          9
+        ]
+      },
+      "individual": 45
+    },
+    "63": {
+      "bits_and_lower": {
+        "audit": [
+          14,
+          14
+        ],
+        "audit_guard": [
+          15,
+          15
+        ],
+        "many": [
+          70,
+          70
+        ],
+        "many_audit": [
+          71,
+          71
+        ],
+        "repair": [
+          11,
+          11
+        ],
+        "repair_guard": [
+          12,
+          12
+        ]
+      },
+      "individual": 189
+    },
+    "255": {
+      "bits_and_lower": {
+        "audit": [
+          18,
+          18
+        ],
+        "audit_guard": [
+          19,
+          19
+        ],
+        "many": [
+          264,
+          264
+        ],
+        "many_audit": [
+          265,
+          265
+        ],
+        "repair": [
+          14,
+          14
+        ],
+        "repair_guard": [
+          15,
+          15
+        ]
+      },
+      "individual": 765
+    },
+    "1023": {
+      "bits_and_lower": {
+        "audit": [
+          22,
+          22
+        ],
+        "audit_guard": [
+          23,
+          23
+        ],
+        "many": [
+          1034,
+          1034
+        ],
+        "many_audit": [
+          1035,
+          1035
+        ],
+        "repair": [
+          17,
+          17
+        ],
+        "repair_guard": [
+          18,
+          18
+        ]
+      },
+      "individual": 3069
+    }
+  }
+}
