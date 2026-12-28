@@ -4,7 +4,7 @@ from itertools import combinations
 
 try:
     import numpy as np
-    from experiments.intervals import credit, writer, path, learn, rerank
+    from experiments.intervals import credit, writer, path, learn, rerank, lifetime, replay
 except ModuleNotFoundError as exc:
     if exc.name not in {"numpy","scipy","scipy.stats"}:
         raise
@@ -12,6 +12,49 @@ except ModuleNotFoundError as exc:
 
 
 class ArchiveTest(unittest.TestCase):
+    def test_oracle_rescue_with_zero_single_terms(self):
+        game = credit.Game.from_scores(np.array([[2.,1.]]), [{1}], 1)
+        live = writer.Live([writer.Turn(0,0,"mel: nuisance"),writer.Turn(1,0,"mel: fact")])
+        actions,info = replay.checkpoints(game,live,np.array([0]),np.array([1]),0,[])
+        self.assertEqual((info["best"],info["upper_first"],info["lower_first"]),(1,1,0))
+        self.assertEqual(actions["exact"].tolist(),[1])
+        self.assertEqual(actions["first"].tolist(),[0])
+        self.assertEqual(actions["learned"].tolist(),[0])
+
+    def test_delayed_reversal(self):
+        # The swap admits an item that first helps and later blocks two questions.
+        game = credit.Game.from_scores(np.array([[0.,1.,2.],[0.,2.,1.],[0.,2.,1.]]),
+                                      [{1},{2},{2}], 1)
+        episode = [[writer.Turn(0,0,"s: old"), writer.Turn(1,0,"s: new")],
+                   [writer.Turn(2,1,"s: extra")]]
+        a,b = [bytes(writer.HEADER)+row.serialize() for row in episode[0]]
+        policy = ("fifo",np.ones(28,dtype=np.float32),None,0)
+        log = replay.reversal(episode,game,policy,0,a,b)
+        self.assertEqual([r["delta"] for r in log["series"]],[1,-2])
+
+    def test_lag_excludes_first_success_on_the_final_boundary(self):
+        def entries(*dates):
+            return [("complete", "kept", dict(dates=set(s))) for s in dates]
+        left = entries([4],[0,1,2,3,4],[2],[1,2,4])
+        right = entries([4],[0,1,3],[2,4],[3,4])
+        result = lifetime.common(left,right,4,1)
+        self.assertEqual([result[k] for k in ("n","gain","loss","uninterrupted_before")],
+                         [2,1,1,1])
+        self.assertEqual(lifetime.common(left,right,4,3)["n"],1)
+
+    def test_lifetime_distinguishes_eviction_and_read_failures(self):
+        z = np.array([[3,1,0,2],[1,3,0,2],[1,2,3,4],[3,2,4,1]])
+        game = credit.Game.from_scores(z,[{0},{1},{2},{0}],k=1)
+        rows = lifetime.profile(game,[2,1,1],[[0,1],[0,1],[0,3]])
+        self.assertEqual([row[0] for row in rows],["complete","evicted","rejected","complete"])
+        self.assertEqual(rows[1][2]["duration"],2)
+        self.assertTrue(rows[1][2]["lost_read"])
+        self.assertFalse(rows[2][2]["ever"])
+        rows = lifetime.profile(game,[2,1,1],[[0,1],[0,1,2],[0,1,2,3]])
+        self.assertTrue(rows[3][2]["lost_read_by_rank"])
+        with self.assertRaises(ValueError):
+            lifetime.profile(game,[2,1,1],[[0],[0,1],[0]])
+
     def test_prefix_does_not_resurrect(self):
         state = bytes(writer.HEADER)
         previous = set()

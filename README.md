@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [streaming archive study](docs/research/intervals/) follows 222 memory
+decisions to the end of their conversations. At 36 boundaries a locally
+optimal exchange improves immediate coverage but reduces final coverage.
+In [one replay](paper/intervals.md) the exchanged records have both vanished
+before a new fact arrives. Both archives retain it, at ranks five and seven.
+
 The [one-bit retrieval study](docs/research/onebit/) asks what can be learned
 when each past question leaves just one coverage bit. On LoCoMo, adding the
 speaker to the same ranker's input shrinks a learned ten-point improvement
