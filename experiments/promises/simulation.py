@@ -21,7 +21,7 @@ def plan(task, state, mode):
     return result
 
 
-def execute(env, seed, mode):
+def execute(env, seed, mode, pick=plan):
     obs, _ = env.reset(seed=seed)
     w = env.unwrapped
     task, widths = compile_task(w.instrs)
@@ -36,7 +36,7 @@ def execute(env, seed, mode):
     actions, hits, before, log = bytearray(), [], [], []
     for _ in range(w.max_steps):
         if old != state:
-            seq = plan(task, state, mode)
+            seq = pick(task, state, mode)
             log.append([len(actions), state, seq])
             if mode == "unsafe":
                 # Negative control: equate a promised visit with a completed goal.
