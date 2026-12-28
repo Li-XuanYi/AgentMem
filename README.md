@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [repeated handoff study](docs/research/repeated/) shows how a six-message
+encoding can force ten messages at the next boundary. Changing the grouping
+keeps all 102 MineSweeperEasy wins with six messages first and at most seven
+thereafter. The [draft](paper/repeated.md) gives a separation for longer
+tasks and tests when two individually safe merges fail together.
+
 The [handoff study](docs/research/obligations/) asks when an agent can
 recover a distinction while finishing its work. On all 120 MineSweeperEasy
 boards, a planner reaches the 102-win upper bound. Three bits preserve
