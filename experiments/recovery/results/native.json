@@ -1,0 +1,312 @@
+{
+  "machines": {
+    "long": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "one": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "frequency": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "sequential": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "random": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "base": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "more": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "nofeedback": {
+      "table_bytes": 2048,
+      "correct": 190652,
+      "mean_return": 0.8253293504901961,
+      "perfect": 2066,
+      "perfect_rate": 0.50439453125
+    },
+    "no_exchange": {
+      "table_bytes": 2048,
+      "correct": 190732,
+      "mean_return": 0.8260952818627451,
+      "perfect": 2074,
+      "perfect_rate": 0.50634765625
+    },
+    "modulo": {
+      "table_bytes": 2048,
+      "correct": 190080,
+      "mean_return": 0.8198529411764706,
+      "perfect": 2066,
+      "perfect_rate": 0.50439453125
+    },
+    "forced": {
+      "table_bytes": 2048,
+      "correct": 170101,
+      "mean_return": 0.6285711550245098,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    },
+    "restart": {
+      "table_bytes": 2048,
+      "correct": 195047,
+      "mean_return": 0.8674077052696079,
+      "perfect": 2197,
+      "perfect_rate": 0.536376953125
+    }
+  },
+  "paired": {
+    "one": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_holm": 1.0
+    },
+    "frequency": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "sequential": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_holm": 1.0
+    },
+    "base": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_holm": 1.0
+    },
+    "more": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "nofeedback": {
+      "mean_delta": 0.04207835477941176,
+      "ci95": [
+        0.039646522671568624,
+        0.044625076593137254
+      ],
+      "wins": 1617,
+      "losses": 352,
+      "ties": 2127,
+      "p": 9.99990000099999e-06,
+      "fixed": 300,
+      "broken": 169,
+      "perfect_delta": 0.031982421875,
+      "perfect_ci95": [
+        0.021484375,
+        0.042236328125
+      ]
+    },
+    "no_exchange": {
+      "mean_delta": 0.041312423406862746,
+      "ci95": [
+        0.03889016544117647,
+        0.04384023628982843
+      ],
+      "wins": 1600,
+      "losses": 374,
+      "ties": 2122,
+      "p": 9.99990000099999e-06,
+      "fixed": 300,
+      "broken": 177,
+      "perfect_delta": 0.030029296875,
+      "perfect_ci95": [
+        0.01953125,
+        0.04052734375
+      ]
+    },
+    "modulo": {
+      "mean_delta": 0.047554764093137254,
+      "ci95": [
+        0.0449407839307598,
+        0.05022594975490196
+      ],
+      "wins": 1666,
+      "losses": 324,
+      "ties": 2106,
+      "p": 9.99990000099999e-06,
+      "fixed": 300,
+      "broken": 169,
+      "perfect_delta": 0.031982421875,
+      "perfect_ci95": [
+        0.021484375,
+        0.042236328125
+      ]
+    },
+    "forced": {
+      "mean_delta": 0.23883655024509803,
+      "ci95": [
+        0.2243508731617647,
+        0.25356182023590684
+      ],
+      "wins": 1522,
+      "losses": 0,
+      "ties": 2574,
+      "p": 9.99990000099999e-06,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "restart": {
+      "mean_delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "p": 1.0,
+      "fixed": 0,
+      "broken": 0,
+      "perfect_delta": 0.0,
+      "perfect_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "direction": "long minus named comparator",
+  "primary": [
+    "base",
+    "one",
+    "random"
+  ],
+  "steps": 51,
+  "first_error": "1-based, 0 for perfect",
+  "bootstrap": 10000,
+  "bootstrap_seed": 1647,
+  "sign_flips": 100000,
+  "sign_flip_seed": 1648,
+  "first_error_mismatches": 0,
+  "bits": 8,
+  "frozen_sha256": "289f527e50c78a9f0a6fb37637fe3e8ca02869fb65e7c827b7aae16bc46395c8",
+  "popgym": "1.0.7",
+  "numpy": "2.4.2",
+  "env": "CountRecallEasy",
+  "episodes_per_machine": 4096,
+  "first_seed": 610000,
+  "last_seed": 614095
+}
