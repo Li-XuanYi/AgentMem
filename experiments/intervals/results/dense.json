@@ -1,0 +1,1 @@
+{"model":"sentence-transformers/all-MiniLM-L6-v2","revision":"1110a243fdf4706b3f48f1d95db1a4f5529b4d41","digest":"550b5798cf3831c3ff7ea472656ad640bb771e023d0d5ef9d3751a26602dfb86","count":5882,"seconds":31.448485099943355,"unique_texts":5882,"encoded_tokens":197372,"texts_at_cap":0,"dimension":384}
