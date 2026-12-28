@@ -1,0 +1,15 @@
+{
+  "dimension": 384,
+  "encoded_tokens": 6580037,
+  "files": {
+    "inputs.json": "dfbb63203cf85c5ab9db807c51506b3329e14fbc3e29b545faa64fa5af845993",
+    "vectors.npy": "75be9155ed35d5e14d2b3838d610aa9b33218080838f4c8771f86ff30d134070",
+    "vocabulary.json": "f4013f503c5770b5c1a029cf7e419c9f3d929d2b3f2873ccb90f7c761bb3862c"
+  },
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "seconds": 831.5454193999758,
+  "source": "c0519be25907005ba873c927c50877471d550873039d96c041554d0075a78ace",
+  "texts_at_cap": 3243,
+  "unique_texts": 93841
+}

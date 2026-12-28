@@ -1,0 +1,63 @@
+{
+  "analysis": "post hoc",
+  "caps": {
+    "16384": {
+      "always": 295,
+      "half": 305,
+      "half_need_multiple": 0,
+      "half_rescuable": 6,
+      "impossible": {
+        "both": 0,
+        "bytes_only": 0,
+        "count_only": 2,
+        "ranking": 21
+      },
+      "reachable": 311,
+      "w3": 304
+    },
+    "4096": {
+      "always": 220,
+      "half": 233,
+      "half_need_multiple": 3,
+      "half_rescuable": 8,
+      "impossible": {
+        "both": 2,
+        "bytes_only": 51,
+        "count_only": 0,
+        "ranking": 40
+      },
+      "reachable": 241,
+      "w3": 232
+    },
+    "8192": {
+      "always": 285,
+      "half": 294,
+      "half_need_multiple": 0,
+      "half_rescuable": 9,
+      "impossible": {
+        "both": 2,
+        "bytes_only": 0,
+        "count_only": 0,
+        "ranking": 29
+      },
+      "reachable": 303,
+      "w3": 294
+    },
+    "unlimited": {
+      "always": 296,
+      "half": 306,
+      "half_need_multiple": 0,
+      "half_rescuable": 6,
+      "impossible": {
+        "both": 0,
+        "bytes_only": 0,
+        "count_only": 2,
+        "ranking": 20
+      },
+      "reachable": 312,
+      "w3": 305
+    }
+  },
+  "k": 5,
+  "n": 334
+}

@@ -1,0 +1,27 @@
+{
+  "all_choices_succeed": 296,
+  "min_edits": {
+    "half": {
+      "0": 306,
+      "1": 6,
+      "impossible": 22
+    },
+    "w3": {
+      "0": 305,
+      "1": 7,
+      "impossible": 22
+    }
+  },
+  "n": 334,
+  "repairs_by_side": {
+    "half": {
+      "either": 2,
+      "promote": 4
+    },
+    "w3": {
+      "either": 3,
+      "promote": 4
+    }
+  },
+  "replayed": 2672
+}

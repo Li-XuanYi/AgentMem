@@ -1,0 +1,134 @@
+{
+  "analysis": "post hoc oracle",
+  "caps": {
+    "16384": {
+      "full": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 305,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 301
+      },
+      "marked": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 306,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 304
+      },
+      "span": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 306,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 304
+      }
+    },
+    "4096": {
+      "full": {
+        "fits_both": 281,
+        "fits_bytes": 281,
+        "full_exceeds_bytes": 53,
+        "half": 233,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 238
+      },
+      "marked": {
+        "fits_both": 331,
+        "fits_bytes": 333,
+        "full_exceeds_bytes": 53,
+        "half": 286,
+        "long_now_fits_both": 50,
+        "long_now_half": 36,
+        "long_now_no_local": 36,
+        "no_local": 290
+      },
+      "span": {
+        "fits_both": 330,
+        "fits_bytes": 332,
+        "full_exceeds_bytes": 53,
+        "half": 285,
+        "long_now_fits_both": 49,
+        "long_now_half": 35,
+        "long_now_no_local": 34,
+        "no_local": 288
+      }
+    },
+    "8192": {
+      "full": {
+        "fits_both": 332,
+        "fits_bytes": 332,
+        "full_exceeds_bytes": 2,
+        "half": 294,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 293
+      },
+      "marked": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 2,
+        "half": 303,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 298
+      },
+      "span": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 2,
+        "half": 303,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 298
+      }
+    },
+    "unlimited": {
+      "full": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 306,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 306
+      },
+      "marked": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 306,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 306
+      },
+      "span": {
+        "fits_both": 332,
+        "fits_bytes": 334,
+        "full_exceeds_bytes": 0,
+        "half": 306,
+        "long_now_fits_both": 0,
+        "long_now_half": 0,
+        "long_now_no_local": 0,
+        "no_local": 306
+      }
+    }
+  },
+  "n": 334
+}

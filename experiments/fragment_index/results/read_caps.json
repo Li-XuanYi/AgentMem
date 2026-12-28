@@ -1,0 +1,1294 @@
+{
+  "analysis": "post hoc",
+  "caps": {
+    "16384": {
+      "methods": {
+        "bloom": {
+          "all": 0.7604790419161677,
+          "correct": 254,
+          "mean_bytes": 9424.032934131737,
+          "mean_sessions": 4.6017964071856285,
+          "n": 334,
+          "total_sessions": 1537
+        },
+        "bm25": {
+          "all": 0.7395209580838323,
+          "correct": 247,
+          "mean_bytes": 7388.889221556886,
+          "mean_sessions": 4.949101796407185,
+          "n": 334,
+          "total_sessions": 1653
+        },
+        "cluster": {
+          "all": 0.907185628742515,
+          "correct": 303,
+          "mean_bytes": 7721.452095808383,
+          "mean_sessions": 4.925149700598802,
+          "n": 334,
+          "total_sessions": 1645
+        },
+        "exact_lexical": {
+          "all": 0.7934131736526946,
+          "correct": 265,
+          "mean_bytes": 9135.200598802396,
+          "mean_sessions": 4.688622754491018,
+          "n": 334,
+          "total_sessions": 1566
+        },
+        "farthest": {
+          "all": 0.9011976047904192,
+          "correct": 301,
+          "mean_bytes": 7657.87125748503,
+          "mean_sessions": 4.92814371257485,
+          "n": 334,
+          "total_sessions": 1646
+        },
+        "first_last": {
+          "all": 0.8952095808383234,
+          "correct": 299,
+          "mean_bytes": 7623.895209580838,
+          "mean_sessions": 4.931137724550898,
+          "n": 334,
+          "total_sessions": 1647
+        },
+        "full_max": {
+          "all": 0.8622754491017964,
+          "correct": 288,
+          "mean_bytes": 7885.062874251497,
+          "mean_sessions": 4.940119760479042,
+          "n": 334,
+          "total_sessions": 1650
+        },
+        "full_mix": {
+          "all": 0.9251497005988024,
+          "correct": 309,
+          "mean_bytes": 7799.110778443114,
+          "mean_sessions": 4.919161676646707,
+          "n": 334,
+          "total_sessions": 1643
+        },
+        "half": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 7781.254491017964,
+          "mean_sessions": 4.934131736526946,
+          "n": 334,
+          "total_sessions": 1648
+        },
+        "mean": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 7274.922155688623,
+          "mean_sessions": 4.991017964071856,
+          "n": 334,
+          "total_sessions": 1667
+        },
+        "mean_float": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 7268.413173652694,
+          "mean_sessions": 4.991017964071856,
+          "n": 334,
+          "total_sessions": 1667
+        },
+        "minilm": {
+          "all": 0.8622754491017964,
+          "correct": 288,
+          "mean_bytes": 6906.664670658683,
+          "mean_sessions": 4.997005988023952,
+          "n": 334,
+          "total_sessions": 1669
+        },
+        "no_lexical": {
+          "all": 0.8592814371257484,
+          "correct": 287,
+          "mean_bytes": 7265.2874251497005,
+          "mean_sessions": 4.9880239520958085,
+          "n": 334,
+          "total_sessions": 1666
+        },
+        "no_local": {
+          "all": 0.9011976047904192,
+          "correct": 301,
+          "mean_bytes": 8102.952095808383,
+          "mean_sessions": 4.844311377245509,
+          "n": 334,
+          "total_sessions": 1618
+        },
+        "peak": {
+          "all": 0.8532934131736527,
+          "correct": 285,
+          "mean_bytes": 7290.002994011976,
+          "mean_sessions": 4.994011976047904,
+          "n": 334,
+          "total_sessions": 1668
+        },
+        "rrf": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 8166.4011976047905,
+          "mean_sessions": 4.937125748502994,
+          "n": 334,
+          "total_sessions": 1649
+        },
+        "rrf_original": {
+          "all": 0.8383233532934131,
+          "correct": 280,
+          "mean_bytes": 7579.329341317365,
+          "mean_sessions": 4.967065868263473,
+          "n": 334,
+          "total_sessions": 1659
+        },
+        "w1": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 7722.763473053892,
+          "mean_sessions": 4.925149700598802,
+          "n": 334,
+          "total_sessions": 1645
+        },
+        "w1_cut_only": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 7717.12874251497,
+          "mean_sessions": 4.931137724550898,
+          "n": 334,
+          "total_sessions": 1647
+        },
+        "w1_lexical": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 7763.206586826347,
+          "mean_sessions": 4.934131736526946,
+          "n": 334,
+          "total_sessions": 1648
+        },
+        "w1_matched": {
+          "all": 0.9041916167664671,
+          "correct": 302,
+          "mean_bytes": 7778.0,
+          "mean_sessions": 4.919161676646707,
+          "n": 334,
+          "total_sessions": 1643
+        },
+        "w1_semantic": {
+          "all": 0.9101796407185628,
+          "correct": 304,
+          "mean_bytes": 7768.149700598802,
+          "mean_sessions": 4.925149700598802,
+          "n": 334,
+          "total_sessions": 1645
+        },
+        "w1_shuffle": {
+          "all": 0.9041916167664671,
+          "correct": 302,
+          "mean_bytes": 7730.458083832335,
+          "mean_sessions": 4.922155688622754,
+          "n": 334,
+          "total_sessions": 1644
+        },
+        "w1_uniform": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 7723.068862275449,
+          "mean_sessions": 4.922155688622754,
+          "n": 334,
+          "total_sessions": 1644
+        },
+        "w1_weight_only": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 7742.4101796407185,
+          "mean_sessions": 4.92814371257485,
+          "n": 334,
+          "total_sessions": 1646
+        },
+        "w3": {
+          "all": 0.9101796407185628,
+          "correct": 304,
+          "mean_bytes": 7751.4101796407185,
+          "mean_sessions": 4.934131736526946,
+          "n": 334,
+          "total_sessions": 1648
+        },
+        "w3_count": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 7742.068862275449,
+          "mean_sessions": 4.92814371257485,
+          "n": 334,
+          "total_sessions": 1646
+        },
+        "w3_fixed": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 7747.326347305389,
+          "mean_sessions": 4.925149700598802,
+          "n": 334,
+          "total_sessions": 1645
+        },
+        "w3_once": {
+          "all": 0.9011976047904192,
+          "correct": 301,
+          "mean_bytes": 7725.95508982036,
+          "mean_sessions": 4.92814371257485,
+          "n": 334,
+          "total_sessions": 1646
+        },
+        "w3_positive": {
+          "all": 0.9041916167664671,
+          "correct": 302,
+          "mean_bytes": 7718.5329341317365,
+          "mean_sessions": 4.925149700598802,
+          "n": 334,
+          "total_sessions": 1645
+        },
+        "w3_relevance": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 7758.050898203593,
+          "mean_sessions": 4.92814371257485,
+          "n": 334,
+          "total_sessions": 1646
+        },
+        "w3_shuffle": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 7804.733532934131,
+          "mean_sessions": 4.934131736526946,
+          "n": 334,
+          "total_sessions": 1648
+        }
+      },
+      "vs_minilm": {
+        "w1": {
+          "change_vs_unlimited": -1,
+          "delta": 0.05389221556886228,
+          "gain": 24,
+          "loss": 6,
+          "n": 334,
+          "net": 18
+        },
+        "w3": {
+          "change_vs_unlimited": -1,
+          "delta": 0.04790419161676647,
+          "gain": 20,
+          "loss": 4,
+          "n": 334,
+          "net": 16
+        }
+      }
+    },
+    "4096": {
+      "methods": {
+        "bloom": {
+          "all": 0.5778443113772455,
+          "correct": 193,
+          "mean_bytes": 2815.416167664671,
+          "mean_sessions": 1.874251497005988,
+          "n": 334,
+          "total_sessions": 626
+        },
+        "bm25": {
+          "all": 0.5598802395209581,
+          "correct": 187,
+          "mean_bytes": 3204.3922155688624,
+          "mean_sessions": 2.404191616766467,
+          "n": 334,
+          "total_sessions": 803
+        },
+        "cluster": {
+          "all": 0.6916167664670658,
+          "correct": 231,
+          "mean_bytes": 3182.27245508982,
+          "mean_sessions": 2.287425149700599,
+          "n": 334,
+          "total_sessions": 764
+        },
+        "exact_lexical": {
+          "all": 0.6167664670658682,
+          "correct": 206,
+          "mean_bytes": 2888.2335329341317,
+          "mean_sessions": 1.9580838323353293,
+          "n": 334,
+          "total_sessions": 654
+        },
+        "farthest": {
+          "all": 0.6856287425149701,
+          "correct": 229,
+          "mean_bytes": 3178.053892215569,
+          "mean_sessions": 2.2994011976047903,
+          "n": 334,
+          "total_sessions": 768
+        },
+        "first_last": {
+          "all": 0.6946107784431138,
+          "correct": 232,
+          "mean_bytes": 3216.6437125748503,
+          "mean_sessions": 2.338323353293413,
+          "n": 334,
+          "total_sessions": 781
+        },
+        "full_max": {
+          "all": 0.6437125748502994,
+          "correct": 215,
+          "mean_bytes": 3183.9730538922154,
+          "mean_sessions": 2.2604790419161676,
+          "n": 334,
+          "total_sessions": 755
+        },
+        "full_mix": {
+          "all": 0.7065868263473054,
+          "correct": 236,
+          "mean_bytes": 3186.880239520958,
+          "mean_sessions": 2.284431137724551,
+          "n": 334,
+          "total_sessions": 763
+        },
+        "half": {
+          "all": 0.6976047904191617,
+          "correct": 233,
+          "mean_bytes": 3192.0988023952095,
+          "mean_sessions": 2.2904191616766467,
+          "n": 334,
+          "total_sessions": 765
+        },
+        "mean": {
+          "all": 0.6107784431137725,
+          "correct": 204,
+          "mean_bytes": 3227.925149700599,
+          "mean_sessions": 2.461077844311377,
+          "n": 334,
+          "total_sessions": 822
+        },
+        "mean_float": {
+          "all": 0.6107784431137725,
+          "correct": 204,
+          "mean_bytes": 3229.4700598802397,
+          "mean_sessions": 2.464071856287425,
+          "n": 334,
+          "total_sessions": 823
+        },
+        "minilm": {
+          "all": 0.6227544910179641,
+          "correct": 208,
+          "mean_bytes": 3200.676646706587,
+          "mean_sessions": 2.5269461077844313,
+          "n": 334,
+          "total_sessions": 844
+        },
+        "no_lexical": {
+          "all": 0.625748502994012,
+          "correct": 209,
+          "mean_bytes": 3234.4850299401196,
+          "mean_sessions": 2.4221556886227544,
+          "n": 334,
+          "total_sessions": 809
+        },
+        "no_local": {
+          "all": 0.7125748502994012,
+          "correct": 238,
+          "mean_bytes": 3141.9041916167666,
+          "mean_sessions": 2.2065868263473054,
+          "n": 334,
+          "total_sessions": 737
+        },
+        "peak": {
+          "all": 0.6047904191616766,
+          "correct": 202,
+          "mean_bytes": 3241.8832335329344,
+          "mean_sessions": 2.4161676646706587,
+          "n": 334,
+          "total_sessions": 807
+        },
+        "rrf": {
+          "all": 0.7095808383233533,
+          "correct": 237,
+          "mean_bytes": 3124.943113772455,
+          "mean_sessions": 2.1766467065868262,
+          "n": 334,
+          "total_sessions": 727
+        },
+        "rrf_original": {
+          "all": 0.6736526946107785,
+          "correct": 225,
+          "mean_bytes": 3207.7994011976048,
+          "mean_sessions": 2.3622754491017965,
+          "n": 334,
+          "total_sessions": 789
+        },
+        "w1": {
+          "all": 0.6976047904191617,
+          "correct": 233,
+          "mean_bytes": 3193.4221556886228,
+          "mean_sessions": 2.305389221556886,
+          "n": 334,
+          "total_sessions": 770
+        },
+        "w1_cut_only": {
+          "all": 0.7035928143712575,
+          "correct": 235,
+          "mean_bytes": 3198.104790419162,
+          "mean_sessions": 2.2964071856287425,
+          "n": 334,
+          "total_sessions": 767
+        },
+        "w1_lexical": {
+          "all": 0.6946107784431138,
+          "correct": 232,
+          "mean_bytes": 3182.083832335329,
+          "mean_sessions": 2.302395209580838,
+          "n": 334,
+          "total_sessions": 769
+        },
+        "w1_matched": {
+          "all": 0.7005988023952096,
+          "correct": 234,
+          "mean_bytes": 3198.4550898203593,
+          "mean_sessions": 2.308383233532934,
+          "n": 334,
+          "total_sessions": 771
+        },
+        "w1_semantic": {
+          "all": 0.6946107784431138,
+          "correct": 232,
+          "mean_bytes": 3196.140718562874,
+          "mean_sessions": 2.308383233532934,
+          "n": 334,
+          "total_sessions": 771
+        },
+        "w1_shuffle": {
+          "all": 0.6946107784431138,
+          "correct": 232,
+          "mean_bytes": 3194.017964071856,
+          "mean_sessions": 2.2964071856287425,
+          "n": 334,
+          "total_sessions": 767
+        },
+        "w1_uniform": {
+          "all": 0.6976047904191617,
+          "correct": 233,
+          "mean_bytes": 3179.6437125748503,
+          "mean_sessions": 2.284431137724551,
+          "n": 334,
+          "total_sessions": 763
+        },
+        "w1_weight_only": {
+          "all": 0.6976047904191617,
+          "correct": 233,
+          "mean_bytes": 3195.0329341317365,
+          "mean_sessions": 2.2964071856287425,
+          "n": 334,
+          "total_sessions": 767
+        },
+        "w3": {
+          "all": 0.6946107784431138,
+          "correct": 232,
+          "mean_bytes": 3195.0329341317365,
+          "mean_sessions": 2.2904191616766467,
+          "n": 334,
+          "total_sessions": 765
+        },
+        "w3_count": {
+          "all": 0.7035928143712575,
+          "correct": 235,
+          "mean_bytes": 3185.437125748503,
+          "mean_sessions": 2.287425149700599,
+          "n": 334,
+          "total_sessions": 764
+        },
+        "w3_fixed": {
+          "all": 0.6916167664670658,
+          "correct": 231,
+          "mean_bytes": 3215.4101796407185,
+          "mean_sessions": 2.311377245508982,
+          "n": 334,
+          "total_sessions": 772
+        },
+        "w3_once": {
+          "all": 0.688622754491018,
+          "correct": 230,
+          "mean_bytes": 3179.2694610778444,
+          "mean_sessions": 2.287425149700599,
+          "n": 334,
+          "total_sessions": 764
+        },
+        "w3_positive": {
+          "all": 0.6976047904191617,
+          "correct": 233,
+          "mean_bytes": 3202.3532934131736,
+          "mean_sessions": 2.2904191616766467,
+          "n": 334,
+          "total_sessions": 765
+        },
+        "w3_relevance": {
+          "all": 0.7005988023952096,
+          "correct": 234,
+          "mean_bytes": 3204.22754491018,
+          "mean_sessions": 2.2994011976047903,
+          "n": 334,
+          "total_sessions": 768
+        },
+        "w3_shuffle": {
+          "all": 0.6916167664670658,
+          "correct": 231,
+          "mean_bytes": 3188.817365269461,
+          "mean_sessions": 2.2934131736526946,
+          "n": 334,
+          "total_sessions": 766
+        }
+      },
+      "vs_minilm": {
+        "w1": {
+          "change_vs_unlimited": 6,
+          "delta": 0.0748502994011976,
+          "gain": 29,
+          "loss": 4,
+          "n": 334,
+          "net": 25
+        },
+        "w3": {
+          "change_vs_unlimited": 7,
+          "delta": 0.0718562874251497,
+          "gain": 28,
+          "loss": 4,
+          "n": 334,
+          "net": 24
+        }
+      }
+    },
+    "8192": {
+      "methods": {
+        "bloom": {
+          "all": 0.7215568862275449,
+          "correct": 241,
+          "mean_bytes": 5916.970059880239,
+          "mean_sessions": 3.6377245508982035,
+          "n": 334,
+          "total_sessions": 1215
+        },
+        "bm25": {
+          "all": 0.7245508982035929,
+          "correct": 242,
+          "mean_bytes": 6470.682634730539,
+          "mean_sessions": 4.607784431137724,
+          "n": 334,
+          "total_sessions": 1539
+        },
+        "cluster": {
+          "all": 0.8712574850299402,
+          "correct": 291,
+          "mean_bytes": 6537.547904191617,
+          "mean_sessions": 4.467065868263473,
+          "n": 334,
+          "total_sessions": 1492
+        },
+        "exact_lexical": {
+          "all": 0.7514970059880239,
+          "correct": 251,
+          "mean_bytes": 6101.895209580838,
+          "mean_sessions": 3.8263473053892216,
+          "n": 334,
+          "total_sessions": 1278
+        },
+        "farthest": {
+          "all": 0.874251497005988,
+          "correct": 292,
+          "mean_bytes": 6527.24251497006,
+          "mean_sessions": 4.5,
+          "n": 334,
+          "total_sessions": 1503
+        },
+        "first_last": {
+          "all": 0.874251497005988,
+          "correct": 292,
+          "mean_bytes": 6446.736526946108,
+          "mean_sessions": 4.485029940119761,
+          "n": 334,
+          "total_sessions": 1498
+        },
+        "full_max": {
+          "all": 0.8383233532934131,
+          "correct": 280,
+          "mean_bytes": 6592.407185628743,
+          "mean_sessions": 4.449101796407185,
+          "n": 334,
+          "total_sessions": 1486
+        },
+        "full_mix": {
+          "all": 0.8952095808383234,
+          "correct": 299,
+          "mean_bytes": 6506.2215568862275,
+          "mean_sessions": 4.413173652694611,
+          "n": 334,
+          "total_sessions": 1474
+        },
+        "half": {
+          "all": 0.8802395209580839,
+          "correct": 294,
+          "mean_bytes": 6541.574850299401,
+          "mean_sessions": 4.452095808383233,
+          "n": 334,
+          "total_sessions": 1487
+        },
+        "mean": {
+          "all": 0.8353293413173652,
+          "correct": 279,
+          "mean_bytes": 6415.859281437126,
+          "mean_sessions": 4.6467065868263475,
+          "n": 334,
+          "total_sessions": 1552
+        },
+        "mean_float": {
+          "all": 0.8353293413173652,
+          "correct": 279,
+          "mean_bytes": 6415.736526946108,
+          "mean_sessions": 4.649700598802395,
+          "n": 334,
+          "total_sessions": 1553
+        },
+        "minilm": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 6188.592814371257,
+          "mean_sessions": 4.712574850299402,
+          "n": 334,
+          "total_sessions": 1574
+        },
+        "no_lexical": {
+          "all": 0.8502994011976048,
+          "correct": 284,
+          "mean_bytes": 6474.37125748503,
+          "mean_sessions": 4.6437125748503,
+          "n": 334,
+          "total_sessions": 1551
+        },
+        "no_local": {
+          "all": 0.8772455089820359,
+          "correct": 293,
+          "mean_bytes": 6518.75748502994,
+          "mean_sessions": 4.299401197604791,
+          "n": 334,
+          "total_sessions": 1436
+        },
+        "peak": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 6516.2784431137725,
+          "mean_sessions": 4.661676646706587,
+          "n": 334,
+          "total_sessions": 1557
+        },
+        "rrf": {
+          "all": 0.8682634730538922,
+          "correct": 290,
+          "mean_bytes": 6777.34131736527,
+          "mean_sessions": 4.42814371257485,
+          "n": 334,
+          "total_sessions": 1479
+        },
+        "rrf_original": {
+          "all": 0.8293413173652695,
+          "correct": 277,
+          "mean_bytes": 6634.4011976047905,
+          "mean_sessions": 4.598802395209581,
+          "n": 334,
+          "total_sessions": 1536
+        },
+        "w1": {
+          "all": 0.8922155688622755,
+          "correct": 298,
+          "mean_bytes": 6512.748502994012,
+          "mean_sessions": 4.461077844311378,
+          "n": 334,
+          "total_sessions": 1490
+        },
+        "w1_cut_only": {
+          "all": 0.8952095808383234,
+          "correct": 299,
+          "mean_bytes": 6528.2784431137725,
+          "mean_sessions": 4.4640718562874255,
+          "n": 334,
+          "total_sessions": 1491
+        },
+        "w1_lexical": {
+          "all": 0.8892215568862275,
+          "correct": 297,
+          "mean_bytes": 6510.002994011976,
+          "mean_sessions": 4.455089820359281,
+          "n": 334,
+          "total_sessions": 1488
+        },
+        "w1_matched": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 6497.383233532934,
+          "mean_sessions": 4.4431137724550895,
+          "n": 334,
+          "total_sessions": 1484
+        },
+        "w1_semantic": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 6501.637724550898,
+          "mean_sessions": 4.455089820359281,
+          "n": 334,
+          "total_sessions": 1488
+        },
+        "w1_shuffle": {
+          "all": 0.8802395209580839,
+          "correct": 294,
+          "mean_bytes": 6520.122754491018,
+          "mean_sessions": 4.467065868263473,
+          "n": 334,
+          "total_sessions": 1492
+        },
+        "w1_uniform": {
+          "all": 0.8892215568862275,
+          "correct": 297,
+          "mean_bytes": 6518.814371257485,
+          "mean_sessions": 4.458083832335329,
+          "n": 334,
+          "total_sessions": 1489
+        },
+        "w1_weight_only": {
+          "all": 0.8922155688622755,
+          "correct": 298,
+          "mean_bytes": 6526.197604790419,
+          "mean_sessions": 4.473053892215569,
+          "n": 334,
+          "total_sessions": 1494
+        },
+        "w3": {
+          "all": 0.8802395209580839,
+          "correct": 294,
+          "mean_bytes": 6567.853293413174,
+          "mean_sessions": 4.470059880239521,
+          "n": 334,
+          "total_sessions": 1493
+        },
+        "w3_count": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 6554.574850299401,
+          "mean_sessions": 4.4640718562874255,
+          "n": 334,
+          "total_sessions": 1491
+        },
+        "w3_fixed": {
+          "all": 0.8892215568862275,
+          "correct": 297,
+          "mean_bytes": 6523.020958083833,
+          "mean_sessions": 4.455089820359281,
+          "n": 334,
+          "total_sessions": 1488
+        },
+        "w3_once": {
+          "all": 0.8772455089820359,
+          "correct": 293,
+          "mean_bytes": 6520.209580838324,
+          "mean_sessions": 4.455089820359281,
+          "n": 334,
+          "total_sessions": 1488
+        },
+        "w3_positive": {
+          "all": 0.874251497005988,
+          "correct": 292,
+          "mean_bytes": 6550.775449101797,
+          "mean_sessions": 4.461077844311378,
+          "n": 334,
+          "total_sessions": 1490
+        },
+        "w3_relevance": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 6550.880239520958,
+          "mean_sessions": 4.458083832335329,
+          "n": 334,
+          "total_sessions": 1489
+        },
+        "w3_shuffle": {
+          "all": 0.8862275449101796,
+          "correct": 296,
+          "mean_bytes": 6518.790419161676,
+          "mean_sessions": 4.4640718562874255,
+          "n": 334,
+          "total_sessions": 1491
+        }
+      },
+      "vs_minilm": {
+        "w1": {
+          "change_vs_unlimited": -4,
+          "delta": 0.04491017964071856,
+          "gain": 25,
+          "loss": 10,
+          "n": 334,
+          "net": 15
+        },
+        "w3": {
+          "change_vs_unlimited": -6,
+          "delta": 0.03293413173652695,
+          "gain": 19,
+          "loss": 8,
+          "n": 334,
+          "net": 11
+        }
+      }
+    },
+    "unlimited": {
+      "methods": {
+        "bloom": {
+          "all": 0.7844311377245509,
+          "correct": 262,
+          "mean_bytes": 11536.93113772455,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "bm25": {
+          "all": 0.7395209580838323,
+          "correct": 247,
+          "mean_bytes": 7851.266467065869,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "cluster": {
+          "all": 0.9101796407185628,
+          "correct": 304,
+          "mean_bytes": 8261.913173652694,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "exact_lexical": {
+          "all": 0.8053892215568862,
+          "correct": 269,
+          "mean_bytes": 10881.961077844311,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "farthest": {
+          "all": 0.9011976047904192,
+          "correct": 301,
+          "mean_bytes": 8364.188622754491,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "first_last": {
+          "all": 0.8982035928143712,
+          "correct": 300,
+          "mean_bytes": 8138.365269461078,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "full_max": {
+          "all": 0.8622754491017964,
+          "correct": 288,
+          "mean_bytes": 8266.571856287424,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "full_mix": {
+          "all": 0.9311377245508982,
+          "correct": 311,
+          "mean_bytes": 8575.763473053892,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "half": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 8278.502994011977,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "mean": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 7327.580838323353,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "mean_float": {
+          "all": 0.8473053892215568,
+          "correct": 283,
+          "mean_bytes": 7321.071856287425,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "minilm": {
+          "all": 0.8622754491017964,
+          "correct": 288,
+          "mean_bytes": 6912.649700598802,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "no_lexical": {
+          "all": 0.8592814371257484,
+          "correct": 287,
+          "mean_bytes": 7354.323353293413,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "no_local": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 9177.251497005987,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "peak": {
+          "all": 0.8532934131736527,
+          "correct": 285,
+          "mean_bytes": 7337.826347305389,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "rrf": {
+          "all": 0.8832335329341318,
+          "correct": 295,
+          "mean_bytes": 8604.850299401198,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "rrf_original": {
+          "all": 0.8383233532934131,
+          "correct": 280,
+          "mean_bytes": 7804.75748502994,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 8367.383233532933,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_cut_only": {
+          "all": 0.9221556886227545,
+          "correct": 308,
+          "mean_bytes": 8213.87125748503,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_lexical": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 8264.904191616766,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_matched": {
+          "all": 0.9101796407185628,
+          "correct": 304,
+          "mean_bytes": 8464.829341317365,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_semantic": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 8398.323353293414,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_shuffle": {
+          "all": 0.9101796407185628,
+          "correct": 304,
+          "mean_bytes": 8299.464071856288,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_uniform": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 8311.748502994013,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w1_weight_only": {
+          "all": 0.9221556886227545,
+          "correct": 308,
+          "mean_bytes": 8380.065868263473,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3": {
+          "all": 0.9131736526946108,
+          "correct": 305,
+          "mean_bytes": 8248.65868263473,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_count": {
+          "all": 0.9161676646706587,
+          "correct": 306,
+          "mean_bytes": 8367.419161676647,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_fixed": {
+          "all": 0.9221556886227545,
+          "correct": 308,
+          "mean_bytes": 8294.092814371257,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_once": {
+          "all": 0.9041916167664671,
+          "correct": 302,
+          "mean_bytes": 8259.967065868263,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_positive": {
+          "all": 0.907185628742515,
+          "correct": 303,
+          "mean_bytes": 8378.62874251497,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_relevance": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 8291.35628742515,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        },
+        "w3_shuffle": {
+          "all": 0.9191616766467066,
+          "correct": 307,
+          "mean_bytes": 8150.988023952096,
+          "mean_sessions": 5.0,
+          "n": 334,
+          "total_sessions": 1670
+        }
+      },
+      "vs_minilm": {
+        "w1": {
+          "change_vs_unlimited": 0,
+          "delta": 0.05688622754491018,
+          "gain": 24,
+          "loss": 5,
+          "n": 334,
+          "net": 19
+        },
+        "w3": {
+          "change_vs_unlimited": 0,
+          "delta": 0.05089820359281437,
+          "gain": 20,
+          "loss": 3,
+          "n": 334,
+          "net": 17
+        }
+      }
+    }
+  },
+  "n": 334,
+  "required_bytes": {
+    "bloom": {
+      "finite": 262,
+      "infinite": 72,
+      "median_finite_bytes": 3011.5
+    },
+    "bm25": {
+      "finite": 247,
+      "infinite": 87,
+      "median_finite_bytes": 3000
+    },
+    "cluster": {
+      "finite": 304,
+      "infinite": 30,
+      "median_finite_bytes": 2952.0
+    },
+    "exact_lexical": {
+      "finite": 269,
+      "infinite": 65,
+      "median_finite_bytes": 2964
+    },
+    "farthest": {
+      "finite": 301,
+      "infinite": 33,
+      "median_finite_bytes": 2977
+    },
+    "first_last": {
+      "finite": 300,
+      "infinite": 34,
+      "median_finite_bytes": 2959.0
+    },
+    "full_max": {
+      "finite": 288,
+      "infinite": 46,
+      "median_finite_bytes": 3024.0
+    },
+    "full_mix": {
+      "finite": 311,
+      "infinite": 23,
+      "median_finite_bytes": 3023
+    },
+    "half": {
+      "finite": 306,
+      "infinite": 28,
+      "median_finite_bytes": 2987.0
+    },
+    "mean": {
+      "finite": 283,
+      "infinite": 51,
+      "median_finite_bytes": 3043
+    },
+    "mean_float": {
+      "finite": 283,
+      "infinite": 51,
+      "median_finite_bytes": 3043
+    },
+    "minilm": {
+      "finite": 288,
+      "infinite": 46,
+      "median_finite_bytes": 3058.0
+    },
+    "no_lexical": {
+      "finite": 287,
+      "infinite": 47,
+      "median_finite_bytes": 3060
+    },
+    "no_local": {
+      "finite": 306,
+      "infinite": 28,
+      "median_finite_bytes": 2931.5
+    },
+    "peak": {
+      "finite": 285,
+      "infinite": 49,
+      "median_finite_bytes": 3066
+    },
+    "rrf": {
+      "finite": 295,
+      "infinite": 39,
+      "median_finite_bytes": 2899
+    },
+    "rrf_original": {
+      "finite": 280,
+      "infinite": 54,
+      "median_finite_bytes": 2876.5
+    },
+    "w1": {
+      "finite": 307,
+      "infinite": 27,
+      "median_finite_bytes": 2997
+    },
+    "w1_cut_only": {
+      "finite": 308,
+      "infinite": 26,
+      "median_finite_bytes": 2987.0
+    },
+    "w1_lexical": {
+      "finite": 306,
+      "infinite": 28,
+      "median_finite_bytes": 2965.5
+    },
+    "w1_matched": {
+      "finite": 304,
+      "infinite": 30,
+      "median_finite_bytes": 2998.5
+    },
+    "w1_semantic": {
+      "finite": 305,
+      "infinite": 29,
+      "median_finite_bytes": 2997
+    },
+    "w1_shuffle": {
+      "finite": 304,
+      "infinite": 30,
+      "median_finite_bytes": 2987.0
+    },
+    "w1_uniform": {
+      "finite": 306,
+      "infinite": 28,
+      "median_finite_bytes": 2998.5
+    },
+    "w1_weight_only": {
+      "finite": 308,
+      "infinite": 26,
+      "median_finite_bytes": 3005.0
+    },
+    "w3": {
+      "finite": 305,
+      "infinite": 29,
+      "median_finite_bytes": 2997
+    },
+    "w3_count": {
+      "finite": 306,
+      "infinite": 28,
+      "median_finite_bytes": 2987.0
+    },
+    "w3_fixed": {
+      "finite": 308,
+      "infinite": 26,
+      "median_finite_bytes": 3028.0
+    },
+    "w3_once": {
+      "finite": 302,
+      "infinite": 32,
+      "median_finite_bytes": 2965.5
+    },
+    "w3_positive": {
+      "finite": 303,
+      "infinite": 31,
+      "median_finite_bytes": 2954
+    },
+    "w3_relevance": {
+      "finite": 307,
+      "infinite": 27,
+      "median_finite_bytes": 2977
+    },
+    "w3_shuffle": {
+      "finite": 307,
+      "infinite": 27,
+      "median_finite_bytes": 3023
+    }
+  },
+  "shared_hits_vs_minilm": {
+    "w1": {
+      "equal": 214,
+      "fewer": 51,
+      "more": 18,
+      "n": 283
+    },
+    "w3": {
+      "equal": 216,
+      "fewer": 50,
+      "more": 19,
+      "n": 285
+    }
+  }
+}

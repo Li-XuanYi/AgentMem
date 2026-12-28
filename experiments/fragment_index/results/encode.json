@@ -1,0 +1,21 @@
+{
+  "batch_size": 96,
+  "dimension": 384,
+  "elapsed": 1445.6570161000127,
+  "encoded_tokens": 11245091,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "texts": "3553d277be64946c43fc4871ff926fe088a3e7831a6a7940b36dc5ce9a7240c7",
+  "texts_at_cap": 307,
+  "torch": "2.10.0+cpu",
+  "train": {
+    "adversarial": 446,
+    "eligible": 1527,
+    "empty": 4,
+    "sessions": 272,
+    "unmapped": 9
+  },
+  "transformers": "4.42.4",
+  "unique_texts": 261916,
+  "vectors": "7d5a85f41ed99001316340ed80a910bd36005d27d2b8781379093d247bb2c4cb"
+}
