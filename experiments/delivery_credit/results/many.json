@@ -1,0 +1,321 @@
+{
+  "b": 2,
+  "groups": {
+    "all": {
+      "cells": 2792,
+      "delete": {"calls": 2850, "exact": 812, "fn": 20, "fp": 39, "max_calls": 16, "reads": 15328, "search_seconds": 0.009156899999999999, "seconds": 0.011660700000000008},
+      "direct": {"calls": 2792, "exact": 840, "fn": 0, "fp": 0, "max_calls": 10, "reads": 13556, "search_seconds": 0.0041607000000000085, "seconds": 0.0044052000000000145},
+      "drop_failed": {"calls": 3691, "exact": 815, "fn": 11, "fp": 42, "max_calls": 21, "reads": 19486, "search_seconds": 0.028811699999999867, "seconds": 0.031200500000000252},
+      "h1": {"calls": 2567, "exact": 815, "fn": 11, "fp": 42, "max_calls": 15, "reads": 13743, "search_seconds": 0.021156699999999976, "seconds": 0.02379430000000004},
+      "h2": {"calls": 2625, "exact": 815, "fn": 11, "fp": 42, "max_calls": 18, "reads": 14178, "search_seconds": 0.0284695, "seconds": 0.032067199999999955},
+      "n": 840,
+      "shift": {"calls": 3556, "exact": 792, "fn": 47, "fp": 46, "max_calls": 21, "reads": 19044, "search_seconds": 0.030860099999999963, "seconds": 0.033499600000000095}
+    },
+    "all/long": {
+      "cells": 2261,
+      "delete": {"calls": 2319, "exact": 281, "fn": 20, "fp": 39, "max_calls": 16, "reads": 13077, "search_seconds": 0.008162500000000001, "seconds": 0.010523000000000008},
+      "direct": {"calls": 2261, "exact": 309, "fn": 0, "fp": 0, "max_calls": 10, "reads": 11305, "search_seconds": 0.003213000000000001, "seconds": 0.003318100000000001},
+      "drop_failed": {"calls": 3160, "exact": 284, "fn": 11, "fp": 42, "max_calls": 21, "reads": 17235, "search_seconds": 0.027802, "seconds": 0.030048200000000018},
+      "h1": {"calls": 2036, "exact": 284, "fn": 11, "fp": 42, "max_calls": 15, "reads": 11492, "search_seconds": 0.020025799999999986, "seconds": 0.0224615},
+      "h2": {"calls": 2094, "exact": 284, "fn": 11, "fp": 42, "max_calls": 18, "reads": 11927, "search_seconds": 0.026813699999999996, "seconds": 0.030219099999999992},
+      "n": 309,
+      "shift": {"calls": 3025, "exact": 261, "fn": 47, "fp": 46, "max_calls": 21, "reads": 16793, "search_seconds": 0.029756199999999997, "seconds": 0.03223050000000001}
+    },
+    "all/variable": {
+      "cells": 1110,
+      "delete": {"calls": 1014, "exact": 91, "fn": 20, "fp": 39, "max_calls": 16, "reads": 5958, "search_seconds": 0.003317099999999999, "seconds": 0.0043963000000000006},
+      "direct": {"calls": 1110, "exact": 119, "fn": 0, "fp": 0, "max_calls": 10, "reads": 5550, "search_seconds": 0.0014649, "seconds": 0.0015055},
+      "drop_failed": {"calls": 938, "exact": 94, "fn": 11, "fp": 42, "max_calls": 18, "reads": 5678, "search_seconds": 0.008558999999999999, "seconds": 0.009708699999999999},
+      "h1": {"calls": 871, "exact": 94, "fn": 11, "fp": 42, "max_calls": 15, "reads": 5189, "search_seconds": 0.008776999999999997, "seconds": 0.009917599999999999},
+      "h2": {"calls": 928, "exact": 94, "fn": 11, "fp": 42, "max_calls": 18, "reads": 5618, "search_seconds": 0.012355500000000004, "seconds": 0.0139989},
+      "n": 119,
+      "shift": {"calls": 1636, "exact": 72, "fn": 46, "fp": 46, "max_calls": 21, "reads": 9180, "search_seconds": 0.015499700000000003, "seconds": 0.016866100000000005}
+    },
+    "babi": {
+      "cells": 1906,
+      "delete": {"calls": 1483, "exact": 172, "fn": 20, "fp": 39, "max_calls": 16, "reads": 8765, "search_seconds": 0.004984800000000002, "seconds": 0.006897300000000001},
+      "direct": {"calls": 1906, "exact": 200, "fn": 0, "fp": 0, "max_calls": 10, "reads": 9523, "search_seconds": 0.0025707000000000004, "seconds": 0.0026390999999999993},
+      "drop_failed": {"calls": 1485, "exact": 175, "fn": 11, "fp": 42, "max_calls": 21, "reads": 8765, "search_seconds": 0.014386000000000008, "seconds": 0.016279100000000005},
+      "h1": {"calls": 1214, "exact": 175, "fn": 11, "fp": 42, "max_calls": 15, "reads": 7115, "search_seconds": 0.012549, "seconds": 0.014631699999999992},
+      "h2": {"calls": 1251, "exact": 175, "fn": 11, "fp": 42, "max_calls": 18, "reads": 7409, "search_seconds": 0.017248500000000003, "seconds": 0.020200600000000006},
+      "n": 200,
+      "shift": {"calls": 2164, "exact": 159, "fn": 40, "fp": 46, "max_calls": 21, "reads": 12231, "search_seconds": 0.02179289999999999, "seconds": 0.0239258}
+    },
+    "babi/long": {
+      "cells": 1901,
+      "delete": {"calls": 1478, "exact": 167, "fn": 20, "fp": 39, "max_calls": 16, "reads": 8747, "search_seconds": 0.004973500000000001, "seconds": 0.006884700000000001},
+      "direct": {"calls": 1901, "exact": 195, "fn": 0, "fp": 0, "max_calls": 10, "reads": 9505, "search_seconds": 0.0025529000000000003, "seconds": 0.002619799999999999},
+      "drop_failed": {"calls": 1480, "exact": 170, "fn": 11, "fp": 42, "max_calls": 21, "reads": 8747, "search_seconds": 0.014372200000000007, "seconds": 0.016263800000000005},
+      "h1": {"calls": 1209, "exact": 170, "fn": 11, "fp": 42, "max_calls": 15, "reads": 7097, "search_seconds": 0.0125346, "seconds": 0.014615399999999992},
+      "h2": {"calls": 1246, "exact": 170, "fn": 11, "fp": 42, "max_calls": 18, "reads": 7391, "search_seconds": 0.017217700000000002, "seconds": 0.020167300000000006},
+      "n": 195,
+      "shift": {"calls": 2159, "exact": 154, "fn": 40, "fp": 46, "max_calls": 21, "reads": 12213, "search_seconds": 0.021669899999999992, "seconds": 0.0238009}
+    },
+    "babi/variable": {
+      "cells": 1062,
+      "delete": {"calls": 901, "exact": 81, "fn": 20, "fp": 39, "max_calls": 16, "reads": 5372, "search_seconds": 0.0029857999999999994, "seconds": 0.0040135},
+      "direct": {"calls": 1062, "exact": 109, "fn": 0, "fp": 0, "max_calls": 10, "reads": 5310, "search_seconds": 0.0013997999999999999, "seconds": 0.0014372},
+      "drop_failed": {"calls": 818, "exact": 84, "fn": 11, "fp": 42, "max_calls": 18, "reads": 4990, "search_seconds": 0.007647999999999998, "seconds": 0.0087308},
+      "h1": {"calls": 772, "exact": 84, "fn": 11, "fp": 42, "max_calls": 15, "reads": 4642, "search_seconds": 0.0079884, "seconds": 0.009075499999999998},
+      "h2": {"calls": 808, "exact": 84, "fn": 11, "fp": 42, "max_calls": 18, "reads": 4930, "search_seconds": 0.011220400000000002, "seconds": 0.012781099999999998},
+      "n": 109,
+      "shift": {"calls": 1498, "exact": 69, "fn": 39, "fp": 46, "max_calls": 21, "reads": 8448, "search_seconds": 0.014437400000000005, "seconds": 0.015745800000000004}
+    },
+    "catch": {
+      "cells": 886,
+      "delete": {"calls": 1367, "exact": 640, "fn": 0, "fp": 0, "max_calls": 14, "reads": 6563, "search_seconds": 0.004172100000000003, "seconds": 0.004763400000000001},
+      "direct": {"calls": 886, "exact": 640, "fn": 0, "fp": 0, "max_calls": 6, "reads": 4033, "search_seconds": 0.0015899999999999966, "seconds": 0.0017661000000000007},
+      "drop_failed": {"calls": 2206, "exact": 640, "fn": 0, "fp": 0, "max_calls": 15, "reads": 10721, "search_seconds": 0.014425700000000005, "seconds": 0.014921399999999991},
+      "h1": {"calls": 1353, "exact": 640, "fn": 0, "fp": 0, "max_calls": 12, "reads": 6628, "search_seconds": 0.008607699999999992, "seconds": 0.0091626},
+      "h2": {"calls": 1374, "exact": 640, "fn": 0, "fp": 0, "max_calls": 15, "reads": 6769, "search_seconds": 0.011221, "seconds": 0.011866600000000014},
+      "n": 640,
+      "shift": {"calls": 1392, "exact": 633, "fn": 7, "fp": 0, "max_calls": 15, "reads": 6813, "search_seconds": 0.009067199999999997, "seconds": 0.009573800000000004}
+    },
+    "catch/long": {
+      "cells": 360,
+      "delete": {"calls": 841, "exact": 114, "fn": 0, "fp": 0, "max_calls": 14, "reads": 4330, "search_seconds": 0.0031890000000000004, "seconds": 0.003638299999999999},
+      "direct": {"calls": 360, "exact": 114, "fn": 0, "fp": 0, "max_calls": 6, "reads": 1800, "search_seconds": 0.0006600999999999997, "seconds": 0.0006982999999999997},
+      "drop_failed": {"calls": 1680, "exact": 114, "fn": 0, "fp": 0, "max_calls": 15, "reads": 8488, "search_seconds": 0.0134298, "seconds": 0.013784399999999994},
+      "h1": {"calls": 827, "exact": 114, "fn": 0, "fp": 0, "max_calls": 12, "reads": 4395, "search_seconds": 0.0074912, "seconds": 0.0078461},
+      "h2": {"calls": 848, "exact": 114, "fn": 0, "fp": 0, "max_calls": 15, "reads": 4536, "search_seconds": 0.009596, "seconds": 0.010051800000000003},
+      "n": 114,
+      "shift": {"calls": 866, "exact": 107, "fn": 7, "fp": 0, "max_calls": 15, "reads": 4580, "search_seconds": 0.008086300000000001, "seconds": 0.008429599999999999}
+    },
+    "catch/variable": {
+      "cells": 48,
+      "delete": {"calls": 113, "exact": 10, "fn": 0, "fp": 0, "max_calls": 14, "reads": 586, "search_seconds": 0.0003313, "seconds": 0.0003828},
+      "direct": {"calls": 48, "exact": 10, "fn": 0, "fp": 0, "max_calls": 6, "reads": 240, "search_seconds": 6.509999999999998e-05, "seconds": 6.829999999999999e-05},
+      "drop_failed": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0009110000000000001, "seconds": 0.0009779},
+      "h1": {"calls": 99, "exact": 10, "fn": 0, "fp": 0, "max_calls": 12, "reads": 547, "search_seconds": 0.0007886, "seconds": 0.0008421},
+      "h2": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0011351, "seconds": 0.0012178},
+      "n": 10,
+      "shift": {"calls": 138, "exact": 3, "fn": 7, "fp": 0, "max_calls": 15, "reads": 732, "search_seconds": 0.0010623000000000002, "seconds": 0.0011203}
+    },
+    "face/always": {
+      "cells": 626,
+      "delete": {"calls": 380, "exact": 64, "fn": 0, "fp": 0, "max_calls": 6, "reads": 2082, "search_seconds": 0.0013655999999999996, "seconds": 0.0020577},
+      "direct": {"calls": 626, "exact": 64, "fn": 0, "fp": 0, "max_calls": 10, "reads": 3130, "search_seconds": 0.0008813, "seconds": 0.0009036000000000001},
+      "drop_failed": {"calls": 254, "exact": 64, "fn": 0, "fp": 0, "max_calls": 4, "reads": 1266, "search_seconds": 0.0021678, "seconds": 0.0028464000000000002},
+      "h1": {"calls": 254, "exact": 64, "fn": 0, "fp": 0, "max_calls": 4, "reads": 1266, "search_seconds": 0.0025909999999999996, "seconds": 0.0032879999999999993},
+      "h2": {"calls": 254, "exact": 64, "fn": 0, "fp": 0, "max_calls": 4, "reads": 1266, "search_seconds": 0.0036964000000000016, "seconds": 0.004926599999999999},
+      "n": 64,
+      "shift": {"calls": 254, "exact": 64, "fn": 0, "fp": 0, "max_calls": 4, "reads": 1266, "search_seconds": 0.0023569, "seconds": 0.0030221999999999996}
+    },
+    "face/nonmonotone": {
+      "cells": 280,
+      "delete": {"calls": 207, "exact": 0, "fn": 20, "fp": 39, "max_calls": 12, "reads": 1246, "search_seconds": 0.0006517000000000002, "seconds": 0.0009145},
+      "direct": {"calls": 280, "exact": 28, "fn": 0, "fp": 0, "max_calls": 10, "reads": 1400, "search_seconds": 0.0003635, "seconds": 0.00037310000000000007},
+      "drop_failed": {"calls": 185, "exact": 3, "fn": 11, "fp": 42, "max_calls": 18, "reads": 1088, "search_seconds": 0.001648, "seconds": 0.0019296999999999993},
+      "h1": {"calls": 172, "exact": 3, "fn": 11, "fp": 42, "max_calls": 10, "reads": 1004, "search_seconds": 0.001667, "seconds": 0.0019506000000000005},
+      "h2": {"calls": 175, "exact": 3, "fn": 11, "fp": 42, "max_calls": 11, "reads": 1028, "search_seconds": 0.0025063, "seconds": 0.0029105999999999993},
+      "n": 28,
+      "shift": {"calls": 268, "exact": 3, "fn": 12, "fp": 46, "max_calls": 21, "reads": 1533, "search_seconds": 0.0025218000000000007, "seconds": 0.0028363}
+    },
+    "face/one": {
+      "cells": 1166,
+      "delete": {"calls": 1418, "exact": 194, "fn": 0, "fp": 0, "max_calls": 9, "reads": 8001, "search_seconds": 0.005183799999999998, "seconds": 0.006358999999999998},
+      "direct": {"calls": 1166, "exact": 194, "fn": 0, "fp": 0, "max_calls": 10, "reads": 5830, "search_seconds": 0.0016976000000000003, "seconds": 0.0017629999999999992},
+      "drop_failed": {"calls": 2404, "exact": 194, "fn": 0, "fp": 0, "max_calls": 21, "reads": 12960, "search_seconds": 0.0204021, "seconds": 0.021439800000000023},
+      "h1": {"calls": 1348, "exact": 194, "fn": 0, "fp": 0, "max_calls": 9, "reads": 7712, "search_seconds": 0.013108099999999992, "seconds": 0.014169000000000003},
+      "h2": {"calls": 1348, "exact": 194, "fn": 0, "fp": 0, "max_calls": 9, "reads": 7712, "search_seconds": 0.016905300000000012, "seconds": 0.018361700000000005},
+      "n": 194,
+      "shift": {"calls": 2167, "exact": 194, "fn": 0, "fp": 0, "max_calls": 21, "reads": 12146, "search_seconds": 0.021783199999999996, "seconds": 0.023039200000000006}
+    },
+    "face/two": {
+      "cells": 189,
+      "delete": {"calls": 314, "exact": 23, "fn": 0, "fp": 0, "max_calls": 16, "reads": 1748, "search_seconds": 0.0009614000000000002, "seconds": 0.0011917999999999996},
+      "direct": {"calls": 189, "exact": 23, "fn": 0, "fp": 0, "max_calls": 10, "reads": 945, "search_seconds": 0.0002706, "seconds": 0.00027840000000000005},
+      "drop_failed": {"calls": 317, "exact": 23, "fn": 0, "fp": 0, "max_calls": 18, "reads": 1921, "search_seconds": 0.0035840999999999994, "seconds": 0.0038323},
+      "h1": {"calls": 262, "exact": 23, "fn": 0, "fp": 0, "max_calls": 15, "reads": 1510, "search_seconds": 0.0026596999999999997, "seconds": 0.0030539},
+      "h2": {"calls": 317, "exact": 23, "fn": 0, "fp": 0, "max_calls": 18, "reads": 1921, "search_seconds": 0.0037057, "seconds": 0.004020199999999999},
+      "n": 23,
+      "shift": {"calls": 336, "exact": 0, "fn": 35, "fp": 0, "max_calls": 21, "reads": 1848, "search_seconds": 0.0030943000000000003, "seconds": 0.0033328}
+    },
+    "fresh": {
+      "cells": 528,
+      "delete": {"calls": 944, "exact": 320, "fn": 0, "fp": 0, "max_calls": 7, "reads": 4716, "search_seconds": 0.0033326000000000033, "seconds": 0.0037963},
+      "direct": {"calls": 528, "exact": 320, "fn": 0, "fp": 0, "max_calls": 3, "reads": 2532, "search_seconds": 0.0010252999999999994, "seconds": 0.0011231000000000001},
+      "drop_failed": {"calls": 1776, "exact": 320, "fn": 0, "fp": 0, "max_calls": 15, "reads": 8772, "search_seconds": 0.013017999999999998, "seconds": 0.01336989999999999},
+      "h1": {"calls": 944, "exact": 320, "fn": 0, "fp": 0, "max_calls": 7, "reads": 4820, "search_seconds": 0.007235900000000007, "seconds": 0.007643999999999994},
+      "h2": {"calls": 944, "exact": 320, "fn": 0, "fp": 0, "max_calls": 7, "reads": 4820, "search_seconds": 0.009301100000000003, "seconds": 0.009767300000000015},
+      "n": 320,
+      "shift": {"calls": 944, "exact": 320, "fn": 0, "fp": 0, "max_calls": 7, "reads": 4820, "search_seconds": 0.007471599999999996, "seconds": 0.00783150000000001}
+    },
+    "fresh/long": {
+      "cells": 312,
+      "delete": {"calls": 728, "exact": 104, "fn": 0, "fp": 0, "max_calls": 7, "reads": 3744, "search_seconds": 0.0028577000000000003, "seconds": 0.0032554999999999997},
+      "direct": {"calls": 312, "exact": 104, "fn": 0, "fp": 0, "max_calls": 3, "reads": 1560, "search_seconds": 0.0005949999999999997, "seconds": 0.0006299999999999998},
+      "drop_failed": {"calls": 1560, "exact": 104, "fn": 0, "fp": 0, "max_calls": 15, "reads": 7800, "search_seconds": 0.0125188, "seconds": 0.012806499999999995},
+      "h1": {"calls": 728, "exact": 104, "fn": 0, "fp": 0, "max_calls": 7, "reads": 3848, "search_seconds": 0.0067026, "seconds": 0.007003999999999999},
+      "h2": {"calls": 728, "exact": 104, "fn": 0, "fp": 0, "max_calls": 7, "reads": 3848, "search_seconds": 0.008460899999999997, "seconds": 0.008834000000000002},
+      "n": 104,
+      "shift": {"calls": 728, "exact": 104, "fn": 0, "fp": 0, "max_calls": 7, "reads": 3848, "search_seconds": 0.007024, "seconds": 0.0073092999999999995}
+    },
+    "in_model/long": {
+      "cells": 1981,
+      "delete": {"calls": 2112, "exact": 281, "fn": 0, "fp": 0, "max_calls": 16, "reads": 11831, "search_seconds": 0.007510799999999997, "seconds": 0.009608500000000008},
+      "direct": {"calls": 1981, "exact": 281, "fn": 0, "fp": 0, "max_calls": 10, "reads": 9905, "search_seconds": 0.002849500000000001, "seconds": 0.0029450000000000014},
+      "drop_failed": {"calls": 2975, "exact": 281, "fn": 0, "fp": 0, "max_calls": 21, "reads": 16147, "search_seconds": 0.02615399999999999, "seconds": 0.02811850000000002},
+      "h1": {"calls": 1864, "exact": 281, "fn": 0, "fp": 0, "max_calls": 15, "reads": 10488, "search_seconds": 0.01835879999999998, "seconds": 0.020510899999999995},
+      "h2": {"calls": 1919, "exact": 281, "fn": 0, "fp": 0, "max_calls": 18, "reads": 10899, "search_seconds": 0.0243074, "seconds": 0.02730849999999999},
+      "n": 281,
+      "shift": {"calls": 2757, "exact": 258, "fn": 35, "fp": 0, "max_calls": 21, "reads": 15260, "search_seconds": 0.0272344, "seconds": 0.02939420000000001}
+    },
+    "qa2": {
+      "cells": 915,
+      "delete": {"calls": 770, "exact": 79, "fn": 16, "fp": 33, "max_calls": 16, "reads": 4467, "search_seconds": 0.0025221999999999996, "seconds": 0.0034572000000000014},
+      "direct": {"calls": 915, "exact": 100, "fn": 0, "fp": 0, "max_calls": 10, "reads": 4569, "search_seconds": 0.0012460000000000001, "seconds": 0.0012798},
+      "drop_failed": {"calls": 674, "exact": 79, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3979, "search_seconds": 0.0069386000000000005, "seconds": 0.0079281},
+      "h1": {"calls": 637, "exact": 79, "fn": 10, "fp": 36, "max_calls": 15, "reads": 3685, "search_seconds": 0.006735100000000002, "seconds": 0.007878},
+      "h2": {"calls": 674, "exact": 79, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3979, "search_seconds": 0.0092143, "seconds": 0.010866200000000001},
+      "n": 100,
+      "shift": {"calls": 1035, "exact": 63, "fn": 39, "fp": 40, "max_calls": 21, "reads": 5769, "search_seconds": 0.010193200000000001, "seconds": 0.011270400000000003}
+    },
+    "qa2/long": {
+      "cells": 911,
+      "delete": {"calls": 766, "exact": 75, "fn": 16, "fp": 33, "max_calls": 16, "reads": 4453, "search_seconds": 0.0025123999999999997, "seconds": 0.0034463000000000015},
+      "direct": {"calls": 911, "exact": 96, "fn": 0, "fp": 0, "max_calls": 10, "reads": 4555, "search_seconds": 0.0012297, "seconds": 0.0012621999999999998},
+      "drop_failed": {"calls": 670, "exact": 75, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3965, "search_seconds": 0.0069264999999999995, "seconds": 0.007914700000000002},
+      "h1": {"calls": 633, "exact": 75, "fn": 10, "fp": 36, "max_calls": 15, "reads": 3671, "search_seconds": 0.006722600000000001, "seconds": 0.007863799999999999},
+      "h2": {"calls": 670, "exact": 75, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3965, "search_seconds": 0.0091869, "seconds": 0.0108368},
+      "n": 96,
+      "shift": {"calls": 1031, "exact": 59, "fn": 39, "fp": 40, "max_calls": 21, "reads": 5755, "search_seconds": 0.010071700000000001, "seconds": 0.011147200000000005}
+    },
+    "qa2/variable": {
+      "cells": 652,
+      "delete": {"calls": 600, "exact": 47, "fn": 16, "fp": 33, "max_calls": 16, "reads": 3557, "search_seconds": 0.0019698, "seconds": 0.0026298},
+      "direct": {"calls": 652, "exact": 68, "fn": 0, "fp": 0, "max_calls": 10, "reads": 3260, "search_seconds": 0.0008805, "seconds": 0.0009038000000000002},
+      "drop_failed": {"calls": 555, "exact": 47, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3396, "search_seconds": 0.005241799999999999, "seconds": 0.0059574},
+      "h1": {"calls": 519, "exact": 47, "fn": 10, "fp": 36, "max_calls": 15, "reads": 3108, "search_seconds": 0.005351800000000001, "seconds": 0.006038499999999998},
+      "h2": {"calls": 555, "exact": 47, "fn": 10, "fp": 36, "max_calls": 18, "reads": 3396, "search_seconds": 0.007540900000000001, "seconds": 0.008525800000000002},
+      "n": 68,
+      "shift": {"calls": 916, "exact": 32, "fn": 38, "fp": 40, "max_calls": 21, "reads": 5190, "search_seconds": 0.0089443, "seconds": 0.009746000000000001}
+    },
+    "qa3": {
+      "cells": 991,
+      "delete": {"calls": 713, "exact": 93, "fn": 4, "fp": 6, "max_calls": 9, "reads": 4298, "search_seconds": 0.0024625999999999997, "seconds": 0.0034400999999999998},
+      "direct": {"calls": 991, "exact": 100, "fn": 0, "fp": 0, "max_calls": 10, "reads": 4954, "search_seconds": 0.0013247000000000003, "seconds": 0.0013593},
+      "drop_failed": {"calls": 811, "exact": 96, "fn": 1, "fp": 6, "max_calls": 21, "reads": 4786, "search_seconds": 0.007447399999999999, "seconds": 0.008350999999999999},
+      "h1": {"calls": 577, "exact": 96, "fn": 1, "fp": 6, "max_calls": 9, "reads": 3430, "search_seconds": 0.0058138999999999995, "seconds": 0.006753699999999999},
+      "h2": {"calls": 577, "exact": 96, "fn": 1, "fp": 6, "max_calls": 9, "reads": 3430, "search_seconds": 0.0080342, "seconds": 0.0093344},
+      "n": 100,
+      "shift": {"calls": 1129, "exact": 96, "fn": 1, "fp": 6, "max_calls": 21, "reads": 6462, "search_seconds": 0.011599700000000008, "seconds": 0.012655400000000002}
+    },
+    "qa3/long": {
+      "cells": 990,
+      "delete": {"calls": 712, "exact": 92, "fn": 4, "fp": 6, "max_calls": 9, "reads": 4294, "search_seconds": 0.0024611, "seconds": 0.0034384},
+      "direct": {"calls": 990, "exact": 99, "fn": 0, "fp": 0, "max_calls": 10, "reads": 4950, "search_seconds": 0.0013232000000000003, "seconds": 0.0013575999999999998},
+      "drop_failed": {"calls": 810, "exact": 95, "fn": 1, "fp": 6, "max_calls": 21, "reads": 4782, "search_seconds": 0.007445699999999999, "seconds": 0.008349099999999998},
+      "h1": {"calls": 576, "exact": 95, "fn": 1, "fp": 6, "max_calls": 9, "reads": 3426, "search_seconds": 0.0058119999999999995, "seconds": 0.006751599999999999},
+      "h2": {"calls": 576, "exact": 95, "fn": 1, "fp": 6, "max_calls": 9, "reads": 3426, "search_seconds": 0.0080308, "seconds": 0.009330499999999997},
+      "n": 99,
+      "shift": {"calls": 1128, "exact": 95, "fn": 1, "fp": 6, "max_calls": 21, "reads": 6458, "search_seconds": 0.011598200000000006, "seconds": 0.012653700000000006}
+    },
+    "qa3/variable": {
+      "cells": 410,
+      "delete": {"calls": 301, "exact": 34, "fn": 4, "fp": 6, "max_calls": 9, "reads": 1815, "search_seconds": 0.0010159999999999998, "seconds": 0.0013836999999999999},
+      "direct": {"calls": 410, "exact": 41, "fn": 0, "fp": 0, "max_calls": 10, "reads": 2050, "search_seconds": 0.0005193000000000001, "seconds": 0.0005334000000000001},
+      "drop_failed": {"calls": 263, "exact": 37, "fn": 1, "fp": 6, "max_calls": 18, "reads": 1594, "search_seconds": 0.0024062000000000003, "seconds": 0.002773400000000001},
+      "h1": {"calls": 253, "exact": 37, "fn": 1, "fp": 6, "max_calls": 9, "reads": 1534, "search_seconds": 0.0026365999999999994, "seconds": 0.003037},
+      "h2": {"calls": 253, "exact": 37, "fn": 1, "fp": 6, "max_calls": 9, "reads": 1534, "search_seconds": 0.003679499999999999, "seconds": 0.0042553},
+      "n": 41,
+      "shift": {"calls": 582, "exact": 37, "fn": 1, "fp": 6, "max_calls": 21, "reads": 3258, "search_seconds": 0.005493099999999999, "seconds": 0.005999799999999999}
+    },
+    "source_native": {
+      "cells": 358,
+      "delete": {"calls": 423, "exact": 320, "fn": 0, "fp": 0, "max_calls": 14, "reads": 1847, "search_seconds": 0.0008395000000000004, "seconds": 0.0009671000000000001},
+      "direct": {"calls": 358, "exact": 320, "fn": 0, "fp": 0, "max_calls": 6, "reads": 1501, "search_seconds": 0.0005646999999999984, "seconds": 0.0006429999999999997},
+      "drop_failed": {"calls": 430, "exact": 320, "fn": 0, "fp": 0, "max_calls": 15, "reads": 1949, "search_seconds": 0.0014077000000000004, "seconds": 0.0015515000000000027},
+      "h1": {"calls": 409, "exact": 320, "fn": 0, "fp": 0, "max_calls": 12, "reads": 1808, "search_seconds": 0.0013718, "seconds": 0.0015186000000000036},
+      "h2": {"calls": 430, "exact": 320, "fn": 0, "fp": 0, "max_calls": 15, "reads": 1949, "search_seconds": 0.0019199000000000026, "seconds": 0.0020993000000000006},
+      "n": 320,
+      "shift": {"calls": 448, "exact": 313, "fn": 7, "fp": 0, "max_calls": 15, "reads": 1993, "search_seconds": 0.0015955999999999987, "seconds": 0.001742300000000002}
+    },
+    "source_native/long": {
+      "cells": 48,
+      "delete": {"calls": 113, "exact": 10, "fn": 0, "fp": 0, "max_calls": 14, "reads": 586, "search_seconds": 0.0003313, "seconds": 0.0003828},
+      "direct": {"calls": 48, "exact": 10, "fn": 0, "fp": 0, "max_calls": 6, "reads": 240, "search_seconds": 6.509999999999998e-05, "seconds": 6.829999999999999e-05},
+      "drop_failed": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0009110000000000001, "seconds": 0.0009779},
+      "h1": {"calls": 99, "exact": 10, "fn": 0, "fp": 0, "max_calls": 12, "reads": 547, "search_seconds": 0.0007886, "seconds": 0.0008421},
+      "h2": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0011351, "seconds": 0.0012178},
+      "n": 10,
+      "shift": {"calls": 138, "exact": 3, "fn": 7, "fp": 0, "max_calls": 15, "reads": 732, "search_seconds": 0.0010623000000000002, "seconds": 0.0011203}
+    },
+    "source_native/variable": {
+      "cells": 48,
+      "delete": {"calls": 113, "exact": 10, "fn": 0, "fp": 0, "max_calls": 14, "reads": 586, "search_seconds": 0.0003313, "seconds": 0.0003828},
+      "direct": {"calls": 48, "exact": 10, "fn": 0, "fp": 0, "max_calls": 6, "reads": 240, "search_seconds": 6.509999999999998e-05, "seconds": 6.829999999999999e-05},
+      "drop_failed": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0009110000000000001, "seconds": 0.0009779},
+      "h1": {"calls": 99, "exact": 10, "fn": 0, "fp": 0, "max_calls": 12, "reads": 547, "search_seconds": 0.0007886, "seconds": 0.0008421},
+      "h2": {"calls": 120, "exact": 10, "fn": 0, "fp": 0, "max_calls": 15, "reads": 688, "search_seconds": 0.0011351, "seconds": 0.0012178},
+      "n": 10,
+      "shift": {"calls": 138, "exact": 3, "fn": 7, "fp": 0, "max_calls": 15, "reads": 732, "search_seconds": 0.0010623000000000002, "seconds": 0.0011203}
+    }
+  },
+  "h1": "Permission ablation of this construction only",
+  "k": 5,
+  "s": 3,
+  "synthetic": {
+    "overflow": {
+      "cells": 43240,
+      "delete": {"calls": 5640, "exact": 40, "fn": 0, "fp": 0, "max_calls": 141, "reads": 148300, "search_seconds": 0.007180800000000003, "seconds": 0.04347110000000001},
+      "direct": {"calls": 43240, "exact": 40, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 216200, "search_seconds": 0.044874599999999994, "seconds": 0.044890799999999995},
+      "drop_failed": {"calls": 1080, "exact": 0, "fn": 40, "fp": 0, "max_calls": 27, "reads": 15120, "search_seconds": 0.011998500000000004, "seconds": 0.030777300000000007},
+      "h1": {"calls": 760, "exact": 0, "fn": 40, "fp": 0, "max_calls": 19, "reads": 10920, "search_seconds": 0.009793000000000005, "seconds": 0.027928899999999996},
+      "h2": {"calls": 1257, "exact": 40, "fn": 0, "fp": 0, "max_calls": 33, "reads": 21952, "search_seconds": 0.018091700000000002, "seconds": 0.04475559999999999},
+      "n": 40,
+      "shift": {"calls": 1080, "exact": 0, "fn": 40, "fp": 0, "max_calls": 27, "reads": 15120, "search_seconds": 0.012982600000000004, "seconds": 0.030187699999999987}
+    },
+    "overflow/permuted": {
+      "cells": 43240,
+      "delete": {"calls": 5640, "exact": 40, "fn": 0, "fp": 0, "max_calls": 141, "reads": 153496, "search_seconds": 0.007636800000000002, "seconds": 0.04958359999999999},
+      "direct": {"calls": 43240, "exact": 40, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 216200, "search_seconds": 0.0443071, "seconds": 0.044321900000000004},
+      "drop_failed": {"calls": 1497, "exact": 20, "fn": 20, "fp": 0, "max_calls": 41, "reads": 38541, "search_seconds": 0.0203415, "seconds": 0.04239129999999999},
+      "h1": {"calls": 1001, "exact": 30, "fn": 10, "fp": 0, "max_calls": 27, "reads": 26207, "search_seconds": 0.014237000000000003, "seconds": 0.03846729999999999},
+      "h2": {"calls": 1517, "exact": 40, "fn": 0, "fp": 0, "max_calls": 40, "reads": 43314, "search_seconds": 0.022300099999999996, "seconds": 0.0485612},
+      "n": 40,
+      "shift": {"calls": 1479, "exact": 20, "fn": 20, "fp": 0, "max_calls": 42, "reads": 34977, "search_seconds": 0.0197228, "seconds": 0.04739760000000001}
+    },
+    "overlap": {
+      "cells": 47564,
+      "delete": {"calls": 6336, "exact": 44, "fn": 0, "fp": 0, "max_calls": 144, "reads": 168850, "search_seconds": 0.008462300000000002, "seconds": 0.05206130000000001},
+      "direct": {"calls": 47564, "exact": 44, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 237820, "search_seconds": 0.0468566, "seconds": 0.04687290000000001},
+      "drop_failed": {"calls": 1316, "exact": 44, "fn": 0, "fp": 0, "max_calls": 31, "reads": 25776, "search_seconds": 0.017552099999999994, "seconds": 0.059694000000000004},
+      "h1": {"calls": 1228, "exact": 44, "fn": 0, "fp": 0, "max_calls": 29, "reads": 21376, "search_seconds": 0.0170223, "seconds": 0.059879500000000016},
+      "h2": {"calls": 1316, "exact": 44, "fn": 0, "fp": 0, "max_calls": 31, "reads": 25776, "search_seconds": 0.018134, "seconds": 0.06147420000000003},
+      "n": 44,
+      "shift": {"calls": 924, "exact": 0, "fn": 88, "fp": 0, "max_calls": 21, "reads": 14652, "search_seconds": 0.0128871, "seconds": 0.05388779999999999}
+    },
+    "overlap/permuted": {
+      "cells": 47564,
+      "delete": {"calls": 6282, "exact": 44, "fn": 0, "fp": 0, "max_calls": 144, "reads": 170659, "search_seconds": 0.008696099999999998, "seconds": 0.0556121},
+      "direct": {"calls": 47564, "exact": 44, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 237820, "search_seconds": 0.05011200000000002, "seconds": 0.0501308},
+      "drop_failed": {"calls": 1727, "exact": 44, "fn": 0, "fp": 0, "max_calls": 43, "reads": 47212, "search_seconds": 0.02552220000000001, "seconds": 0.07223890000000001},
+      "h1": {"calls": 1429, "exact": 27, "fn": 17, "fp": 0, "max_calls": 40, "reads": 36915, "search_seconds": 0.022269399999999995, "seconds": 0.0638744},
+      "h2": {"calls": 1727, "exact": 44, "fn": 0, "fp": 0, "max_calls": 43, "reads": 47212, "search_seconds": 0.025501599999999996, "seconds": 0.06924330000000001},
+      "n": 44,
+      "shift": {"calls": 1578, "exact": 0, "fn": 88, "fp": 0, "max_calls": 39, "reads": 34581, "search_seconds": 0.0221047, "seconds": 0.0673548}
+    },
+    "star": {
+      "cells": 1072352,
+      "delete": {"calls": 139687, "exact": 992, "fn": 0, "fp": 0, "max_calls": 141, "reads": 3676482, "search_seconds": 0.20260309999999987, "seconds": 1.238316000000002},
+      "direct": {"calls": 1072352, "exact": 992, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 5361760, "search_seconds": 1.1836098000000008, "seconds": 1.184082},
+      "drop_failed": {"calls": 26364, "exact": 992, "fn": 0, "fp": 0, "max_calls": 28, "reads": 562167, "search_seconds": 0.37694559999999944, "seconds": 1.4091923000000004},
+      "h1": {"calls": 13875, "exact": 2, "fn": 990, "fp": 0, "max_calls": 14, "reads": 219061, "search_seconds": 0.19517909999999974, "seconds": 1.0854995000000005},
+      "h2": {"calls": 26364, "exact": 992, "fn": 0, "fp": 0, "max_calls": 28, "reads": 562167, "search_seconds": 0.39621579999999995, "seconds": 1.4262987000000007},
+      "n": 992,
+      "shift": {"calls": 20812, "exact": 1, "fn": 45585, "fp": 0, "max_calls": 21, "reads": 327080, "search_seconds": 0.27565049999999996, "seconds": 1.2924974999999992}
+    },
+    "star/permuted": {
+      "cells": 1072352,
+      "delete": {"calls": 139687, "exact": 992, "fn": 0, "fp": 0, "max_calls": 141, "reads": 3719335, "search_seconds": 0.20522679999999988, "seconds": 1.2623393000000005},
+      "direct": {"calls": 1072352, "exact": 992, "fn": 0, "fp": 0, "max_calls": 1081, "reads": 5361760, "search_seconds": 1.2101245000000007, "seconds": 1.2105961000000003},
+      "drop_failed": {"calls": 34746, "exact": 992, "fn": 0, "fp": 0, "max_calls": 40, "reads": 801160, "search_seconds": 0.5124629000000006, "seconds": 1.5596600999999986},
+      "h1": {"calls": 22240, "exact": 2, "fn": 23122, "fp": 0, "max_calls": 27, "reads": 454857, "search_seconds": 0.31836210000000015, "seconds": 1.213148600000001},
+      "h2": {"calls": 34746, "exact": 992, "fn": 0, "fp": 0, "max_calls": 40, "reads": 801160, "search_seconds": 0.5252380000000002, "seconds": 1.5829017000000014},
+      "n": 992,
+      "shift": {"calls": 31213, "exact": 1, "fn": 53280, "fp": 0, "max_calls": 42, "reads": 557792, "search_seconds": 0.4265983000000004, "seconds": 1.4777355999999988}
+    }
+  },
+  "timing": "Totals excluding reader, menu setup and grading. seconds includes table expansion, search_seconds excludes it."
+}

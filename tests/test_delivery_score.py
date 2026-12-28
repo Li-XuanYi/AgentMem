@@ -116,6 +116,18 @@ class DeliveryScoreTests(unittest.TestCase):
         row = score._turns(item, packet, 0, True, index)
         self.assertEqual(row.ids, ["noans_x_1", "answer_x_3"])
         self.assertEqual(row.gold, {1})
+        extra = [dict(role="user", content="distractor", has_answer=False)]
+        dup = dict(item, haystack_sessions=[session, extra, extra],
+                   haystack_dates=[""] * 3, haystack_session_ids=["answer_x", "y", "y"])
+        enlarged = dict(packet, docs=packet["docs"] + ["distractor"]*2, lengths=[2, 1, 1])
+        kept = score._turns(dup, enlarged, 0, True, index)
+        self.assertEqual(kept.ids[2:], ["y_1", "y_1"])
+        self.assertEqual(kept.gold, {1})
+        repeated = dict(item, haystack_sessions=[session]*2,
+                        haystack_dates=[""] * 2, haystack_session_ids=["answer_x"]*2)
+        with self.assertRaisesRegex(ValueError, "Ambiguous"):
+            score._turns(repeated, dict(packet, docs=packet["docs"]*2, lengths=[2]*2),
+                         0, True, index)
         for change in (dict(lengths=[1, 1]), dict(queries=["r"]), dict(docs=["b", "a"])):
             with self.assertRaisesRegex(ValueError, "Packet"):
                 score._turns(item, {**packet, **change}, 0, True, index)

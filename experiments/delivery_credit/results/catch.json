@@ -1,0 +1,118 @@
+{
+  "fresh": {
+    "main": {
+      "action": {
+        "category": {"single_required_set": 320},
+        "counts": {
+          "any_success": 320,
+          "d2_calls": 2132,
+          "entries": 8492,
+          "exact_tables": 320,
+          "exact_with_success": 320,
+          "full_success": 320,
+          "multiple_minima": 0,
+          "reversal_cases": 0,
+          "reversal_edges": 0,
+          "successful_subsets": 320,
+          "wrong_entries": 0,
+          "wrong_tables": 0
+        },
+        "d2_failures_by_category": {},
+        "minima": {"1": 320},
+        "required_size": {"4": 108, "5": 108, "6": 104}
+      },
+      "counts": {"abstained": 11520, "differing_bits": 0, "full_abstained": 0, "full_output_changed": 0, "invalid": 0, "subsets": 11840, "variants": 320},
+      "hist": {
+        "distinct_actions": {"1": 320},
+        "fixed_count": {"0": 320},
+        "rows_for_target": {"1": 320},
+        "table_rows": {"16": 104, "4": 108, "8": 108},
+        "window_size": {"4": 108, "5": 108, "6": 104}
+      },
+      "success": {
+        "category": {"single_required_set": 320},
+        "counts": {
+          "any_success": 320,
+          "d2_calls": 2132,
+          "entries": 8492,
+          "exact_tables": 320,
+          "exact_with_success": 320,
+          "full_success": 320,
+          "multiple_minima": 0,
+          "reversal_cases": 0,
+          "reversal_edges": 0,
+          "successful_subsets": 320,
+          "wrong_entries": 0,
+          "wrong_tables": 0
+        },
+        "d2_failures_by_category": {},
+        "minima": {"1": 320},
+        "required_size": {"4": 108, "5": 108, "6": 104}
+      }
+    },
+    "overflow_removed": {
+      "action": {"category": {}, "counts": {}, "d2_failures_by_category": {}, "minima": {}, "required_size": {}},
+      "counts": {},
+      "hist": {"distinct_actions": {}, "fixed_count": {}, "rows_for_target": {}, "table_rows": {}, "window_size": {}},
+      "success": {"category": {}, "counts": {}, "d2_failures_by_category": {}, "minima": {}, "required_size": {}}
+    }
+  },
+  "source_native": {
+    "main": {
+      "action": {
+        "category": {"alternatives": 34, "full_failed": 33, "single_required_set": 253},
+        "counts": {
+          "any_success": 289,
+          "d2_calls": 1688,
+          "entries": 6123,
+          "exact_tables": 285,
+          "exact_with_success": 254,
+          "full_success": 287,
+          "multiple_minima": 35,
+          "reversal_cases": 2,
+          "reversal_edges": 4,
+          "successful_subsets": 476,
+          "wrong_entries": 276,
+          "wrong_tables": 35
+        },
+        "d2_failures_by_category": {"alternatives": 33, "full_failed": 2},
+        "minima": {"0": 31, "1": 254, "2": 28, "4": 7},
+        "required_size": {"3": 90, "4": 72, "5": 91}
+      },
+      "counts": {"abstained": 6658, "differing_bits": 0, "full_abstained": 28, "full_output_changed": 0, "invalid": 0, "subsets": 7164, "variants": 320},
+      "hist": {
+        "distinct_actions": {"0": 26, "1": 278, "2": 16},
+        "fixed_count": {"0": 320},
+        "rows_for_target": {"1": 320},
+        "table_rows": {"16": 104, "4": 108, "8": 108},
+        "window_size": {"2": 5, "3": 93, "4": 88, "5": 124, "6": 4, "7": 6}
+      },
+      "success": {
+        "category": {"alternatives": 34, "full_failed": 33, "single_required_set": 253},
+        "counts": {
+          "any_success": 289,
+          "d2_calls": 1688,
+          "entries": 6123,
+          "exact_tables": 285,
+          "exact_with_success": 254,
+          "full_success": 287,
+          "multiple_minima": 35,
+          "reversal_cases": 2,
+          "reversal_edges": 4,
+          "successful_subsets": 476,
+          "wrong_entries": 276,
+          "wrong_tables": 35
+        },
+        "d2_failures_by_category": {"alternatives": 33, "full_failed": 2},
+        "minima": {"0": 31, "1": 254, "2": 28, "4": 7},
+        "required_size": {"3": 90, "4": 72, "5": 91}
+      }
+    },
+    "overflow_removed": {
+      "action": {"category": {}, "counts": {}, "d2_failures_by_category": {}, "minima": {}, "required_size": {}},
+      "counts": {},
+      "hist": {"distinct_actions": {}, "fixed_count": {}, "rows_for_target": {}, "table_rows": {}, "window_size": {}},
+      "success": {"category": {}, "counts": {}, "d2_failures_by_category": {}, "minima": {}, "required_size": {}}
+    }
+  }
+}

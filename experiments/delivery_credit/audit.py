@@ -80,7 +80,7 @@ def original_bm25():
 def support(name, packets):
     if name == "train":
         return dict(enumerate(locomo(read(SOURCE, HASH[SOURCE]))[1]))
-    rows = score._lme(packets)[0] if name == "lme" else score._beam(packets)
+    rows, _ = score._lme(packets) if name == "lme" else score._beam(packets)
     return {r.offset:sorted(r.gold) for r in rows if r.test}
 
 

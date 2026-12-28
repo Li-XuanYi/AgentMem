@@ -1,0 +1,217 @@
+{
+  "cross": {
+    "at_cap": 12198,
+    "digest": "1d22970e745a5653d1f100185b00281bf456b8eec0d49a9c84b5330a33ec33e0",
+    "encoded_tokens": 12635766,
+    "files": {
+      "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+      "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+      "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "pair_counts": {"beam": 20000, "lme": 25000, "train": 76350},
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "seconds": 1681.9279541000142,
+    "torch": "2.10.0+cpu",
+    "transformers": "4.42.4",
+    "unique": 120730
+  },
+  "encoding": {
+    "counts": {
+      "beam": {"docs": 5732, "questions": 400, "raw": 12232415},
+      "lme": {"docs": 122416, "questions": 500, "raw": 30768195},
+      "train": {"docs": 5882, "questions": 1527, "raw": 726954}
+    },
+    "dimension": 384,
+    "encoded_tokens": 5844812,
+    "files": {
+      "packets.json": "817742e23dd28ead1f07dcc56d93b592497f58968a226981c3f95a20f4489546",
+      "vectors.npy": "b8398da8b1e1e4bb0899211bbce9f1e38eeff0ccbc9f3c6fd3534c79b507f073",
+      "vocab.json": "73e1abb3034311aec6f7d4e75fb663a549fb8b4c04c5927c073d271651c795cd"
+    },
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "seconds": 756.1854996000184,
+    "texts_at_cap": 3953,
+    "torch": "2.10.0+cpu",
+    "transformers": "4.42.4",
+    "unique_texts": 107940
+  },
+  "fit": {
+    "covered": 925,
+    "d1": {
+      "all_positive_skipped": 0,
+      "input_questions": 925,
+      "optimizers": {
+        "d1": {
+          "grad_inf": 2.0250906999105898e-07,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "nfev": 25,
+          "nit": 23,
+          "njev": 25,
+          "objective": 0.2015353064163146,
+          "status": 0,
+          "success": true
+        },
+        "d1_hard": {
+          "grad_inf": 0.0008453213348981545,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "nfev": 59,
+          "nit": 44,
+          "njev": 59,
+          "objective": 0.19418247462352745,
+          "status": 0,
+          "success": true
+        },
+        "d1_lr": {
+          "grad_inf": 4.0216792303651976e-08,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 25,
+          "nit": 22,
+          "njev": 25,
+          "objective": 0.4374049331255421,
+          "status": 0,
+          "success": true
+        },
+        "d1_lsep": {
+          "grad_inf": 3.814605854078482e-07,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "nfev": 30,
+          "nit": 26,
+          "njev": 30,
+          "objective": 1.8321077649375446,
+          "status": 0,
+          "success": true
+        },
+        "d1_pair": {
+          "grad_inf": 1.1118759580459902e-07,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "nfev": 25,
+          "nit": 24,
+          "njev": 25,
+          "objective": 0.17386048499543907,
+          "status": 0,
+          "success": true
+        },
+        "d1_uniform": {
+          "grad_inf": 1.801977820297014e-07,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "nfev": 22,
+          "nit": 20,
+          "njev": 22,
+          "objective": 0.1614932506858995,
+          "status": 0,
+          "success": true
+        }
+      },
+      "prefix_calls": 0,
+      "train_questions": 925
+    },
+    "d2": {
+      "by_size": {
+        "large": {
+          "calls": 62,
+          "fixed_bits": 60,
+          "group_actions": 1,
+          "group_calls": 62,
+          "group_labels": 0,
+          "group_positions": 2711,
+          "n": 4,
+          "positions": 1463,
+          "reachable": 4,
+          "sparse_bits": 100,
+          "sparse_index_bits": 76,
+          "sparse_size_bits": 24,
+          "tail_exact": 0,
+          "tail_identified": 0
+        },
+        "miss": {
+          "calls": 602,
+          "fixed_bits": 9030,
+          "group_actions": 602,
+          "group_calls": 602,
+          "group_labels": 0,
+          "group_positions": 30100,
+          "n": 602,
+          "positions": 30100,
+          "reachable": 0,
+          "sparse_bits": 3612,
+          "sparse_index_bits": 0,
+          "sparse_size_bits": 3612,
+          "tail_exact": 0,
+          "tail_identified": 0
+        },
+        "small": {
+          "calls": 8435,
+          "fixed_bits": 13815,
+          "group_actions": 883,
+          "group_calls": 7490,
+          "group_labels": 880,
+          "group_positions": 320939,
+          "n": 921,
+          "positions": 127261,
+          "reachable": 921,
+          "sparse_bits": 11486,
+          "sparse_index_bits": 5960,
+          "sparse_size_bits": 5526,
+          "tail_exact": 921,
+          "tail_identified": 915
+        }
+      },
+      "calls_histogram": {"1": 602, "10": 94, "11": 82, "12": 107, "13": 34, "14": 12, "15": 9, "16": 12, "17": 5, "18": 3, "19": 1, "7": 359, "8": 100, "9": 107},
+      "fit_n": {"d2": 925, "d2_additive": 925, "d2_direct": 925, "d2_one_budget": 925, "d2_single": 925},
+      "opportunity": {
+        "actions": 3819027,
+        "bytes4096_base": 577,
+        "bytes4096_both_needed": 37,
+        "bytes4096_double": 919,
+        "bytes4096_single": 882,
+        "bytes4096_unavoidable": 518,
+        "questions": 1527,
+        "reachable": 925,
+        "top5_base": 577,
+        "top5_both_needed": 37,
+        "top5_double": 919,
+        "top5_single": 882,
+        "top5_unavoidable": 518
+      },
+      "totals": {
+        "calls": 9099,
+        "direct_bytes": 14323368,
+        "direct_calls": 9099,
+        "direct_positions": 114141,
+        "fixed_bits": 22905,
+        "group_actions": 1486,
+        "group_bytes": 43106523,
+        "group_calls": 8154,
+        "group_labels": 880,
+        "group_positions": 353750,
+        "positions": 158824,
+        "reachable": 925,
+        "receipt_bytes": 19702616,
+        "sparse_bits": 15198,
+        "sparse_index_bits": 6036,
+        "sparse_size_bits": 9162,
+        "tail_exact": 921,
+        "tail_identified": 915
+      }
+    },
+    "grid_hits": 640,
+    "grid_weights": [0.6, 0.0, 0.4],
+    "seconds": 7.931529800000135,
+    "training": 1527
+  },
+  "pool": {
+    "digest": "d761cbe715d9d9dff94de33cd1e1388899ecd81cd56af336b27e757a6d498293",
+    "seconds": 15.874616399989463,
+    "totals": {
+      "beam": {"cross_text_bytes": 52538657, "documents_scored": 114640, "group_lengths": 22928, "int8_index": 2201088, "offsets": 46016, "pairs": 20000, "raw_bytes": 12232415},
+      "lme": {"cross_text_bytes": 7298464, "documents_scored": 122416, "group_lengths": 95468, "int8_index": 47007744, "offsets": 983328, "pairs": 25000, "raw_bytes": 30768195},
+      "train": {"cross_text_bytes": 9141378, "documents_scored": 919043, "group_lengths": 1088, "int8_index": 2258688, "offsets": 47136, "pairs": 76350, "raw_bytes": 726954}
+    }
+  },
+  "predict_seconds": {"beam": 2.276206500013359, "lme": 2.6752003000001423},
+  "predictions_sha256": "98b397ee076969752a5b1d95f6aeaffa796b859c3b07dde2a94ea7e22348712d"
+}

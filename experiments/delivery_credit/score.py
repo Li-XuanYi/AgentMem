@@ -106,7 +106,9 @@ def _turns(item, packet, position, test, index):
         lengths.append(len(users))
     sizes, cv = _check_packet(packet, docs, lengths, [item["question"]])
     gold = {i for i, name in enumerate(ids) if "answer" in name}
-    if marked != gold or len(ids) != len(set(ids)):
+    # Repeated distractor IDs cannot affect membership in the author's
+    # correct_docs. Keep their positions and bytes. Evidence must be unique.
+    if marked != gold or len(gold) != len({ids[i] for i in gold}):
         raise ValueError("Ambiguous turn IDs or inconsistent evidence labels")
     if "_abs" in item["question_id"] or not gold:
         return None

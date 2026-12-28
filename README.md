@@ -13,6 +13,11 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [evidence delivery study](docs/research/delivery-credit/) measures how
+often changing the top five records repairs a missing fact or pushes out a
+necessary one. It also tests when temporarily hiding a summary reveals a
+second way to answer the same question.
+
 The [bounded session retrieval study](docs/research/fragment-index/) compares
 two memory writers with classical and hybrid retrieval baselines. It measures
 how many failures a different write could repair when both the index and the

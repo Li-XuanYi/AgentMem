@@ -1,0 +1,5 @@
+{
+  "cases": 156,
+  "gaps": [{"exterior": 6, "lower": 5, "promotions": 2, "slack": 3, "states": 337, "upper": 6, "value": 6}, {"exterior": 6, "lower": 5, "promotions": 2, "slack": 4, "states": 337, "upper": 6, "value": 6}, {"exterior": 8, "lower": 6, "promotions": 2, "slack": 4, "states": 1387, "upper": 7, "value": 7}, {"exterior": 8, "lower": 6, "promotions": 2, "slack": 5, "states": 1408, "upper": 7, "value": 7}, {"exterior": 8, "lower": 6, "promotions": 2, "slack": 6, "states": 1408, "upper": 7, "value": 7}, {"exterior": 8, "lower": 7, "promotions": 3, "slack": 4, "states": 2305, "upper": 8, "value": 8}, {"exterior": 8, "lower": 7, "promotions": 3, "slack": 5, "states": 2305, "upper": 8, "value": 8}, {"exterior": 9, "lower": 8, "promotions": 3, "slack": 5, "states": 21516, "upper": 9, "value": 9}, {"exterior": 9, "lower": 8, "promotions": 3, "slack": 6, "states": 21516, "upper": 9, "value": 9}],
+  "limit": 9
+}

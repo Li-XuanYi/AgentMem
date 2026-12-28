@@ -1,0 +1,57 @@
+{
+  "b": 2,
+  "cap": 5,
+  "length": "16k",
+  "max_window": 8,
+  "pooled": {
+    "by_kind": {
+      "alternatives": {"actions": 2124, "capped_errors": 334, "capped_exact": 0, "first_errors": 357, "first_exact": 0, "questions": 36, "top5_exact": 22, "top5_fn": 87, "top5_fp": 0},
+      "nonmonotone": {"actions": 2507, "capped_errors": 461, "capped_exact": 3, "first_errors": 502, "first_exact": 3, "questions": 39, "top5_exact": 14, "top5_fn": 28, "top5_fp": 146},
+      "single_set": {"actions": 5386, "capped_errors": 0, "capped_exact": 86, "first_errors": 0, "first_exact": 86, "questions": 86, "top5_exact": 86, "top5_fn": 0, "top5_fp": 0}
+    },
+    "by_move_size": {
+      "0": {"actions": 161, "capped_errors": 1, "capped_exact": 160, "first_errors": 1, "first_exact": 160, "questions": 161, "top5_exact": 161, "top5_fn": 0, "top5_fp": 0},
+      "1": {"actions": 1252, "capped_errors": 64, "capped_exact": 122, "first_errors": 67, "first_exact": 119, "questions": 161, "top5_exact": 148, "top5_fn": 5, "top5_fp": 10},
+      "2": {"actions": 8604, "capped_errors": 730, "capped_exact": 89, "first_errors": 791, "first_exact": 89, "questions": 161, "top5_exact": 122, "top5_fn": 110, "top5_fp": 136}
+    },
+    "eligible": {"actions": 10017, "capped_errors": 795, "capped_exact": 89, "first_errors": 859, "first_exact": 89, "questions": 161, "top5_exact": 122, "top5_fn": 115, "top5_fp": 146},
+    "overlapping": {"alternatives": 58, "empty_success": 39, "full_failure": 0, "nonmonotone": 47, "single_set": 86},
+    "primary": {"alternatives": 36, "empty_success": 39, "full_failure": 0, "nonmonotone": 39, "single_set": 86},
+    "totals": {"d2_calls": 1174, "d2_positions": 5092, "events": 6898, "questions": 200, "subsets": 48644},
+    "window_sizes": {"2": 1, "4": 4, "6": 7, "8": 188}
+  },
+  "post_hoc": true,
+  "qa2": {
+    "by_kind": {
+      "alternatives": {"actions": 2124, "capped_errors": 334, "capped_exact": 0, "first_errors": 357, "first_exact": 0, "questions": 36, "top5_exact": 22, "top5_fn": 87, "top5_fp": 0},
+      "nonmonotone": {"actions": 1597, "capped_errors": 411, "capped_exact": 0, "first_errors": 452, "first_exact": 0, "questions": 25, "top5_exact": 6, "top5_fn": 24, "top5_fp": 125},
+      "single_set": {"actions": 1404, "capped_errors": 0, "capped_exact": 24, "first_errors": 0, "first_exact": 24, "questions": 24, "top5_exact": 24, "top5_fn": 0, "top5_fp": 0}
+    },
+    "by_move_size": {
+      "0": {"actions": 85, "capped_errors": 1, "capped_exact": 84, "first_errors": 1, "first_exact": 84, "questions": 85, "top5_exact": 85, "top5_fn": 0, "top5_fp": 0},
+      "1": {"actions": 648, "capped_errors": 61, "capped_exact": 49, "first_errors": 64, "first_exact": 46, "questions": 85, "top5_exact": 73, "top5_fn": 5, "top5_fp": 9},
+      "2": {"actions": 4392, "capped_errors": 683, "capped_exact": 24, "first_errors": 744, "first_exact": 24, "questions": 85, "top5_exact": 52, "top5_fn": 106, "top5_fp": 116}
+    },
+    "eligible": {"actions": 5125, "capped_errors": 745, "capped_exact": 24, "first_errors": 809, "first_exact": 24, "questions": 85, "top5_exact": 52, "top5_fn": 111, "top5_fp": 125},
+    "overlapping": {"alternatives": 51, "empty_success": 15, "full_failure": 0, "nonmonotone": 32, "single_set": 24},
+    "primary": {"alternatives": 36, "empty_success": 15, "full_failure": 0, "nonmonotone": 25, "single_set": 24},
+    "totals": {"d2_calls": 614, "d2_positions": 2516, "events": 1604, "questions": 100, "subsets": 23284},
+    "window_sizes": {"2": 1, "4": 3, "6": 7, "8": 89}
+  },
+  "qa3": {
+    "by_kind": {
+      "nonmonotone": {"actions": 910, "capped_errors": 50, "capped_exact": 3, "first_errors": 50, "first_exact": 3, "questions": 14, "top5_exact": 8, "top5_fn": 4, "top5_fp": 21},
+      "single_set": {"actions": 3982, "capped_errors": 0, "capped_exact": 62, "first_errors": 0, "first_exact": 62, "questions": 62, "top5_exact": 62, "top5_fn": 0, "top5_fp": 0}
+    },
+    "by_move_size": {
+      "0": {"actions": 76, "capped_errors": 0, "capped_exact": 76, "first_errors": 0, "first_exact": 76, "questions": 76, "top5_exact": 76, "top5_fn": 0, "top5_fp": 0},
+      "1": {"actions": 604, "capped_errors": 3, "capped_exact": 73, "first_errors": 3, "first_exact": 73, "questions": 76, "top5_exact": 75, "top5_fn": 0, "top5_fp": 1},
+      "2": {"actions": 4212, "capped_errors": 47, "capped_exact": 65, "first_errors": 47, "first_exact": 65, "questions": 76, "top5_exact": 70, "top5_fn": 4, "top5_fp": 20}
+    },
+    "eligible": {"actions": 4892, "capped_errors": 50, "capped_exact": 65, "first_errors": 50, "first_exact": 65, "questions": 76, "top5_exact": 70, "top5_fn": 4, "top5_fp": 21},
+    "overlapping": {"alternatives": 7, "empty_success": 24, "full_failure": 0, "nonmonotone": 15, "single_set": 62},
+    "primary": {"alternatives": 0, "empty_success": 24, "full_failure": 0, "nonmonotone": 14, "single_set": 62},
+    "totals": {"d2_calls": 560, "d2_positions": 2576, "events": 5294, "questions": 100, "subsets": 25360},
+    "window_sizes": {"4": 1, "8": 99}
+  }
+}
