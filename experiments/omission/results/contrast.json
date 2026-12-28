@@ -1,0 +1,739 @@
+{
+  "counterexamples": [
+    {
+      "goals": [
+        [
+          "door",
+          "yellow"
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "ball",
+          "green"
+        ],
+        [
+          "key",
+          null
+        ]
+      ],
+      "hits": [
+        [
+          4,
+          30,
+          31,
+          64,
+          65
+        ],
+        [
+          70
+        ],
+        [
+          35
+        ],
+        [
+          70
+        ]
+      ],
+      "last_planned_step": 70,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the green ball and go to a key after you go to a yellow door and go to a key",
+      "seed": 491177,
+      "switch": 70
+    },
+    {
+      "goals": [
+        [
+          "key",
+          "blue"
+        ],
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "ball",
+          "red"
+        ]
+      ],
+      "hits": [
+        [
+          6
+        ],
+        [
+          92
+        ],
+        [
+          89
+        ],
+        [
+          92
+        ]
+      ],
+      "last_planned_step": 92,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the yellow ball and go to a red ball after you go to the blue key and go to a red ball",
+      "seed": 491191,
+      "switch": 92
+    },
+    {
+      "goals": [
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "key",
+          "blue"
+        ]
+      ],
+      "hits": [
+        [
+          5
+        ],
+        [
+          115
+        ],
+        [
+          5
+        ],
+        [
+          133
+        ]
+      ],
+      "last_planned_step": 133,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a red ball and go to the blue key after you go to a red ball and go to a green key",
+      "seed": 491353,
+      "switch": 115
+    },
+    {
+      "goals": [
+        [
+          "door",
+          null
+        ],
+        [
+          "door",
+          "grey"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "box",
+          "red"
+        ]
+      ],
+      "hits": [
+        [
+          1,
+          11,
+          12,
+          21,
+          22,
+          41,
+          42,
+          58,
+          59
+        ],
+        [
+          58,
+          59
+        ],
+        [
+          46
+        ],
+        [
+          65
+        ]
+      ],
+      "last_planned_step": 65,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a door and go to the grey door, then go to a green key and go to the red box",
+      "seed": 491359,
+      "switch": 58
+    },
+    {
+      "goals": [
+        [
+          "box",
+          "red"
+        ],
+        [
+          "box",
+          "yellow"
+        ],
+        [
+          "door",
+          "yellow"
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "hits": [
+        [
+          152
+        ],
+        [
+          165
+        ],
+        [
+          145,
+          146,
+          158
+        ],
+        [
+          203
+        ]
+      ],
+      "last_planned_step": 203,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the red box and go to a yellow box, then go to the yellow door and go to the purple box",
+      "seed": 491630,
+      "switch": 165
+    },
+    {
+      "goals": [
+        [
+          "box",
+          "green"
+        ],
+        [
+          "door",
+          null
+        ],
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "key",
+          "blue"
+        ]
+      ],
+      "hits": [
+        [
+          8
+        ],
+        [
+          21,
+          22,
+          30,
+          44,
+          45,
+          56,
+          57,
+          72,
+          73
+        ],
+        [
+          12
+        ],
+        [
+          78
+        ]
+      ],
+      "last_planned_step": 78,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a red ball and go to a blue key after you go to a green box and go to a door",
+      "seed": 491635,
+      "switch": 21
+    },
+    {
+      "goals": [
+        [
+          "ball",
+          "blue"
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "door",
+          "yellow"
+        ],
+        [
+          "ball",
+          "red"
+        ]
+      ],
+      "hits": [
+        [
+          82
+        ],
+        [
+          155
+        ],
+        [
+          23,
+          24,
+          105,
+          149
+        ],
+        [
+          184
+        ]
+      ],
+      "last_planned_step": 184,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the yellow door and go to a red ball after you go to the blue ball and go to the red key",
+      "seed": 491867,
+      "switch": 155
+    },
+    {
+      "goals": [
+        [
+          "key",
+          "grey"
+        ],
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "key",
+          "grey"
+        ],
+        [
+          "key",
+          "yellow"
+        ]
+      ],
+      "hits": [
+        [
+          84,
+          94
+        ],
+        [
+          159
+        ],
+        [
+          84,
+          94
+        ],
+        [
+          159
+        ]
+      ],
+      "last_planned_step": 159,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the grey key and go to the yellow key, then go to the grey key and go to the yellow key",
+      "seed": 491997,
+      "switch": 159
+    },
+    {
+      "goals": [
+        [
+          "key",
+          "grey"
+        ],
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "hits": [
+        [
+          93
+        ],
+        [
+          105
+        ],
+        [
+          87,
+          88,
+          98
+        ],
+        [
+          105
+        ]
+      ],
+      "last_planned_step": 105,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the purple door and go to the purple box after you go to the grey key and go to the purple box",
+      "seed": 492226,
+      "switch": 105
+    },
+    {
+      "goals": [
+        [
+          "box",
+          null
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "box",
+          "blue"
+        ],
+        [
+          "key",
+          "green"
+        ]
+      ],
+      "hits": [
+        [
+          5,
+          63,
+          136
+        ],
+        [
+          169
+        ],
+        [
+          136
+        ],
+        [
+          169
+        ]
+      ],
+      "last_planned_step": 169,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a box and go to the green key, then go to a blue box and go to the green key",
+      "seed": 492287,
+      "switch": 169
+    },
+    {
+      "goals": [
+        [
+          "door",
+          null
+        ],
+        [
+          "ball",
+          "green"
+        ],
+        [
+          "key",
+          "blue"
+        ],
+        [
+          "ball",
+          "green"
+        ]
+      ],
+      "hits": [
+        [
+          8,
+          18,
+          19,
+          38,
+          39,
+          52,
+          53,
+          69,
+          82,
+          91,
+          101,
+          102,
+          112,
+          113,
+          132,
+          133,
+          151,
+          152
+        ],
+        [
+          155
+        ],
+        [
+          57
+        ],
+        [
+          155
+        ]
+      ],
+      "last_planned_step": 155,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a door and go to the green ball, then go to a blue key and go to the green ball",
+      "seed": 492593,
+      "switch": 155
+    },
+    {
+      "goals": [
+        [
+          "door",
+          "grey"
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "door",
+          "blue"
+        ]
+      ],
+      "hits": [
+        [
+          10,
+          24,
+          25
+        ],
+        [
+          60,
+          63
+        ],
+        [
+          17
+        ],
+        [
+          65
+        ]
+      ],
+      "last_planned_step": 65,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a purple door and go to a blue door after you go to a grey door and go to a key",
+      "seed": 492730,
+      "switch": 60
+    },
+    {
+      "goals": [
+        [
+          "door",
+          null
+        ],
+        [
+          "key",
+          "blue"
+        ],
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "key",
+          "blue"
+        ]
+      ],
+      "hits": [
+        [
+          10,
+          20,
+          21,
+          34,
+          35,
+          50,
+          51,
+          66,
+          67,
+          71,
+          72,
+          87,
+          88,
+          106,
+          107
+        ],
+        [
+          113
+        ],
+        [
+          44
+        ],
+        [
+          113
+        ]
+      ],
+      "last_planned_step": 113,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to a yellow key and go to a blue key after you go to a door and go to a blue key",
+      "seed": 492782,
+      "switch": 113
+    },
+    {
+      "goals": [
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "door",
+          "red"
+        ],
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "door",
+          "red"
+        ]
+      ],
+      "hits": [
+        [
+          84
+        ],
+        [
+          161
+        ],
+        [
+          111
+        ],
+        [
+          161
+        ]
+      ],
+      "last_planned_step": 161,
+      "missing_after_switch": [
+        2
+      ],
+      "mission": "go to the purple box and go to the red door, then go to the red ball and go to the red door",
+      "seed": 492924,
+      "switch": 161
+    }
+  ],
+  "longest": {
+    "goals": [
+      [
+        "ball",
+        "green"
+      ],
+      [
+        "door",
+        "blue"
+      ],
+      [
+        "key",
+        "purple"
+      ],
+      [
+        "key",
+        "yellow"
+      ]
+    ],
+    "hits": [
+      [
+        121
+      ],
+      [
+        11,
+        12,
+        149
+      ],
+      [
+        126
+      ],
+      [
+        153
+      ]
+    ],
+    "last_planned_step": 153,
+    "missing_after_switch": [],
+    "mission": "go to the purple key and go to the yellow key after you go to the green ball and go to the blue door",
+    "seed": 492184,
+    "switch": 121
+  },
+  "single": {
+    "1714": {
+      "failures": 0,
+      "n": 328,
+      "rule": [
+        3,
+        5,
+        3,
+        2
+      ],
+      "saved": 0,
+      "skips": 28,
+      "wrong": 47
+    },
+    "1718": {
+      "failures": 0,
+      "n": 328,
+      "rule": [
+        3,
+        5,
+        3,
+        6
+      ],
+      "saved": 111,
+      "skips": 49,
+      "wrong": 26
+    },
+    "1722": {
+      "failures": 0,
+      "n": 328,
+      "rule": [
+        3,
+        5,
+        3,
+        10
+      ],
+      "saved": 0,
+      "skips": 28,
+      "wrong": 47
+    },
+    "1726": {
+      "failures": 0,
+      "n": 328,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "saved": 347,
+      "skips": 75,
+      "wrong": 0
+    }
+  }
+}

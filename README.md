@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [BabyAI omission study](docs/research/omission/) finds four update
+rules that fit every single-goal demonstration equally well. Transferred
+to longer tasks, they save 0, 111, 0 and 347 actions. Withholding a planned
+subgoal during training identifies the persistent rule from task outcomes.
+Shorter parallel tasks and budget-matched policy search recover it too.
+
 The [BabyAI progress study](docs/research/errands/) exhibits two histories
 with the same map and the same last 85 actions and observations. The unique
 shortest next actions are opposite turns. On 2,048 separate GoToSeq missions,
