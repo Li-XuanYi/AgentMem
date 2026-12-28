@@ -4,6 +4,8 @@
 
 [候选原文](CANDIDATES.md) · [上一批 21 项及 5 项试验](../decision-memory/) · [R2 推导、复核和复现](../../../experiments/credit_tests/acquisition/) · [C1 封存比较](../../../experiments/credit_tests/catch_run/) · [C1 格式审计](../../../experiments/credit_tests/READOUT.md)
 
+后续的 [X1 跨房间重复分歧](REVERSALS.md) 单独评审，综合中位数 6，未进入环境实验。该页给出期望消元界、反例和有限枚举核对。
+
 ## 评审怎样改变了实验
 
 ARIS research-review 使用三个全新上下文。评审只收到相同的候选材料和评分要求，未获得讨论历史、其他评审的分数或本轮实验结果。三者来自同一模型家族，意见可能相关。记录为 `review_independence: same-family`，`acceptance_status: provisional`。各列依次为架构新颖性、方法新颖性、综合试验价值，每项满分 10。只有最后一项的中位数达到 7 才进入实验。新颖性目标仍是两项都达到 8。计划和复核约定在本地分阶段固定，随结果一并入库，未做公开预注册。
