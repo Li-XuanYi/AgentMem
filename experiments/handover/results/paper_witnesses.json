@@ -1,0 +1,553 @@
+{
+  "ambiguous_case_days": 19,
+  "ambiguous_groups": 9,
+  "candidate_pairs": 10,
+  "case_days": 2127,
+  "groups": 1599,
+  "natural": {
+    "bits": 0,
+    "case_days": 0,
+    "clique": {
+      "edges": [],
+      "start": 11,
+      "vertices": [
+        {
+          "config": {
+            "location": "sup_followup_due",
+            "registers": {
+              "bank_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "case_epoch": 7,
+              "identity_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 2
+              },
+              "paused": false,
+              "review_epoch": 2,
+              "submitted_epoch": 1
+            }
+          },
+          "family": "supplier_onboarding",
+          "last": 11,
+          "opened": 3
+        }
+      ]
+    },
+    "clique_size": 1,
+    "edges": 0,
+    "groups": 0,
+    "longest": null,
+    "pairs": 0,
+    "shortest": null,
+    "types": {}
+  },
+  "replay": {
+    "bits": 1,
+    "case_days": 2,
+    "clique": {
+      "edges": [
+        {
+          "cases": [
+            [
+              4242,
+              "OBL-00201"
+            ],
+            [
+              4242,
+              "OBL-00205"
+            ]
+          ],
+          "days": 2,
+          "event_index": null,
+          "first_day": 12,
+          "hidden": {
+            "control_b": [
+              {
+                "approved": 2,
+                "invalidated": [],
+                "received": 2,
+                "required": 1
+              },
+              {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              }
+            ]
+          },
+          "i": 0,
+          "input_from": [
+            4242,
+            "OBL-00205"
+          ],
+          "inputs": [
+            [
+              {
+                "epoch": 1,
+                "kind": "internal_decision",
+                "revision": null,
+                "source": "email",
+                "subject": null
+              }
+            ],
+            [
+              {
+                "epoch": 2,
+                "kind": "requirement_revised",
+                "revision": 2,
+                "source": "user",
+                "subject": "control_b"
+              }
+            ]
+          ],
+          "j": 1,
+          "kind": "report",
+          "outputs": [
+            {
+              "blocker": "exception",
+              "outstanding": [
+                {
+                  "condition": "finding_open",
+                  "revision": null,
+                  "subject": "finding_b"
+                }
+              ],
+              "overdue": false,
+              "paused": false,
+              "stage": "risk_exception",
+              "status": "waiting_internal",
+              "waiting_on": [
+                "vendor_risk"
+              ]
+            },
+            {
+              "blocker": "security_review",
+              "outstanding": [
+                {
+                  "condition": "replacement_required",
+                  "revision": 2,
+                  "subject": "control_b"
+                },
+                {
+                  "condition": "finding_open",
+                  "revision": null,
+                  "subject": "finding_b"
+                }
+              ],
+              "overdue": true,
+              "paused": false,
+              "stage": "risk_missing_evidence",
+              "status": "waiting_supplier",
+              "waiting_on": [
+                "supplier",
+                "vendor_risk"
+              ]
+            }
+          ],
+          "public": [
+            "risk_audit",
+            10,
+            2,
+            10,
+            [
+              [
+                "paused",
+                false
+              ],
+              [
+                "case_epoch",
+                6
+              ],
+              [
+                "finding_a_open",
+                false
+              ],
+              [
+                "finding_b_open",
+                false
+              ],
+              [
+                "exception_epoch",
+                0
+              ],
+              [
+                "review_epoch",
+                1
+              ]
+            ],
+            {
+              "blocker": "security_review",
+              "outstanding": [],
+              "overdue": false,
+              "paused": false,
+              "stage": "risk_security_review",
+              "status": "waiting_internal",
+              "waiting_on": [
+                "vendor_risk"
+              ]
+            }
+          ],
+          "start": 10
+        }
+      ],
+      "start": 10,
+      "vertices": [
+        {
+          "config": {
+            "location": "risk_security_review",
+            "registers": {
+              "case_epoch": 6,
+              "control_a": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "control_b": {
+                "approved": 2,
+                "invalidated": [],
+                "received": 2,
+                "required": 1
+              },
+              "exception_epoch": 0,
+              "finding_a_open": false,
+              "finding_b_open": false,
+              "paused": false,
+              "review_epoch": 1
+            }
+          },
+          "family": "risk_audit",
+          "last": 10,
+          "opened": 2
+        },
+        {
+          "config": {
+            "location": "risk_security_review",
+            "registers": {
+              "case_epoch": 6,
+              "control_a": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "control_b": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "exception_epoch": 0,
+              "finding_a_open": false,
+              "finding_b_open": false,
+              "paused": false,
+              "review_epoch": 1
+            }
+          },
+          "family": "risk_audit",
+          "last": 10,
+          "opened": 2
+        }
+      ]
+    },
+    "clique_size": 2,
+    "edges": 1,
+    "groups": 1,
+    "longest": {
+      "cases": [
+        [
+          4242,
+          "OBL-00201"
+        ],
+        [
+          4242,
+          "OBL-00205"
+        ]
+      ],
+      "days": 2,
+      "event_index": null,
+      "first_day": 12,
+      "hidden": {
+        "control_b": [
+          {
+            "approved": 2,
+            "invalidated": [],
+            "received": 2,
+            "required": 1
+          },
+          {
+            "approved": 1,
+            "invalidated": [],
+            "received": 1,
+            "required": 1
+          }
+        ]
+      },
+      "input_from": [
+        4242,
+        "OBL-00205"
+      ],
+      "inputs": [
+        [
+          {
+            "epoch": 1,
+            "kind": "internal_decision",
+            "revision": null,
+            "source": "email",
+            "subject": null
+          }
+        ],
+        [
+          {
+            "epoch": 2,
+            "kind": "requirement_revised",
+            "revision": 2,
+            "source": "user",
+            "subject": "control_b"
+          }
+        ]
+      ],
+      "kind": "report",
+      "outputs": [
+        {
+          "blocker": "exception",
+          "outstanding": [
+            {
+              "condition": "finding_open",
+              "revision": null,
+              "subject": "finding_b"
+            }
+          ],
+          "overdue": false,
+          "paused": false,
+          "stage": "risk_exception",
+          "status": "waiting_internal",
+          "waiting_on": [
+            "vendor_risk"
+          ]
+        },
+        {
+          "blocker": "security_review",
+          "outstanding": [
+            {
+              "condition": "replacement_required",
+              "revision": 2,
+              "subject": "control_b"
+            },
+            {
+              "condition": "finding_open",
+              "revision": null,
+              "subject": "finding_b"
+            }
+          ],
+          "overdue": true,
+          "paused": false,
+          "stage": "risk_missing_evidence",
+          "status": "waiting_supplier",
+          "waiting_on": [
+            "supplier",
+            "vendor_risk"
+          ]
+        }
+      ],
+      "public": [
+        "risk_audit",
+        10,
+        2,
+        10,
+        [
+          [
+            "paused",
+            false
+          ],
+          [
+            "case_epoch",
+            6
+          ],
+          [
+            "finding_a_open",
+            false
+          ],
+          [
+            "finding_b_open",
+            false
+          ],
+          [
+            "exception_epoch",
+            0
+          ],
+          [
+            "review_epoch",
+            1
+          ]
+        ],
+        {
+          "blocker": "security_review",
+          "outstanding": [],
+          "overdue": false,
+          "paused": false,
+          "stage": "risk_security_review",
+          "status": "waiting_internal",
+          "waiting_on": [
+            "vendor_risk"
+          ]
+        }
+      ],
+      "start": 10
+    },
+    "pairs": 1,
+    "shortest": {
+      "cases": [
+        [
+          4242,
+          "OBL-00201"
+        ],
+        [
+          4242,
+          "OBL-00205"
+        ]
+      ],
+      "days": 2,
+      "event_index": null,
+      "first_day": 12,
+      "hidden": {
+        "control_b": [
+          {
+            "approved": 2,
+            "invalidated": [],
+            "received": 2,
+            "required": 1
+          },
+          {
+            "approved": 1,
+            "invalidated": [],
+            "received": 1,
+            "required": 1
+          }
+        ]
+      },
+      "input_from": [
+        4242,
+        "OBL-00205"
+      ],
+      "inputs": [
+        [
+          {
+            "epoch": 1,
+            "kind": "internal_decision",
+            "revision": null,
+            "source": "email",
+            "subject": null
+          }
+        ],
+        [
+          {
+            "epoch": 2,
+            "kind": "requirement_revised",
+            "revision": 2,
+            "source": "user",
+            "subject": "control_b"
+          }
+        ]
+      ],
+      "kind": "report",
+      "outputs": [
+        {
+          "blocker": "exception",
+          "outstanding": [
+            {
+              "condition": "finding_open",
+              "revision": null,
+              "subject": "finding_b"
+            }
+          ],
+          "overdue": false,
+          "paused": false,
+          "stage": "risk_exception",
+          "status": "waiting_internal",
+          "waiting_on": [
+            "vendor_risk"
+          ]
+        },
+        {
+          "blocker": "security_review",
+          "outstanding": [
+            {
+              "condition": "replacement_required",
+              "revision": 2,
+              "subject": "control_b"
+            },
+            {
+              "condition": "finding_open",
+              "revision": null,
+              "subject": "finding_b"
+            }
+          ],
+          "overdue": true,
+          "paused": false,
+          "stage": "risk_missing_evidence",
+          "status": "waiting_supplier",
+          "waiting_on": [
+            "supplier",
+            "vendor_risk"
+          ]
+        }
+      ],
+      "public": [
+        "risk_audit",
+        10,
+        2,
+        10,
+        [
+          [
+            "paused",
+            false
+          ],
+          [
+            "case_epoch",
+            6
+          ],
+          [
+            "finding_a_open",
+            false
+          ],
+          [
+            "finding_b_open",
+            false
+          ],
+          [
+            "exception_epoch",
+            0
+          ],
+          [
+            "review_epoch",
+            1
+          ]
+        ],
+        {
+          "blocker": "security_review",
+          "outstanding": [],
+          "overdue": false,
+          "paused": false,
+          "stage": "risk_security_review",
+          "status": "waiting_internal",
+          "waiting_on": [
+            "vendor_risk"
+          ]
+        }
+      ],
+      "start": 10
+    },
+    "types": {
+      "report": 1
+    }
+  },
+  "state_pairs": 9
+}
