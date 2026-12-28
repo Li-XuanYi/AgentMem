@@ -46,9 +46,10 @@ def play(env, seed, mode, *, probe=False, collect=False):
     bot = BabyAIBot(env)
     goals = tuple(reversed(bot.stack))
     assert tuple((g.datum.type, g.datum.color) for g in goals) == program.targets
-    applicable = widths[0] == 2 and (probe or len(widths) == 2)
+    pair = widths[0] == 2
+    applicable = pair and (probe or len(widths) == 2)
     single = widths == (1,)
-    target = encode(program.targets[int(applicable)])
+    target = encode(program.targets[int(pair)])
     actions, hits = bytearray(), []
     state = states = prefix = before = 0
     cut = prev = None
@@ -88,10 +89,10 @@ def play(env, seed, mode, *, probe=False, collect=False):
                 state = state or bool(program.matches(*face(obs)) & 2)
         # Evaluator: no access from the controller. Read B only after acting.
         if collect and not empty:
-            if single or applicable:
+            if single or pair:
                 before |= states
                 states = update(states, observe(obs["image"], target))
-            if applicable:
+            if pair:
                 primary = w.instrs
                 if isinstance(primary, verifier.BeforeInstr):
                     primary = primary.instr_a

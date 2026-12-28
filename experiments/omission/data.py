@@ -25,7 +25,7 @@ def write(path, obj):
 
 def training(env, seed, pool):
     single = pool == "single"
-    p = play(env, seed, "expert" if single else "omit", probe=True, collect=True)
+    p = play(env, seed, "expert" if single else "omit", probe=not single, collect=True)
     e = p if single else play(env, seed, "expert", collect=True)
     assert e.layout == p.layout and p.actions[:p.cut] == e.actions[:p.cut]
     if not p.called:
@@ -55,7 +55,8 @@ def main(dev=False):
     count = 8 if dev else 512
     start, stop = (10000, 11000) if dev else (481000, 490000)
     pools = {k: [] for k in POOLS.values()}
-    spent = {"screen": 0, "branches": 0, "steps": 0}
+    spent = {"screen": 0, "branches": 0, "steps": 0,
+             "by_pool": {k: dict(screen=0, branches=0, steps=0) for k in pools}}
     with ProcessPoolExecutor(int(os.getenv("AGENTMEM_WORKERS", "8"))) as workers:
         while start < stop:
             active = [k for k, v in pools.items() if len(v) < count]
@@ -67,11 +68,14 @@ def main(dev=False):
                 for r in result:
                     bucket = pools[r["pool"]]
                     branches = ["probe"] if r["pool"] == "single" else ["probe", "expert"]
-                    spent["branches"] += len(branches)
-                    spent["steps"] += sum(r[k]["steps"] for k in branches)
+                    for entry in (spent, spent["by_pool"][r["pool"]]):
+                        entry["branches"] += len(branches)
+                        entry["steps"] += sum(r[k]["steps"] for k in branches)
                     if len(bucket) < count:
                         bucket.append(r)
             spent["screen"] += end - start
+            for pool in active:
+                spent["by_pool"][pool]["screen"] += end - start
             start = end
             print(start, {k: len(v) for k, v in pools.items()}, flush=True)
     assert all(len(v) == count for v in pools.values())

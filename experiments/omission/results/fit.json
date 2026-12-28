@@ -2870,6 +2870,23 @@
   },
   "spent": {
     "branches": 2803,
+    "by_pool": {
+      "later": {
+        "branches": 1080,
+        "screen": 6144,
+        "steps": 20405
+      },
+      "pair": {
+        "branches": 1050,
+        "screen": 1536,
+        "steps": 12546
+      },
+      "single": {
+        "branches": 673,
+        "screen": 2048,
+        "steps": 6675
+      }
+    },
     "screen": 6144,
     "steps": 39626
   },
