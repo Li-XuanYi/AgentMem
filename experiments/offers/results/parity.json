@@ -1,0 +1,9 @@
+{
+  "seed_range": [
+    0,
+    99
+  ],
+  "equal_dialogues": 100,
+  "equal_turns": 530,
+  "successes": 96
+}

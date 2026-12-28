@@ -1,0 +1,122 @@
+{
+  "costs": {
+    "direct": {
+      "runs": 119,
+      "turns": 888
+    },
+    "local": {
+      "runs": 123,
+      "turns": 890
+    },
+    "logical_full_rules": 22016,
+    "prefix": 496,
+    "shared": {
+      "runs": 512,
+      "turns": 2758
+    },
+    "unlimited": {
+      "runs": 123,
+      "turns": 926
+    }
+  },
+  "gate_bytes": 5,
+  "goals": 501,
+  "local_events": {
+    "negative": 66,
+    "positive": 9,
+    "total": 123
+  },
+  "local_vs_joint": {
+    "actual_multiple": 0,
+    "local_sum": 9,
+    "opposite": 0,
+    "seeds": 9,
+    "unequal": 0,
+    "whole_gain": 9
+  },
+  "n": 512,
+  "policies": {
+    "always": "*",
+    "direct": "same",
+    "known": "same",
+    "local": "same",
+    "official": "",
+    "placebo": "day",
+    "unlimited": "same"
+  },
+  "ranking": {
+    "direct": {
+      "positive": 10,
+      "same": [
+        9,
+        9,
+        9
+      ],
+      "score": [
+        9,
+        9,
+        9
+      ],
+      "selected": "same",
+      "tied": [
+        "same"
+      ],
+      "words": 43
+    },
+    "local": {
+      "positive": 10,
+      "same": [
+        9,
+        9,
+        9
+      ],
+      "score": [
+        9,
+        9,
+        9
+      ],
+      "selected": "same",
+      "tied": [
+        "same"
+      ],
+      "words": 43
+    },
+    "placebo": {
+      "positive": 1,
+      "same": [
+        -4,
+        1,
+        9
+      ],
+      "score": [
+        1,
+        1,
+        2
+      ],
+      "selected": "day",
+      "tied": [
+        "day"
+      ],
+      "words": 43
+    },
+    "unlimited": {
+      "positive": 10,
+      "same": [
+        9,
+        9,
+        9
+      ],
+      "score": [
+        9,
+        9,
+        9
+      ],
+      "selected": "same",
+      "tied": [
+        "same"
+      ],
+      "words": 43
+    }
+  },
+  "seeds_with_candidates": 109
+}

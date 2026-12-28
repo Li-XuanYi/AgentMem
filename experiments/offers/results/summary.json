@@ -1,0 +1,510 @@
+{
+  "revision": "b014b81fcb1ff74f54681917eee39c14c87af3e5",
+  "start": 421000,
+  "seeds": 1024,
+  "unique_goals": 999,
+  "largest_group": 10,
+  "methods": {
+    "official": {
+      "n": 1024,
+      "totals": {
+        "success": 992,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 881,
+        "wrong_row": 679,
+        "wrong_value": 642,
+        "ref": 240,
+        "ref_bad": 184,
+        "contact": 568,
+        "contact_bad": 437,
+        "after_one": 760,
+        "after_more": 121,
+        "initial_diff": 0,
+        "internal_differences": 240,
+        "invalidations": 71,
+        "changed": 0,
+        "split": 0,
+        "vs_internal": 0,
+        "vs_sticky": 0,
+        "gap": 0,
+        "write": 0,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1204,
+        "missing_target": 3,
+        "unknown": 3,
+        "unattributed": 0
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 0,
+      "episodes_reads": 639,
+      "episodes_wrong_value": 500,
+      "episodes_wrong_row": 523,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 119,
+      "episodes_ref_bad": 181,
+      "episodes_contact_bad": 392,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 0,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 510
+    },
+    "spoken": {
+      "n": 1024,
+      "totals": {
+        "success": 991,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 881,
+        "wrong_row": 0,
+        "wrong_value": 0,
+        "ref": 240,
+        "ref_bad": 0,
+        "contact": 568,
+        "contact_bad": 0,
+        "after_one": 760,
+        "after_more": 121,
+        "initial_diff": 0,
+        "internal_differences": 240,
+        "invalidations": 71,
+        "changed": 642,
+        "split": 1572,
+        "vs_internal": 0,
+        "vs_sticky": 1075,
+        "gap": 507,
+        "write": 1065,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1204,
+        "missing_target": 3,
+        "unknown": 3,
+        "unattributed": 0
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 500,
+      "episodes_reads": 639,
+      "episodes_wrong_value": 0,
+      "episodes_wrong_row": 0,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 119,
+      "episodes_ref_bad": 0,
+      "episodes_contact_bad": 0,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 553,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 991
+    },
+    "internal": {
+      "n": 1024,
+      "totals": {
+        "success": 991,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 881,
+        "wrong_row": 0,
+        "wrong_value": 0,
+        "ref": 240,
+        "ref_bad": 0,
+        "contact": 568,
+        "contact_bad": 0,
+        "after_one": 760,
+        "after_more": 121,
+        "initial_diff": 0,
+        "internal_differences": 240,
+        "invalidations": 71,
+        "changed": 642,
+        "split": 1572,
+        "vs_internal": 0,
+        "vs_sticky": 0,
+        "gap": 0,
+        "write": 0,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1204,
+        "missing_target": 3,
+        "unknown": 3,
+        "unattributed": 0
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 500,
+      "episodes_reads": 639,
+      "episodes_wrong_value": 0,
+      "episodes_wrong_row": 0,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 119,
+      "episodes_ref_bad": 0,
+      "episodes_contact_bad": 0,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 0,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 991
+    },
+    "first": {
+      "n": 1024,
+      "totals": {
+        "success": 992,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 885,
+        "wrong_row": 0,
+        "wrong_value": 0,
+        "ref": 243,
+        "ref_bad": 0,
+        "contact": 570,
+        "contact_bad": 0,
+        "after_one": 761,
+        "after_more": 124,
+        "initial_diff": 518,
+        "internal_differences": 240,
+        "invalidations": 59,
+        "changed": 0,
+        "split": 1075,
+        "vs_internal": 0,
+        "vs_sticky": 0,
+        "gap": 0,
+        "write": 0,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1209,
+        "missing_target": 4,
+        "unknown": 0,
+        "unattributed": 0
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 553,
+      "episodes_reads": 642,
+      "episodes_wrong_value": 0,
+      "episodes_wrong_row": 0,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 121,
+      "episodes_ref_bad": 0,
+      "episodes_contact_bad": 0,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 0,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 992
+    },
+    "sticky": {
+      "n": 1024,
+      "totals": {
+        "success": 992,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 885,
+        "wrong_row": 0,
+        "wrong_value": 0,
+        "ref": 243,
+        "ref_bad": 0,
+        "contact": 570,
+        "contact_bad": 0,
+        "after_one": 761,
+        "after_more": 124,
+        "initial_diff": 518,
+        "internal_differences": 240,
+        "invalidations": 59,
+        "changed": 0,
+        "split": 1075,
+        "vs_internal": 0,
+        "vs_sticky": 0,
+        "gap": 0,
+        "write": 0,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1209,
+        "missing_target": 4,
+        "unknown": 0,
+        "unattributed": 0
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 553,
+      "episodes_reads": 642,
+      "episodes_wrong_value": 0,
+      "episodes_wrong_row": 0,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 121,
+      "episodes_ref_bad": 0,
+      "episodes_contact_bad": 0,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 0,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 992
+    },
+    "wrong": {
+      "n": 1024,
+      "totals": {
+        "success": 991,
+        "complete": 1003,
+        "done": 1024,
+        "turns": 5576,
+        "lookups": 4351,
+        "offers": 915,
+        "reads": 879,
+        "wrong_row": 876,
+        "wrong_value": 831,
+        "ref": 240,
+        "ref_bad": 240,
+        "contact": 566,
+        "contact_bad": 554,
+        "after_one": 758,
+        "after_more": 121,
+        "initial_diff": 0,
+        "internal_differences": 240,
+        "invalidations": 71,
+        "changed": 607,
+        "split": 1487,
+        "vs_internal": 0,
+        "vs_sticky": 0,
+        "gap": 0,
+        "write": 0,
+        "post_terminal": 1024,
+        "internal_read_diff": 0,
+        "internal_reply_diff": 0,
+        "fields": 1201,
+        "missing_target": 3,
+        "unknown": 3,
+        "unattributed": 3
+      },
+      "book": {
+        "n": 432,
+        "value": 0.9953703703703703
+      },
+      "recall": {
+        "n": 979,
+        "value": 0.9862055547448806
+      },
+      "episodes_split": 470,
+      "episodes_reads": 639,
+      "episodes_wrong_value": 613,
+      "episodes_wrong_row": 637,
+      "episodes_internal_differences": 232,
+      "episodes_after_more": 119,
+      "episodes_ref_bad": 232,
+      "episodes_contact_bad": 481,
+      "episodes_vs_internal": 0,
+      "episodes_vs_sticky": 0,
+      "episodes_internal_read_diff": 0,
+      "episodes_internal_reply_diff": 0,
+      "joint_success": 402
+    }
+  },
+  "comparisons": {
+    "official": {
+      "primary": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0,
+        "interval": [
+          -0.0029296875,
+          0.0
+        ]
+      },
+      "joint_descriptive": {
+        "repairs": 481,
+        "harms": 0,
+        "delta": 0.4697265625,
+        "exact_p": 3.2033329522929615e-145
+      }
+    },
+    "internal": {
+      "primary": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      }
+    },
+    "first": {
+      "primary": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      }
+    },
+    "sticky": {
+      "primary": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      }
+    },
+    "wrong": {
+      "primary": {
+        "repairs": 1,
+        "harms": 1,
+        "delta": 0,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 589,
+        "harms": 0,
+        "delta": 0.5751953125,
+        "exact_p": 9.871031767461413e-178
+      }
+    },
+    "erased": {
+      "primary": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 466,
+        "harms": 0,
+        "delta": 0.455078125,
+        "exact_p": 1.0496681418073576e-140
+      }
+    },
+    "cleared": {
+      "primary": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.0009765625,
+        "exact_p": 1.0
+      },
+      "joint_descriptive": {
+        "repairs": 481,
+        "harms": 0,
+        "delta": 0.4697265625,
+        "exact_p": 3.2033329522929615e-145
+      }
+    }
+  },
+  "erased_runs": 500,
+  "first_gap": {
+    "1": 493,
+    "2": 7
+  },
+  "runs": 7144,
+  "turns": 39392,
+  "erased_action_changes": 484,
+  "strata": {
+    "0": {
+      "n": 524,
+      "versus_original": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      },
+      "versus_erasure": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      }
+    },
+    "1": {
+      "n": 493,
+      "versus_original": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.002028397565922921,
+        "exact_p": 1.0
+      },
+      "versus_erasure": {
+        "repairs": 0,
+        "harms": 1,
+        "delta": -0.002028397565922921,
+        "exact_p": 1.0
+      }
+    },
+    "2": {
+      "n": 7,
+      "versus_original": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      },
+      "versus_erasure": {
+        "repairs": 0,
+        "harms": 0,
+        "delta": 0,
+        "exact_p": 1.0
+      }
+    }
+  }
+}
