@@ -1,0 +1,72 @@
+{
+  "analysis": "post hoc",
+  "direction": "M2 nofeedback minus comparator",
+  "archive_sha256": "29a763f4441e69388ff8022d3f3600c58270efe93bafbc462354cb2cb1cbb8de",
+  "frozen_sha256": "289f527e50c78a9f0a6fb37637fe3e8ca02869fb65e7c827b7aae16bc46395c8",
+  "count_csv_sha256": "dbb473d9414bc8383104b87bf072b270501b3da78749c05638d1841c97f2cb75",
+  "csv_sha256": "ca5799d756ba3141deb3378ea004e4ed51b3d7413635c80146a7c31eb1ab8cc1",
+  "popgym": "1.0.7",
+  "numpy": "2.4.2",
+  "bits": 8,
+  "identical_destinations": 512,
+  "n": 3000,
+  "steps": 51,
+  "correct": 139500,
+  "first_error_histogram": {
+    "0": 1539,
+    "7": 73,
+    "9": 96,
+    "11": 106,
+    "13": 121,
+    "15": 82,
+    "17": 125,
+    "19": 90,
+    "20": 104,
+    "22": 93,
+    "24": 85,
+    "26": 84,
+    "28": 67,
+    "30": 67,
+    "32": 49,
+    "34": 56,
+    "36": 35,
+    "38": 54,
+    "40": 25,
+    "42": 24,
+    "44": 18,
+    "46": 7
+  },
+  "perfect": 1539,
+  "perfect_rate": 0.513,
+  "mean_return": 0.8235294117647058,
+  "bootstrap": 10000,
+  "bootstrap_seed": 1647,
+  "vs_teacher": {
+    "wins": 2962,
+    "losses": 28,
+    "ties": 10,
+    "fixed": 1539,
+    "broken": 0,
+    "perfect_delta": 0.513,
+    "mean_delta": 0.6201699346405228,
+    "first_error_mismatches": 2993,
+    "ci95": [
+      0.6127578431372549,
+      0.6274640522875816
+    ]
+  },
+  "vs_construct": {
+    "wins": 264,
+    "losses": 1164,
+    "ties": 1572,
+    "fixed": 148,
+    "broken": 215,
+    "perfect_delta": -0.022333333333333334,
+    "mean_delta": -0.044562091503267974,
+    "first_error_mismatches": 1126,
+    "ci95": [
+      -0.04767320261437909,
+      -0.041424836601307184
+    ]
+  }
+}

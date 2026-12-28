@@ -1,0 +1,42 @@
+{
+  "origin": {
+    "sources": {
+      "ConcentrationHard": "23c010fe308ce960ac08af49666423ecd200449d8743c101f4d80ff223c43f99",
+      "Deck": "bca5004bdec427461226db6484369793b2e71a17ce01e32fa83a1f8d42d2934d"
+    },
+    "versions": {
+      "popgym": "1.0.7",
+      "gymnasium": "1.2.2",
+      "numpy": "2.4.2"
+    }
+  },
+  "archive_sha256": "29a763f4441e69388ff8022d3f3600c58270efe93bafbc462354cb2cb1cbb8de",
+  "csv_sha256": "e618085306664eec71eb19997b319cbdb6780b76ae1f0afda162361124fda0ef",
+  "count": 3000,
+  "deal_seed_plus_id": 50600000,
+  "methods": {
+    "front": {
+      "actions": 266650,
+      "action_mismatches": 0,
+      "memory_mismatches": 0,
+      "label_mismatches": 0,
+      "invalid_phases": 0,
+      "reset": 3000,
+      "first": 133325,
+      "match": 74326,
+      "miss": 55999
+    },
+    "old": {
+      "actions": 271354,
+      "action_mismatches": 0,
+      "memory_mismatches": 0,
+      "label_mismatches": 0,
+      "invalid_phases": 0,
+      "reset": 3000,
+      "first": 135677,
+      "match": 74006,
+      "miss": 58671
+    }
+  },
+  "actions": 538004
+}

@@ -13,6 +13,19 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [teacher replay study](docs/research/teachers/) audits 6,000 published
+PPO-GRU demonstrations. On 3,000 identical counting streams, a seven-bit
+policy scores 0.09451 more on average. On 3,000 partially observed matching
+boards, a three-byte policy has at least 2,737 strict return wins under
+every compatible completion. The [proof](paper/teacher-replay.md)
+distinguishes the return guarantee from estimated task completion.
+
+Two theory notes study [which paths can share an address](docs/research/survival/)
+and [the price of protecting an earlier instruction](docs/research/overwrite/).
+The [deadline proof](paper/overwrite.md) gives an exact clocked optimum and
+identifies the horizons at which a stationary writer must lose. These
+proposals did not pass the gate for benchmark evaluation.
+
 The [feedback study](docs/research/recovery/) gives an optimal layered
 controller for balanced binary counting under an address budget. At seven
 bits every mean-return optimum completes 0.478% of episodes without error.

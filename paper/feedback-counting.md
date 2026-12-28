@@ -162,6 +162,17 @@ These are [sample outcomes](../experiments/recovery/results/reentry_native.json)
 
 We tested every meaningful budget for $n=1,\ldots,26$, totaling 5,876 pairs of population size and budget. All reach the predicted bound. A separate enumeration replays every balanced value string at each budget for $n\le5$. See the [implementation and reproduction guide](../experiments/recovery/).
 
+### 6.3 Subsequent comparison with public demonstrations
+
+On 3,000 [published PPO-GRU streams](teacher-replay.md), the seven-bit
+construction averages 0.297869 against 0.203359 for the archived teacher.
+All actions see exactly the same exogenous value and query sequences.
+The construction receives its own correctness feedback. Against the
+seven-bit exchange policy it increases mean return by 0.01558, with two
+newly perfect episodes and 32 that cease to be perfect. This follow-up
+supports the objective conflict on a separate archive. It is not a
+matched-training comparison.
+
 ## 7. Positioning and limits
 
 [POPGym](https://arxiv.org/abs/2303.01859) evaluates learned memory systems. Its [Table 3](https://arxiv.org/pdf/2303.01859#page=27) reports 0.509 for LSTM on CountRecallEasy using MMER. Our controller knows the law in advance and uses population expected return. This is a benchmark reference only. We did not retrain that LSTM or establish an equal-training comparison. [Limited-memory card guessing](https://arxiv.org/abs/2107.03885) and [partial-feedback card guessing](https://arxiv.org/abs/2010.05059) predict cards before revelation. [Deterministic approximate counting](https://arxiv.org/abs/2406.12149) studies a different accuracy guarantee. The argument here combines conditional exact counts, a budget of disjoint stage addresses, feedback and a uniform balanced source. We claim no new general policy-iteration or resource-allocation algorithm.

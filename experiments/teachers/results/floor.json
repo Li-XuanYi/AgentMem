@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "files": 3000,
+    "teacher": -0.8638205128205129,
+    "floor": -0.6672692307692307,
+    "gap_at_least": 0.19655128205128206,
+    "strict_wins_at_least": 2599,
+    "no_worse_at_least": 2731,
+    "unresolved_sign": 401,
+    "minimum_revealed": 10,
+    "maximum_revealed": 47,
+    "revealed_mean": 34.43666666666667,
+    "lower_mean_matches": 5.767333333333333
+  },
+  "archive": "29a763f4441e69388ff8022d3f3600c58270efe93bafbc462354cb2cb1cbb8de",
+  "window": 6,
+  "policy_lf_sha256": "0871222d04c6bc41b433ec1881bf2d3008ffc89a0e22b87fe19195493736bd4c",
+  "partition": [
+    11184810,
+    8388608
+  ]
+}
