@@ -1,0 +1,627 @@
+{
+  "origin": {
+    "sources": {
+      "ConcentrationHard": "23c010fe308ce960ac08af49666423ecd200449d8743c101f4d80ff223c43f99",
+      "Deck": "bca5004bdec427461226db6484369793b2e71a17ce01e32fa83a1f8d42d2934d"
+    },
+    "versions": {
+      "popgym": "1.0.7",
+      "gymnasium": "1.2.2",
+      "numpy": "2.4.2"
+    }
+  },
+  "first_seed": 740000,
+  "count": 512,
+  "episodes": 10752,
+  "steps": 954960,
+  "matched_paths": 1536,
+  "eager_paths": 512,
+  "reference": {
+    "eager": {
+      "complete": 1.0,
+      "flips": 83.48828125,
+      "revisits": 31.48828125,
+      "stuck": 0.0,
+      "successes": 512,
+      "return": 0.6972280649038461,
+      "held_max": 14,
+      "clean_max": 12
+    },
+    "defer": {
+      "complete": 1.0,
+      "flips": 79.8046875,
+      "revisits": 27.8046875,
+      "stuck": 0.0,
+      "successes": 512,
+      "return": 0.7326472355769231,
+      "held_max": 23,
+      "clean_max": 22
+    },
+    "cap13": {
+      "complete": 1.0,
+      "flips": 80.140625,
+      "revisits": 28.140625,
+      "stuck": 0.0,
+      "successes": 512,
+      "return": 0.7294170673076923,
+      "held_max": 15,
+      "clean_max": 13
+    }
+  },
+  "reference_pairs": {
+    "eager": {
+      "mean": 0.03541917067307692,
+      "up": 468,
+      "down": 0,
+      "repaired": 0,
+      "harmed": 0
+    },
+    "cap13": {
+      "mean": 0.003230168269230769,
+      "up": 77,
+      "down": 0,
+      "repaired": 0,
+      "harmed": 0
+    }
+  },
+  "budgets": {
+    "3": {
+      "means": {
+        "offset": {
+          "complete": 0.53125,
+          "flips": 99.82421875,
+          "revisits": 47.82421875,
+          "stuck": 0.0,
+          "commitments": 8.115234375,
+          "successes": 272,
+          "return": 0.3958082932692308
+        },
+        "identity": {
+          "complete": 0.537109375,
+          "flips": 99.86328125,
+          "revisits": 47.86328125,
+          "stuck": 0.0,
+          "commitments": 8.12109375,
+          "successes": 275,
+          "return": 0.39295372596153844
+        },
+        "implicit": {
+          "complete": 0.626953125,
+          "flips": 98.5234375,
+          "revisits": 46.5234375,
+          "stuck": 0.0,
+          "commitments": 8.09765625,
+          "successes": 321,
+          "return": 0.43896484375
+        },
+        "matched": {
+          "complete": 0.53125,
+          "flips": 99.82421875,
+          "revisits": 47.82421875,
+          "stuck": 0.0,
+          "commitments": 8.115234375,
+          "successes": 272,
+          "return": 0.3958082932692308
+        },
+        "window": {
+          "complete": 0.35546875,
+          "flips": 101.7421875,
+          "revisits": 49.7421875,
+          "stuck": 0.0,
+          "commitments": 8.033203125,
+          "successes": 182,
+          "return": 0.25048828125
+        },
+        "fixed": {
+          "complete": 0.453125,
+          "flips": 100.79296875,
+          "revisits": 48.79296875,
+          "stuck": 0.0,
+          "commitments": 8.53125,
+          "successes": 232,
+          "return": 0.33499849759615385
+        }
+      },
+      "offset_minus": {
+        "offset": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "identity": {
+          "mean": 0.0028545673076923075,
+          "up": 50,
+          "down": 50,
+          "repaired": 3,
+          "harmed": 6
+        },
+        "implicit": {
+          "mean": -0.04315655048076923,
+          "up": 30,
+          "down": 245,
+          "repaired": 6,
+          "harmed": 55
+        },
+        "matched": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "window": {
+          "mean": 0.14532001201923078,
+          "up": 392,
+          "down": 43,
+          "repaired": 97,
+          "harmed": 7
+        },
+        "fixed": {
+          "mean": 0.06080979567307692,
+          "up": 301,
+          "down": 98,
+          "repaired": 57,
+          "harmed": 17
+        }
+      },
+      "implicit_minus": {
+        "offset": {
+          "mean": 0.04315655048076923,
+          "up": 245,
+          "down": 30,
+          "repaired": 55,
+          "harmed": 6
+        },
+        "identity": {
+          "mean": 0.046011117788461536,
+          "up": 248,
+          "down": 30,
+          "repaired": 52,
+          "harmed": 6
+        },
+        "implicit": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "matched": {
+          "mean": 0.04315655048076923,
+          "up": 245,
+          "down": 30,
+          "repaired": 55,
+          "harmed": 6
+        },
+        "window": {
+          "mean": 0.1884765625,
+          "up": 441,
+          "down": 16,
+          "repaired": 141,
+          "harmed": 2
+        },
+        "fixed": {
+          "mean": 0.10396634615384616,
+          "up": 414,
+          "down": 1,
+          "repaired": 89,
+          "harmed": 0
+        }
+      },
+      "capacity_d13": {
+        "offset": {
+          "normal": 5,
+          "pending": 4,
+          "states": 237122
+        },
+        "identity": {
+          "normal": 5,
+          "pending": 4,
+          "states": 173486
+        },
+        "implicit": {
+          "normal": 5,
+          "pending": 5,
+          "states": 173486
+        },
+        "matched": {
+          "normal": 5,
+          "pending": 4,
+          "states": 173486
+        },
+        "window": {
+          "normal": 4,
+          "pending": 4,
+          "states": 30941
+        },
+        "fixed": {
+          "normal": 5,
+          "pending": 5,
+          "states": 173486
+        }
+      }
+    },
+    "4": {
+      "means": {
+        "offset": {
+          "complete": 1.0,
+          "flips": 86.74609375,
+          "revisits": 34.74609375,
+          "stuck": 0.0,
+          "commitments": 7.287109375,
+          "successes": 512,
+          "return": 0.6659029447115384
+        },
+        "identity": {
+          "complete": 1.0,
+          "flips": 85.94921875,
+          "revisits": 33.94921875,
+          "stuck": 0.0,
+          "commitments": 7.16796875,
+          "successes": 512,
+          "return": 0.6735652043269231
+        },
+        "implicit": {
+          "complete": 1.0,
+          "flips": 85.390625,
+          "revisits": 33.390625,
+          "stuck": 0.0,
+          "commitments": 7.107421875,
+          "successes": 512,
+          "return": 0.6789362980769231
+        },
+        "matched": {
+          "complete": 1.0,
+          "flips": 86.74609375,
+          "revisits": 34.74609375,
+          "stuck": 0.0,
+          "commitments": 7.287109375,
+          "successes": 512,
+          "return": 0.6659029447115384
+        },
+        "window": {
+          "complete": 0.9921875,
+          "flips": 88.84765625,
+          "revisits": 36.84765625,
+          "stuck": 0.0,
+          "commitments": 7.501953125,
+          "successes": 508,
+          "return": 0.6447941706730769
+        },
+        "fixed": {
+          "complete": 1.0,
+          "flips": 85.80078125,
+          "revisits": 33.80078125,
+          "stuck": 0.0,
+          "commitments": 7.208984375,
+          "successes": 512,
+          "return": 0.6749924879807693
+        }
+      },
+      "offset_minus": {
+        "offset": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "identity": {
+          "mean": -0.007662259615384615,
+          "up": 23,
+          "down": 152,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "implicit": {
+          "mean": -0.013033353365384616,
+          "up": 15,
+          "down": 205,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "matched": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "window": {
+          "mean": 0.02110877403846154,
+          "up": 278,
+          "down": 56,
+          "repaired": 4,
+          "harmed": 0
+        },
+        "fixed": {
+          "mean": -0.00908954326923077,
+          "up": 61,
+          "down": 180,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "implicit_minus": {
+        "offset": {
+          "mean": 0.013033353365384616,
+          "up": 205,
+          "down": 15,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "identity": {
+          "mean": 0.00537109375,
+          "up": 108,
+          "down": 8,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "implicit": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "matched": {
+          "mean": 0.013033353365384616,
+          "up": 205,
+          "down": 15,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "window": {
+          "mean": 0.03414212740384615,
+          "up": 367,
+          "down": 14,
+          "repaired": 4,
+          "harmed": 0
+        },
+        "fixed": {
+          "mean": 0.003943810096153846,
+          "up": 79,
+          "down": 1,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "capacity_d13": {
+        "offset": {
+          "normal": 8,
+          "pending": 6,
+          "states": 67798682
+        },
+        "identity": {
+          "normal": 8,
+          "pending": 7,
+          "states": 61949486
+        },
+        "implicit": {
+          "normal": 8,
+          "pending": 8,
+          "states": 61949486
+        },
+        "matched": {
+          "normal": 8,
+          "pending": 6,
+          "states": 61949486
+        },
+        "window": {
+          "normal": 7,
+          "pending": 7,
+          "states": 67977560
+        },
+        "fixed": {
+          "normal": 8,
+          "pending": 8,
+          "states": 61949486
+        }
+      }
+    },
+    "5": {
+      "means": {
+        "offset": {
+          "complete": 1.0,
+          "flips": 83.51953125,
+          "revisits": 31.51953125,
+          "stuck": 0.0,
+          "commitments": 6.798828125,
+          "successes": 512,
+          "return": 0.6969275841346154
+        },
+        "identity": {
+          "complete": 1.0,
+          "flips": 83.48828125,
+          "revisits": 31.48828125,
+          "stuck": 0.0,
+          "commitments": 6.791015625,
+          "successes": 512,
+          "return": 0.6972280649038461
+        },
+        "implicit": {
+          "complete": 1.0,
+          "flips": 83.48828125,
+          "revisits": 31.48828125,
+          "stuck": 0.0,
+          "commitments": 6.791015625,
+          "successes": 512,
+          "return": 0.6972280649038461
+        },
+        "matched": {
+          "complete": 1.0,
+          "flips": 83.51953125,
+          "revisits": 31.51953125,
+          "stuck": 0.0,
+          "commitments": 6.798828125,
+          "successes": 512,
+          "return": 0.6969275841346154
+        },
+        "window": {
+          "complete": 1.0,
+          "flips": 84.16796875,
+          "revisits": 32.16796875,
+          "stuck": 0.0,
+          "commitments": 6.904296875,
+          "successes": 512,
+          "return": 0.6906926081730769
+        },
+        "fixed": {
+          "complete": 1.0,
+          "flips": 83.48828125,
+          "revisits": 31.48828125,
+          "stuck": 0.0,
+          "commitments": 6.791015625,
+          "successes": 512,
+          "return": 0.6972280649038461
+        }
+      },
+      "offset_minus": {
+        "offset": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "identity": {
+          "mean": -0.00030048076923076925,
+          "up": 0,
+          "down": 5,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "implicit": {
+          "mean": -0.00030048076923076925,
+          "up": 0,
+          "down": 5,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "matched": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "window": {
+          "mean": 0.006234975961538462,
+          "up": 107,
+          "down": 13,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "fixed": {
+          "mean": -0.00030048076923076925,
+          "up": 0,
+          "down": 5,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "implicit_minus": {
+        "offset": {
+          "mean": 0.00030048076923076925,
+          "up": 5,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "identity": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "implicit": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "matched": {
+          "mean": 0.00030048076923076925,
+          "up": 5,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "window": {
+          "mean": 0.006535456730769231,
+          "up": 108,
+          "down": 13,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "fixed": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "capacity_d13": {
+        "offset": {
+          "normal": 13,
+          "pending": 10,
+          "states": 20711437082
+        },
+        "identity": {
+          "normal": 13,
+          "pending": 12,
+          "states": 16926797486
+        },
+        "implicit": {
+          "normal": 13,
+          "pending": 13,
+          "states": 16926797486
+        },
+        "matched": {
+          "normal": 13,
+          "pending": 10,
+          "states": 16926797486
+        },
+        "window": {
+          "normal": 9,
+          "pending": 9,
+          "states": 11488207654
+        },
+        "fixed": {
+          "normal": 13,
+          "pending": 13,
+          "states": 16926797486
+        }
+      }
+    }
+  },
+  "primary_offset_minus": {
+    "identity": {
+      "mean": -0.001702724358974359,
+      "interval": [
+        -0.0026044796674679484,
+        -0.0007637219551282051
+      ],
+      "positive": 60,
+      "negative": 172,
+      "p": 0.00037999620003799963,
+      "holm": 0.00037999620003799963
+    },
+    "implicit": {
+      "mean": -0.018830128205128204,
+      "interval": [
+        -0.021897536057692308,
+        -0.015825320512820512
+      ],
+      "positive": 34,
+      "negative": 342,
+      "p": 9.99990000099999e-06,
+      "holm": 1.999980000199998e-05
+    }
+  }
+}
