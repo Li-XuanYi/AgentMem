@@ -7,6 +7,7 @@ try:
     import numpy as np
     from scipy.optimize import approx_fprime
     from experiments.onebit import model as m
+    from experiments.onebit import controlled, check
     from experiments.onebit.features import candidates
 except ModuleNotFoundError as exc:
     if exc.name not in {"numpy", "scipy"}:
@@ -103,6 +104,31 @@ class Credit(unittest.TestCase):
         groups = [0]*8+[1]*4
         chosen = candidates(pool, groups)
         self.assertEqual(chosen.tolist(), pool[:8]+[9,3])
+
+    def test_controlled_joint_identification(self):
+        for degree in (1,2,3,4):
+            pair = controlled.distributions(degree)
+            for levels in ((5,), (3,4,5)):
+                design = controlled.dictionary(levels, degree)
+                means = design @ pair.T
+                self.assertEqual(np.allclose(means[:,0], means[:,1]), degree>len(levels))
+                if degree <= len(levels):
+                    for k in (1,2,6):
+                        expect = controlled.dictionary((k,), degree)
+                        estimated = controlled.decoder(levels,degree,k) @ design
+                        np.testing.assert_allclose(estimated,expect,atol=1.e-10,rtol=0)
+
+    def test_bytes_and_no_match_projection(self):
+        rng = np.random.default_rng(3)
+        singles = rng.uniform(.01,.05,size=(6,10))
+        pairs = rng.uniform(.01,.05,size=(6,45))
+        costs = rng.integers(20,200,size=(6,10))
+        limit = costs[:,:5].sum(1)+4
+        scores = {"cross":(singles,None),"contrast":((singles,pairs),(singles,pairs))}
+        orders = check.choices(scores,5,costs,limit)
+        np.testing.assert_array_equal(orders["cross"],orders["contrast"])
+        actual = np.take_along_axis(costs,orders["cross"],axis=1).sum(1)+4
+        self.assertTrue(np.all(actual<=limit))
 
 
 if __name__ == "__main__":

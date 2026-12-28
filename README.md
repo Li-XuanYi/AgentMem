@@ -13,6 +13,13 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [one-bit retrieval study](docs/research/onebit/) asks what can be learned
+when each past question leaves just one coverage bit. On LoCoMo, adding the
+speaker to the same ranker's input shrinks a learned ten-point improvement
+to less than one point. The [draft](paper/onebit.md) gives the support order
+at which varying the number of retrieved records identifies decisions at
+unseen budgets, and measures the cost of estimation.
+
 The [repeated handoff study](docs/research/repeated/) shows how a six-message
 encoding can force ten messages at the next boundary. Changing the grouping
 keeps all 102 MineSweeperEasy wins with six messages first and at most seven

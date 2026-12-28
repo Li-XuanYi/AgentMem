@@ -36,6 +36,31 @@ $$
 
 with distinct coefficients of zero sum. Multilinear reduction on binary inputs gives degree at most four. It vanishes at the empty and full sets, so it changes neither baseline nor total mass. Small perturbations about positive uniform masses at each order give two legal models. They agree on all training lengths and have opposite preferences at every other nontrivial budget. Fixed-size training is sufficient for its own decision in the population. Claims about **different** future budgets need a restriction on order. Large signed interpolation weights can make this guarantee expensive to use with finite logs.
 
+**General form.** For a pool of $n$ records, let the observed sizes be any $d$ consecutive positive integers strictly less than $n$. The same proof identifies every nonempty-support model of order at most $d$. For any unobserved lower size, average its swap differences over common additions. An uncancelled term uses at most $d-1$ random elements, so the difference interpolates from the $d$ observations. The largest common addition fits because the final size is at most $n-1$. A complement swap deals with every larger size, even if the complement polynomial is signed. There are no interior gaps. The absolute means follow by including size zero. For order $d+1$, replace the cubic product above by the product over the observed levels. This ambiguity applies to the decisions at any remaining size between one and $n-1$ and to the coefficients even if there are no such sizes. It is a consequence of the polynomial representation of set functions. The requirement of nonnegative masses is respected by both indistinguishable models.
+
+**Finite samples at one context.** Stack rows $X_{S,T}=[T\subseteq S]$ for the logged sizes and all nonempty supports up to the assumed order. The argument above gives full column rank when the observed consecutive levels cover this order. Let $W$ be any linear decoder mapping the population vector on logged slates to its values on the test slates, for example a weighted least-squares inverse followed by the test design matrix. Use $m_l$ independent uniform reads at each length $l$. Each exposure with observed bit $Y$ adds $\binom nl W_{a,S}Y/m_l$ to the estimate for test action $a$. The estimate is unbiased under the model. Let $R_{a,l}$ be the range of $\{0\}\cup\{\binom nl W_{a,S}:|S|=l\}$. With probability at least $1-\delta$, maximizing estimated value over $M$ test slates has regret at most
+
+$$
+\min\left(1,\sqrt{2\log(2M/\delta)\max_a\sum_l R_{a,l}^2/m_l}\right).
+$$
+
+Apply Hoeffding's inequality to each estimate, take a union bound, then charge the uniform error twice. This conservative bound can be vacuous. It illustrates why extrapolation coefficients and the allocation of samples across lengths matter. No such bound is claimed for a learned feature model with a single draw per context.
+
+## What the threshold costs in repeated sampling
+
+As a post hoc check we construct paired worlds, each with one repeated observable context, no speaker information and ten records. For true order $d=1,\ldots,4$ the difference is proportional to the sum of five positive and five negative unit coefficients over the read subset, multiplied by the product of the last $d-1$ factors among $(|S|-3),(|S|-4),(|S|-5)$. For each order in the multilinear expansion, use the largest absolute coefficient as a uniform background per support of that order. Add or subtract the coefficients, then normalize. This produces two valid distributions with identical difficulty up to relabeling.
+
+We compare fixed five-record logging to an equal count of reads at each of 3, 4 and 5. We fit degree one, two and three by minimum-norm least squares weighted uniformly within each logged size. Each experiment averages 256 replicates in each world. [All curves](../experiments/onebit/results/controlled.json) include budgets one, two and six, with either matched total records or matched bits. The table gives regret at budget two in percentage points for the matched-order estimator through degree three and degree-three fitting for degree four.
+
+| Required order bound | Fixed 5, 240k bits | Mixed, 240k bits | Mixed, same 1.2M records as fixed | Mixed, population |
+|---|---:|---:|---:|---:|
+| 1 | 0 | 0 | 0 | 0 |
+| 2 | 4.53 | 0 | 0 | 0 |
+| 3 | 0.90 | 0.40 | 0.34 | 0 |
+| 4 | 0.11 | 0.11 | 0.11 | 0.11 |
+
+The order-four worlds have identical response probabilities on **every** logged subset. For order three, even a consistent inverse needs substantial data. The ambiguity has a different scale in each constructed family, so absolute regrets should be compared within rows. This experiment isolates information from read length under idealized assumptions. Real readers may accept alternate sources or fail despite full coverage.
+
 ## Estimating interactions from a single logged outcome
 
 Uniformly sample five of ten real and two empty positions. Let $Z_i,G,H$ be inclusion indicators for a record and the two vacancies. With a fixed baseline $b$, set
@@ -89,6 +114,28 @@ Both primary contrasts improve in all ten folds. The differences are 10.06 and 1
 
 **Transfer.** Fitting on all ten conversations and reusing the weights on [LongMemEval-S](https://github.com/xiaowu0162/LongMemEval) lowers turn Recall_all@5 in the preselected 334-question split. Relative to 263 full hits, A repairs four and loses 22. B repairs four and loses 24. On all 419 eligible questions the counts are 330, 308 and 307 for cross, A and B. Only user turns are eligible in this setting. Speaker prioritization alone leaves the original ranking unchanged. We have no evidence of improved downstream answers or task completion.
 
+## Testing the explanation
+
+![Retrieval and controlled regret under different logging designs](../docs/research/onebit/credit.png)
+
+*Figure 1.* Left, adding the speaker before ranking the original 50 records changes which records survive the ten-record shortlist. The three learned models are retrained separately for each input format. Right, two-record decision regret in the controlled two-support family. Error bars show 1.96 Monte Carlo standard errors across 256 paired-world replicates. At matched exposures the mixed design receives 25% more feedback bits. The table above also matches bits.
+
+**New budgets on the same conversations.** We froze the fitted B models from all ten logs and changed the output length to one or two. Neither training scheme had sampled these sizes. Relative to the fixed-five fit, varying length improves conversation-averaged recall by 0.20 and 0.17 percentage points on average, with positive changes in seven and eight logs respectively. The first log has 563 and 658 complete hits, against 561 and 653. See [budget curves](../experiments/onebit/results/lengths.json). When explicit name-match features are removed from training and inference at five, B drops from 51.55% to 48.97%. Keeping the original score offset and learning only a name-match coefficient with the singleton model gives 50.05%. Equalizing the original cross-encoder's per-question return bytes while reoptimizing over five-record sets gives 683 complete hits for B and 688 for the speaker rule. These [tests](../experiments/onebit/results/bytes.json) isolate several potential sources of improvement. They cannot validate the population theorem directly.
+
+**The stronger text baseline.** We ran the same cross-encoder on all 76,350 question–turn pairs with the public speaker name prepended to the turn. Keeping the original ten and changing only the last ranking gives 720 complete hits. Ranking all 50 with the added prefix gives **818**, beyond the 737-hit ceiling of the old shortlist. Even preferring the matching speaker across 50 and breaking ties by original rank gives 800. See the [input audit](../experiments/onebit/results/named.json).
+
+We then [retrained](../experiments/onebit/results/rebase.json) each learner under the new shortlist using the same random positions, separate feedback bits and identical features apart from changes induced by the reranking. No logs were combined. The following comparisons were added after seeing the primary results. The byte limit, when applied, is the raw UTF-8 length returned by the speaker-prefixed ranker on that question. The reader receives raw records in every arm.
+
+| Method | Recall at five | Complete | Gained / lost | Recall with byte cap | Complete with cap |
+|---|---:|---:|---:|---:|---:|
+| Speaker-prefixed cross-encoder | 59.19% | 818 | 0 / 0 | 59.19% | 818 |
+| A | 59.98% | 827 | 29 / 20 | 59.08% | 813 |
+| B | 59.78% | 827 | 20 / 11 | 59.34% | 820 |
+| Real-position centering (flat) | 60.41% | 835 | 32 / 15 | 59.99% | 829 |
+| Single-support likelihood | 60.15% | 831 | 22 / 9 | 59.53% | 822 |
+
+The differences against this stronger comparator are 0.78 and 0.58 points, with exploratory Holm-adjusted sign-flip values of .125 for both. When constrained by return bytes, B gains 12 complete hits but loses 10. The single-support fit improves macro recall in all ten log draws with a mean increase of 0.58 points under that cap. No log gives either main learner a two-point increase over the speaker-prefixed comparator. This changes the interpretation of the first result. Changing what is visible before shortlisting matters more here than estimating which evidence must appear jointly.
+
 ## Scope
 
-Learning from a binary reward for a slate is studied in [logistic contextual slate bandits](https://arxiv.org/abs/2506.13163). [Memory-R1](https://arxiv.org/abs/2508.19828) learns memory operations from downstream supervision. [CueMem](https://arxiv.org/abs/2609.12354) links cues to source turns and expands their context. Our question concerns interventions on read length under much narrower feedback. The single-bit protocol does not limit upstream history storage or encoder access. Its order bound concerns the population response surface, whereas the learned policies are tested at a read size already in the log. A correct prediction at five alone cannot demonstrate recovery of the unknown lower-budget policy.
+Learning from a binary reward for a slate is studied in [logistic contextual slate bandits](https://arxiv.org/abs/2506.13163). [Memory-R1](https://arxiv.org/abs/2508.19828) learns memory operations from downstream supervision. [CueMem](https://arxiv.org/abs/2609.12354) links cues to source turns and expands their context. Our question concerns interventions on read length under much narrower feedback. The single-bit protocol does not limit upstream history storage or encoder access. Its order bound concerns the population response surface. A correct prediction at five alone cannot demonstrate recovery of the unknown lower-budget policy. We have no evidence that varying read length by itself improves long-running agents on unseen tasks.
