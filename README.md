@@ -13,6 +13,13 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [feedback study](docs/research/recovery/) gives an optimal layered
+controller for balanced binary counting under an address budget. At seven
+bits every mean-return optimum completes 0.478% of episodes without error.
+A lower-scoring controller completes 1.567% without error. The
+[proof and benchmark results](paper/feedback-counting.md) separate recovery
+after a mistake from preventing the first mistake.
+
 The [continuation audit](docs/research/continuation/) asks when a bit can be
 hidden for one action but cannot be erased without a detour. This happens
 in at least 57 of 108 deliberately paired histories from 6,144 new BabyAI
