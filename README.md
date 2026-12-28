@@ -13,6 +13,13 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [handoff study](docs/research/obligations/) asks when an agent can
+recover a distinction while finishing its work. On all 120 MineSweeperEasy
+boards, a planner reaches the 102-win upper bound. Three bits preserve
+those wins at any one of 13 separately compiled handoffs. The [draft](paper/obligations.md)
+shows why checking pairs of histories can miss a conflict that concerns
+three or more. The worker needs a separate program and working state.
+
 The [teacher replay study](docs/research/teachers/) audits 6,000 published
 PPO-GRU demonstrations. On 3,000 identical counting streams, a seven-bit
 policy scores 0.09451 more on average. On 3,000 partially observed matching
