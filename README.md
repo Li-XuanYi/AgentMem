@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [continuation audit](docs/research/continuation/) asks when a bit can be
+hidden for one action but cannot be erased without a detour. This happens
+in at least 57 of 108 deliberately paired histories from 6,144 new BabyAI
+seeds. The [research note](paper/continuation.md) gives the information
+conditions, proof, effect sizes and unresolved cases.
+
 The [restored histories study](docs/research/loops/) finds two BabyAI histories
 with identical observations and actions for 174 steps. Their unique optimal
 next actions differ. A learned bit saved 271 steps over the official expert on

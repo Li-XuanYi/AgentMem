@@ -1,0 +1,328 @@
+{
+  "on_route": {
+    "tag": "zero",
+    "once": "zero",
+    "lo": 0.0,
+    "hi": 0.0,
+    "bounds": {
+      "F": {
+        "lb": 1,
+        "starts": [
+          "0"
+        ],
+        "ub": 1,
+        "word": "0",
+        "witnesses": {
+          "0": "0"
+        }
+      },
+      "S": {
+        "lb": 6,
+        "starts": [
+          "0"
+        ],
+        "ub": 6,
+        "word": "032004",
+        "witnesses": {
+          "0": "032004"
+        }
+      },
+      "J": {
+        "lb": 7,
+        "starts": [
+          "0"
+        ],
+        "ub": 7,
+        "word": "032004",
+        "times": [
+          1,
+          6
+        ]
+      }
+    },
+    "nodes": 445,
+    "horizon": 75,
+    "native_equivalent": true
+  },
+  "detour": {
+    "tag": "positive",
+    "once": "positive",
+    "lo": 1.5,
+    "hi": 1.5,
+    "bounds": {
+      "F": {
+        "lb": 3,
+        "starts": [
+          "1",
+          "3"
+        ],
+        "ub": 3,
+        "word": "120",
+        "witnesses": {
+          "1": "120",
+          "3": "321"
+        }
+      },
+      "S": {
+        "lb": 7,
+        "starts": [
+          "0"
+        ],
+        "ub": 7,
+        "word": "0200220",
+        "witnesses": {
+          "0": "0200220"
+        }
+      },
+      "J": {
+        "lb": 13,
+        "starts": [
+          "1"
+        ],
+        "ub": 13,
+        "word": "1203022004",
+        "times": [
+          3,
+          10
+        ]
+      }
+    },
+    "nodes": 709,
+    "horizon": 75,
+    "native_equivalent": true
+  },
+  "shared_first": {
+    "tag": "positive",
+    "once": "zero",
+    "lo": 1.0,
+    "hi": 1.0,
+    "bounds": {
+      "F": {
+        "lb": 3,
+        "starts": [
+          "0",
+          "3"
+        ],
+        "ub": 3,
+        "word": "021",
+        "witnesses": {
+          "0": "021",
+          "3": "320"
+        }
+      },
+      "S": {
+        "lb": 5,
+        "starts": [
+          "0"
+        ],
+        "ub": 5,
+        "word": "02000",
+        "witnesses": {
+          "0": "02000"
+        }
+      },
+      "J": {
+        "lb": 10,
+        "starts": [
+          "0"
+        ],
+        "ub": 10,
+        "word": "02000",
+        "times": [
+          5,
+          5
+        ]
+      }
+    },
+    "nodes": 344,
+    "horizon": 75,
+    "native_equivalent": true
+  },
+  "same_step": {
+    "tag": "zero",
+    "once": "zero",
+    "lo": 0.0,
+    "hi": 0.0,
+    "bounds": {
+      "F": {
+        "lb": 3,
+        "starts": [
+          "0"
+        ],
+        "ub": 3,
+        "word": "020",
+        "witnesses": {
+          "0": "020"
+        }
+      },
+      "S": {
+        "lb": 3,
+        "starts": [
+          "0"
+        ],
+        "ub": 3,
+        "word": "020",
+        "witnesses": {
+          "0": "020"
+        }
+      },
+      "J": {
+        "lb": 6,
+        "starts": [
+          "0"
+        ],
+        "ub": 6,
+        "word": "020",
+        "times": [
+          3,
+          3
+        ]
+      }
+    },
+    "nodes": 51,
+    "horizon": 75,
+    "native_equivalent": true
+  },
+  "overlap": {
+    "tag": "zero",
+    "once": "zero",
+    "lo": 0.0,
+    "hi": 0.0,
+    "bounds": {
+      "F": {
+        "lb": 4,
+        "starts": [
+          "0",
+          "1"
+        ],
+        "ub": 4,
+        "word": "0021",
+        "witnesses": {
+          "0": "0021",
+          "1": "1121"
+        }
+      },
+      "S": {
+        "lb": 4,
+        "starts": [
+          "0",
+          "1"
+        ],
+        "ub": 4,
+        "word": "0021",
+        "witnesses": {
+          "0": "0021",
+          "1": "1121"
+        }
+      },
+      "J": {
+        "lb": 8,
+        "starts": [
+          "0",
+          "1"
+        ],
+        "ub": 8,
+        "word": "0021",
+        "times": [
+          4,
+          4
+        ]
+      }
+    },
+    "nodes": 208,
+    "horizon": 100,
+    "native_equivalent": true
+  },
+  "two_targets": {
+    "tag": "zero",
+    "once": "zero",
+    "lo": 0.0,
+    "hi": 0.0,
+    "bounds": {
+      "F": {
+        "lb": 4,
+        "starts": [
+          "0",
+          "1"
+        ],
+        "ub": 4,
+        "word": "0021",
+        "witnesses": {
+          "0": "0320",
+          "1": "1121"
+        }
+      },
+      "S": {
+        "lb": 6,
+        "starts": [
+          "0"
+        ],
+        "ub": 6,
+        "word": "032004",
+        "witnesses": {
+          "0": "032004"
+        }
+      },
+      "J": {
+        "lb": 10,
+        "starts": [
+          "0"
+        ],
+        "ub": 10,
+        "word": "032004",
+        "times": [
+          4,
+          6
+        ]
+      }
+    },
+    "nodes": 448,
+    "horizon": 100,
+    "native_equivalent": true
+  },
+  "move_b": {
+    "tag": "zero",
+    "once": "zero",
+    "lo": 0.0,
+    "hi": 0.0,
+    "bounds": {
+      "F": {
+        "lb": 3,
+        "starts": [
+          "1"
+        ],
+        "ub": 3,
+        "word": "132",
+        "witnesses": {
+          "1": "132"
+        }
+      },
+      "S": {
+        "lb": 3,
+        "starts": [
+          "1"
+        ],
+        "ub": 3,
+        "word": "132",
+        "witnesses": {
+          "1": "132"
+        }
+      },
+      "J": {
+        "lb": 6,
+        "starts": [
+          "1"
+        ],
+        "ub": 6,
+        "word": "132",
+        "times": [
+          3,
+          3
+        ]
+      }
+    },
+    "nodes": 76,
+    "horizon": 108,
+    "native_equivalent": true
+  }
+}

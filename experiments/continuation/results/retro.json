@@ -1,0 +1,1267 @@
+{
+  "flow": {
+    "matched": 28
+  },
+  "cases": [
+    {
+      "seed": 570086,
+      "mission": "go to a blue key and go to the red box, then go to the grey box",
+      "cut": 104,
+      "gap": 15,
+      "fast": "11102225221220221252202221122212220212222522122202022225221222200222202221222221222222201212052222222022",
+      "slow": "11102225221220221252202221122212220212222522122202022225221222200222202221222221222222266212052222222022",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9223958333333333,
+          "steps": 149,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9098958333333333,
+          "steps": 173,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9098958333333333,
+          "steps": 173,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "022222022122212120222522022221222122225222212220215221222022222522022"
+    },
+    {
+      "seed": 570088,
+      "mission": "go to the blue key and go to a grey ball, then go to a blue ball and go to a blue ball",
+      "cut": 69,
+      "gap": 39,
+      "fast": "110222002025221222022152202210211222122222221205220222122220522222220",
+      "slow": "110222002025221222022152202266211222122222221205220222122220522222220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.96875,
+          "steps": 80,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.948828125,
+          "steps": 131,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.948828125,
+          "steps": 131,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "02222222222122222222222120220221122122222221202222220222220222"
+    },
+    {
+      "seed": 570121,
+      "mission": "go to a purple door and go to a blue key, then go to the grey box",
+      "cut": 67,
+      "gap": 37,
+      "fast": "1122200220522122200222022212012022225220222211222212212222252222221",
+      "slow": "1122200220522122200222022212662022225220222211222212212222252222221",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9510416666666667,
+          "steps": 94,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9479166666666666,
+          "steps": 100,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9479166666666666,
+          "steps": 100,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "122222222221221220222021222220220"
+    },
+    {
+      "seed": 570163,
+      "mission": "go to the green box and go to the green key, then go to a red key",
+      "cut": 151,
+      "gap": 25,
+      "fast": "1122220020522212220022202221220221522202221220522022212205222122002222502022122222202221252212222002222022220222222222222522012222202252202222120252212",
+      "slow": "1122220020522212220022202221220221522202221220522022212205222122002222502022122222202221252212222002222022220222222222222522662222202252202222120252212",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9026041666666667,
+          "steps": 187,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9015625,
+          "steps": 189,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9015625,
+          "steps": 189,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "00202222222122221222202122222022222220"
+    },
+    {
+      "seed": 570171,
+      "mission": "go to a blue door after you go to the red key and go to a green box",
+      "cut": 172,
+      "gap": 108,
+      "fast": "1122220222221252212222022022225222122202152220222122052220221201202522222221205220222211222212222122225222222212252212222022202222120502021222120222202212222212252202222212",
+      "slow": "1122220222221252212222022022225222122202152220222122052220221266202522222221205220222211222212222122225222222212252212222022202222120502021222120222202212222212252202222212",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9036458333333334,
+          "steps": 185,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.8901041666666667,
+          "steps": 211,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.8901041666666667,
+          "steps": 211,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "122222122222221222022221212120222221222"
+    },
+    {
+      "seed": 570177,
+      "mission": "go to the red ball after you go to the grey ball and go to a purple ball",
+      "cut": 83,
+      "gap": 23,
+      "fast": "00222120522122220152220222211222212222222022222225222202220121205220222122205222022",
+      "slow": "00222120522122220152220222211222212222222022222225222202226621205220222122205222022",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9213541666666667,
+          "steps": 151,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.909375,
+          "steps": 174,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.909375,
+          "steps": 174,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0202212212220222122212121202222022212022122522022221025221222200222202222222522202221222202"
+    },
+    {
+      "seed": 570286,
+      "mission": "go to the yellow box and go to a door after you go to the red box and go to a red key",
+      "cut": 87,
+      "gap": 66,
+      "fast": "112222002220522202201211222122221222022215221222202152202212222022522202222122052222212",
+      "slow": "112222002220522202266211222122221222022215221222202152202212222022522202222122052222212",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.956640625,
+          "steps": 111,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.955078125,
+          "steps": 115,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.955078125,
+          "steps": 115,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1222122112122212202221222222"
+    },
+    {
+      "seed": 570325,
+      "mission": "go to the red box and go to a box after you go to the red ball and go to a grey key",
+      "cut": 106,
+      "gap": 15,
+      "fast": "0022221212222522022212222212222252212220221225220222122222122222052202221222212225221220210222202215222122",
+      "slow": "0022221212222522022212222212222252212220221225220222122222122222052202221222212225221220266222202215222122",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9546875,
+          "steps": 116,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.95234375,
+          "steps": 122,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.95234375,
+          "steps": 122,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1212202202212122"
+    },
+    {
+      "seed": 570423,
+      "mission": "go to the blue key after you go to a purple key and go to a blue box",
+      "cut": 16,
+      "gap": 9,
+      "fast": "0022210212205220",
+      "slow": "0022266212205220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.93125,
+          "steps": 132,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9270833333333334,
+          "steps": 140,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9270833333333334,
+          "steps": 140,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0222112221202222000252212220212522022221222221220522221122222202225222222212052202221220522212220022202222222212052202222122"
+    },
+    {
+      "seed": 570622,
+      "mission": "go to a box and go to a red door after you go to the red key and go to a purple ball",
+      "cut": 105,
+      "gap": 2,
+      "fast": "001222211222212252222122220125220222105231124002222122220222022220215220222212205222220222212252202221021",
+      "slow": "001222211222212252222122220125220222105231124002222122220222022220215220222212205222220222212252202226621",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.95234375,
+          "steps": 122,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9515625,
+          "steps": 124,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9515625,
+          "steps": 124,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1201222002222212220"
+    },
+    {
+      "seed": 570741,
+      "mission": "go to the green key and go to the yellow key after you go to a red ball and go to the green ball",
+      "cut": 27,
+      "gap": 13,
+      "fast": "001212220222012022221522222",
+      "slow": "001212220222662022221522222",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.951171875,
+          "steps": 125,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.942578125,
+          "steps": 147,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.942578125,
+          "steps": 147,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "112222220220202212222212202252311241122220122212252212222012522202222112222120502222252222202202220221222222202220221220"
+    },
+    {
+      "seed": 570996,
+      "mission": "go to a grey box after you go to the green box and go to a key",
+      "cut": 96,
+      "gap": 71,
+      "fast": "002222111522022221025221021222202202222522022251222221205221222200222202222222122222222022152202",
+      "slow": "002222111522022221025226621222202202222522022251222221205221222200222202222222122222222022152202",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9395833333333333,
+          "steps": 116,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9354166666666667,
+          "steps": 124,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9354166666666667,
+          "steps": 124,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1222002220212222222222222122"
+    },
+    {
+      "seed": 571112,
+      "mission": "go to a yellow ball and go to a yellow ball after you go to the blue ball and go to a blue box",
+      "cut": 87,
+      "gap": 49,
+      "fast": "112222002025221222022222152212220212012522022221122221222222122225221222202222152222122",
+      "slow": "112222002025221222022222152212220212662522022221122221222222122225221222202222152222122",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.959765625,
+          "steps": 103,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.954296875,
+          "steps": 117,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.954296875,
+          "steps": 117,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "122122022222202222222112222220"
+    },
+    {
+      "seed": 571187,
+      "mission": "go to a blue ball after you go to a key and go to a grey ball",
+      "cut": 19,
+      "gap": 17,
+      "fast": "0111210220225222220",
+      "slow": "6611210220225222220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9510416666666667,
+          "steps": 94,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9447916666666667,
+          "steps": 106,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9447916666666667,
+          "steps": 106,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "022222002222212021522122220222221522122220022225221222020222522122220222220221522222221"
+    },
+    {
+      "seed": 571261,
+      "mission": "go to the yellow box and go to a ball, then go to the yellow key",
+      "cut": 21,
+      "gap": 4,
+      "fast": "102222112221522012122",
+      "slow": "102222112221522662122",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.975,
+          "steps": 48,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9708333333333333,
+          "steps": 56,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9708333333333333,
+          "steps": 56,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "12122122222122225222122220222212522"
+    },
+    {
+      "seed": 571371,
+      "mission": "go to the yellow door and go to a blue box, then go to the red door",
+      "cut": 89,
+      "gap": 43,
+      "fast": "00222212122225220222212205221222002222252212012220125231124112220222122212225222212220222",
+      "slow": "00222212122225220222212205221222002222252212662220125231124112220222122212225222212220222",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9354166666666667,
+          "steps": 124,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.93125,
+          "steps": 132,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.93125,
+          "steps": 132,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0220222221202222202221211222212221222022222"
+    },
+    {
+      "seed": 571586,
+      "mission": "go to the purple ball and go to a blue box, then go to a grey ball and go to a grey door",
+      "cut": 121,
+      "gap": 87,
+      "fast": "0012221112122522122202222202152210212220222152212220125220222120225221222200222225221222022202225022222212202222120522220",
+      "slow": "0012221112122522122202222202152266212220222152212220125220222120225221222200222225221222022202225022222212202222120522220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.94140625,
+          "steps": 150,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.940625,
+          "steps": 152,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.940625,
+          "steps": 152,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0201222220222212222212022202120"
+    },
+    {
+      "seed": 571680,
+      "mission": "go to the red ball and go to the purple ball, then go to a key",
+      "cut": 56,
+      "gap": 31,
+      "fast": "12222000523112400222212012200222202215221222202125222202",
+      "slow": "12222000523112400222212662200222202215221222202125222202",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.96875,
+          "steps": 60,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9572916666666667,
+          "steps": 82,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9572916666666667,
+          "steps": 82,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "02202122222220222220221221"
+    },
+    {
+      "seed": 571759,
+      "mission": "go to the purple door and go to a box, then go to the grey ball",
+      "cut": 39,
+      "gap": 18,
+      "fast": "112222022221522212210220125220222212220",
+      "slow": "112222022221522212266220125220222212220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9458333333333333,
+          "steps": 104,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.94375,
+          "steps": 108,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.94375,
+          "steps": 108,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "111152202221222052202221220512221220522122202222022222120522022222122"
+    },
+    {
+      "seed": 571804,
+      "mission": "go to a green door after you go to the grey door and go to a key",
+      "cut": 22,
+      "gap": 10,
+      "fast": "0110222012011252212222",
+      "slow": "0110222012661252212222",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.934375,
+          "steps": 126,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9322916666666666,
+          "steps": 130,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9322916666666666,
+          "steps": 130,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "002222022202222522122220202222212052212220022222512122022225221222002220222222212222221222225231124112220222"
+    },
+    {
+      "seed": 571971,
+      "mission": "go to the purple ball and go to a grey ball, then go to the red door",
+      "cut": 107,
+      "gap": 2,
+      "fast": "11022221222252212222022202222522202221205221222022221522122220215220222211222212222212222022021522202220121",
+      "slow": "11022221222252212222022202222522202221205221222022221522122220215220222211222212222212222022021522202226621",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9135416666666667,
+          "steps": 166,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9125,
+          "steps": 168,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9125,
+          "steps": 168,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1210222122202122122222120222220222222222122221222222222022212"
+    },
+    {
+      "seed": 572137,
+      "mission": "go to the yellow door and go to the green key, then go to the blue box",
+      "cut": 46,
+      "gap": 39,
+      "fast": "1121201220022222522122220222220222152222222022",
+      "slow": "1121266220022222522122220222220222152222222022",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9541666666666667,
+          "steps": 88,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9333333333333333,
+          "steps": 128,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9333333333333333,
+          "steps": 128,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0222220221222222212022222002222222222120222222102022522022221222221222052220222021"
+    },
+    {
+      "seed": 572187,
+      "mission": "go to a blue door and go to the red box after you go to a purple key and go to the green ball",
+      "cut": 20,
+      "gap": 1,
+      "fast": "00222211152222202102",
+      "slow": "00222211152222202662",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.971875,
+          "steps": 72,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.97109375,
+          "steps": 74,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.97109375,
+          "steps": 74,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "112012122222222025220222122052221222022220222215222212"
+    },
+    {
+      "seed": 572246,
+      "mission": "go to a grey key and go to a blue key, then go to a purple door",
+      "cut": 84,
+      "gap": 73,
+      "fast": "112222022012225222022221025221222201522022221025222221122152212222022220221252222220",
+      "slow": "112222022662225222022221025221222201522022221025222221122152212222022220221252222220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.95,
+          "steps": 96,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9479166666666666,
+          "steps": 100,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9447916666666667,
+          "steps": 106,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0222222222221220222002"
+    },
+    {
+      "seed": 572261,
+      "mission": "go to the red ball after you go to a red key and go to a blue key",
+      "cut": 102,
+      "gap": 45,
+      "fast": "110222200222252212222002222252212222022222022225222022201210251222212052212222021522022221122222522220",
+      "slow": "110222200222252212222002222252212222022222022225222022266210251222212052212222021522022221122222522220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9052083333333334,
+          "steps": 182,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.890625,
+          "steps": 210,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.890625,
+          "steps": 210,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "022222222212221222122202222222220022205022202222215221222200222202222022222120222222202212222222122225222221"
+    },
+    {
+      "seed": 572262,
+      "mission": "go to a door and go to the green ball, then go to the grey ball",
+      "cut": 4,
+      "gap": 2,
+      "fast": "1020",
+      "slow": "6620",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9838541666666667,
+          "steps": 31,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.9776041666666667,
+          "steps": 43,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.9776041666666667,
+          "steps": 43,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "020122220022222052222022221212222522221"
+    },
+    {
+      "seed": 572887,
+      "mission": "go to the red key and go to a blue box after you go to the grey key and go to the blue ball",
+      "cut": 166,
+      "gap": 95,
+      "fast": "0012222102025222022221122225220222212222122222021522122220222212522220122252212222022152202221222122222512221220222222022222222202222222222202222215221222202212522221",
+      "slow": "0012222102025222022221122225220222212222122222021522122220222212522226622252212222022152202221222122222512221220222222022222222202222222222202222215221222202212522221",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.903515625,
+          "steps": 247,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.901953125,
+          "steps": 251,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 2304,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.901953125,
+          "steps": 251,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "1222222222022222022222122222222222121202222222200222222222022222222222022222122222122"
+    },
+    {
+      "seed": 573003,
+      "mission": "go to a purple box after you go to the blue ball and go to a key",
+      "cut": 122,
+      "gap": 97,
+      "fast": "11022202221522122220222100222252202221222052202221205122221222225221222202125220222112221222222252212200220221222152222220",
+      "slow": "11022202221522122220222660222252202221222052202221205122221222225221222202125220222112221222222252212200220221222152222220",
+      "expert": "flip",
+      "consistent": true,
+      "arms": {
+        "active_skip": {
+          "reward": 0.9260416666666667,
+          "steps": 142,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "active_keep": {
+          "reward": 0.925,
+          "steps": 144,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 9
+        },
+        "sham_skip": {
+          "reward": 0.0,
+          "steps": 1728,
+          "success": 0,
+          "error": "",
+          "timeout": 1,
+          "mask": 8
+        },
+        "sham_keep": {
+          "reward": 0.925,
+          "steps": 144,
+          "success": 1,
+          "error": "",
+          "timeout": 0,
+          "mask": 8
+        }
+      },
+      "fallback": "0222222222212202222221"
+    }
+  ]
+}
