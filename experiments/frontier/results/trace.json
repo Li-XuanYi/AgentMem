@@ -1,0 +1,2398 @@
+{
+  "episodes": 4173,
+  "steps": 370974,
+  "first_change": {
+    "positive": 11,
+    "negative": 0,
+    "net_ticks": 322
+  },
+  "events": [
+    {
+      "seed": 749039,
+      "step": 84,
+      "swap_step": 84,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        48,
+        18
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 69,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        14,
+        20
+      ]
+    },
+    {
+      "seed": 749064,
+      "step": 72,
+      "swap_step": 72,
+      "active": 12,
+      "visible": 29,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        48,
+        8
+      ],
+      "mate_distances": [
+        4,
+        0
+      ],
+      "last_seen_step": 63,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        8,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 749073,
+      "step": 90,
+      "swap_step": 90,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        12,
+        35
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        8,
+        5,
+        5
+      ]
+    },
+    {
+      "seed": 749091,
+      "step": 80,
+      "swap_step": 80,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        50,
+        9
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 69,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        14,
+        8,
+        8
+      ]
+    },
+    {
+      "seed": 749118,
+      "step": 81,
+      "swap_step": 80,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        5,
+        6
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        11,
+        23
+      ]
+    },
+    {
+      "seed": 749119,
+      "step": 83,
+      "swap_step": 82,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        28,
+        29
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 82,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "seed": 749130,
+      "step": 80,
+      "swap_step": 80,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        49,
+        10
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 67,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        26,
+        14,
+        20
+      ]
+    },
+    {
+      "seed": 749184,
+      "step": 80,
+      "swap_step": 80,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        51,
+        10
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 71,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        11,
+        -1,
+        5
+      ]
+    },
+    {
+      "seed": 749196,
+      "step": 76,
+      "swap_step": 76,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        45,
+        5
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 65,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        20,
+        8,
+        11
+      ]
+    },
+    {
+      "seed": 749207,
+      "step": 85,
+      "swap_step": 84,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        19,
+        30
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 749238,
+      "step": 89,
+      "swap_step": 88,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        27,
+        30
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 88,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -1,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 749244,
+      "step": 78,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        45,
+        4
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 65,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        27,
+        17,
+        17
+      ]
+    },
+    {
+      "seed": 749300,
+      "step": 78,
+      "swap_step": 78,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        46,
+        22
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 64,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 749310,
+      "step": 87,
+      "swap_step": 86,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        9,
+        10
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 86,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749329,
+      "step": 94,
+      "swap_step": 94,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        41,
+        32
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 59,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749334,
+      "step": 90,
+      "swap_step": 90,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        47,
+        14
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 68,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 749357,
+      "step": 90,
+      "swap_step": 90,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        16,
+        33
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 81,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -4,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 749403,
+      "step": 85,
+      "swap_step": 84,
+      "active": 13,
+      "visible": 27,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        27,
+        28
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -10,
+        -13,
+        -13
+      ]
+    },
+    {
+      "seed": 749415,
+      "step": 87,
+      "swap_step": 86,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        42,
+        45
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 86,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        11,
+        -4,
+        -4
+      ]
+    },
+    {
+      "seed": 749454,
+      "step": 92,
+      "swap_step": 92,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        9,
+        47
+      ],
+      "mate_distances": [
+        8,
+        0
+      ],
+      "last_seen_step": 77,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 749476,
+      "step": 80,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        37,
+        8
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 52,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        28,
+        23,
+        23
+      ]
+    },
+    {
+      "seed": 749479,
+      "step": 86,
+      "swap_step": 86,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        0,
+        24
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 73,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        20,
+        -1,
+        2
+      ]
+    },
+    {
+      "seed": 749487,
+      "step": 85,
+      "swap_step": 84,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        10,
+        11
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749495,
+      "step": 81,
+      "swap_step": 80,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        16,
+        24
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        17,
+        -7,
+        -4
+      ]
+    },
+    {
+      "seed": 749512,
+      "step": 88,
+      "swap_step": 88,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        43,
+        29
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 60,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        30,
+        29,
+        29
+      ]
+    },
+    {
+      "seed": 749522,
+      "step": 79,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        19,
+        21
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 78,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        -4,
+        20
+      ]
+    },
+    {
+      "seed": 749527,
+      "step": 93,
+      "swap_step": 92,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        33,
+        37
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 92,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "seed": 749562,
+      "step": 92,
+      "swap_step": 92,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        38,
+        12
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 53,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        27,
+        27
+      ]
+    },
+    {
+      "seed": 749568,
+      "step": 86,
+      "swap_step": 86,
+      "active": 7,
+      "visible": 39,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        44,
+        10
+      ],
+      "mate_distances": [
+        7,
+        0
+      ],
+      "last_seen_step": 62,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 749619,
+      "step": 72,
+      "swap_step": 72,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        44,
+        1
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        29,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 749658,
+      "step": 78,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        45,
+        2
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 69,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749662,
+      "step": 81,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        6,
+        11
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749671,
+      "step": 82,
+      "swap_step": 82,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        38,
+        15
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 53,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        27,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 749691,
+      "step": 80,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        51,
+        12
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 71,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749739,
+      "step": 75,
+      "swap_step": 74,
+      "active": 13,
+      "visible": 27,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        6,
+        7
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 74,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -10,
+        -13,
+        -10
+      ]
+    },
+    {
+      "seed": 749782,
+      "step": 82,
+      "swap_step": 82,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        47,
+        15
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 67,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 749796,
+      "step": 75,
+      "swap_step": 74,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        5,
+        6
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 74,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        26,
+        8,
+        14
+      ]
+    },
+    {
+      "seed": 749816,
+      "step": 93,
+      "swap_step": 92,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        41,
+        42
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 92,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -4,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 749836,
+      "step": 76,
+      "swap_step": 76,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        45,
+        7
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        30,
+        29,
+        29
+      ]
+    },
+    {
+      "seed": 749890,
+      "step": 81,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        13,
+        16
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 749899,
+      "step": 77,
+      "swap_step": 76,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        2,
+        5
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 76,
+      "decisions": [
+        "seam",
+        "seam"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        27
+      ]
+    },
+    {
+      "seed": 749950,
+      "step": 78,
+      "swap_step": 78,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        44,
+        11
+      ],
+      "mate_distances": [
+        7,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        30,
+        29,
+        29
+      ]
+    },
+    {
+      "seed": 749975,
+      "step": 82,
+      "swap_step": 82,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        48,
+        22
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 72,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        11,
+        -4,
+        -4
+      ]
+    },
+    {
+      "seed": 749993,
+      "step": 84,
+      "swap_step": 84,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        39,
+        9
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 56,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 750115,
+      "step": 84,
+      "swap_step": 84,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        48,
+        16
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 69,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        26,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 750129,
+      "step": 81,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        20,
+        22
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 750154,
+      "step": 85,
+      "swap_step": 84,
+      "active": 7,
+      "visible": 39,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        17,
+        22
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "seed": 750185,
+      "step": 78,
+      "swap_step": 78,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        5,
+        27
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 72,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        14,
+        -7,
+        -4
+      ]
+    },
+    {
+      "seed": 750210,
+      "step": 88,
+      "swap_step": 88,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        44,
+        29
+      ],
+      "mate_distances": [
+        4,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "seed": 750287,
+      "step": 95,
+      "swap_step": 94,
+      "active": 4,
+      "visible": 45,
+      "capacities": [
+        4,
+        4
+      ],
+      "positions": [
+        25,
+        30
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 94,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "seed": 750294,
+      "step": 86,
+      "swap_step": 86,
+      "active": 7,
+      "visible": 39,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        39,
+        19
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 56,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        27,
+        27
+      ]
+    },
+    {
+      "seed": 750295,
+      "step": 81,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        15,
+        19
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 80,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 750373,
+      "step": 91,
+      "swap_step": 90,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        36,
+        38
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 90,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        2,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 750383,
+      "step": 85,
+      "swap_step": 84,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        14,
+        16
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        17,
+        8,
+        8
+      ]
+    },
+    {
+      "seed": 750398,
+      "step": 95,
+      "swap_step": 94,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        32,
+        33
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 94,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        11,
+        8,
+        8
+      ]
+    },
+    {
+      "seed": 750444,
+      "step": 98,
+      "swap_step": 98,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        45,
+        15
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 89,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        -1,
+        -7,
+        -7
+      ]
+    },
+    {
+      "seed": 750543,
+      "step": 78,
+      "swap_step": 78,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        43,
+        3
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 750547,
+      "step": 90,
+      "swap_step": 90,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        0,
+        35
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 77,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 750581,
+      "step": 84,
+      "swap_step": 84,
+      "active": 7,
+      "visible": 39,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        42,
+        13
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 59,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 750584,
+      "step": 76,
+      "swap_step": 76,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        42,
+        4
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        29,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 750610,
+      "step": 80,
+      "swap_step": 80,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        45,
+        5
+      ],
+      "mate_distances": [
+        3,
+        0
+      ],
+      "last_seen_step": 64,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        27,
+        23,
+        23
+      ]
+    },
+    {
+      "seed": 750627,
+      "step": 82,
+      "swap_step": 82,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        42,
+        13
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 62,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        20,
+        8,
+        11
+      ]
+    },
+    {
+      "seed": 750638,
+      "step": 89,
+      "swap_step": 88,
+      "active": 6,
+      "visible": 41,
+      "capacities": [
+        6,
+        6
+      ],
+      "positions": [
+        25,
+        30
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 88,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "seed": 750663,
+      "step": 76,
+      "swap_step": 76,
+      "active": 11,
+      "visible": 31,
+      "capacities": [
+        5,
+        4
+      ],
+      "positions": [
+        50,
+        7
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 67,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        17,
+        20
+      ]
+    },
+    {
+      "seed": 750668,
+      "step": 77,
+      "swap_step": 76,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        9,
+        10
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 76,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        27,
+        20,
+        20
+      ]
+    },
+    {
+      "seed": 750685,
+      "step": 79,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        8,
+        9
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 78,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        -4,
+        17
+      ]
+    },
+    {
+      "seed": 750732,
+      "step": 80,
+      "swap_step": 80,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        5,
+        23
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 73,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        5,
+        5
+      ]
+    },
+    {
+      "seed": 750733,
+      "step": 78,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        41,
+        5
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 58,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        26,
+        23,
+        23
+      ]
+    },
+    {
+      "seed": 750757,
+      "step": 74,
+      "swap_step": 74,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        34,
+        3
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 46,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "seed": 750775,
+      "step": 86,
+      "swap_step": 86,
+      "active": 8,
+      "visible": 37,
+      "capacities": [
+        8,
+        8
+      ],
+      "positions": [
+        44,
+        20
+      ],
+      "mate_distances": [
+        5,
+        0
+      ],
+      "last_seen_step": 64,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 750842,
+      "step": 84,
+      "swap_step": 84,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        7,
+        29
+      ],
+      "mate_distances": [
+        7,
+        0
+      ],
+      "last_seen_step": 73,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 1,
+      "one_change_gain": 1,
+      "ticks": [
+        26,
+        23,
+        23
+      ]
+    },
+    {
+      "seed": 750851,
+      "step": 88,
+      "swap_step": 88,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        27,
+        42
+      ],
+      "mate_distances": [
+        6,
+        0
+      ],
+      "last_seen_step": 81,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        14,
+        -1,
+        2
+      ]
+    },
+    {
+      "seed": 750890,
+      "step": 79,
+      "swap_step": 78,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        7,
+        9
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 78,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        23,
+        17,
+        20
+      ]
+    },
+    {
+      "seed": 750900,
+      "step": 75,
+      "swap_step": 74,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        9,
+        16
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 74,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "seed": 750956,
+      "step": 82,
+      "swap_step": 82,
+      "active": 9,
+      "visible": 35,
+      "capacities": [
+        7,
+        7
+      ],
+      "positions": [
+        45,
+        19
+      ],
+      "mate_distances": [
+        7,
+        0
+      ],
+      "last_seen_step": 61,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "seed": 751012,
+      "step": 85,
+      "swap_step": 84,
+      "active": 10,
+      "visible": 33,
+      "capacities": [
+        6,
+        5
+      ],
+      "positions": [
+        11,
+        12
+      ],
+      "mate_distances": [
+        0,
+        0
+      ],
+      "last_seen_step": 84,
+      "decisions": [
+        "probe",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        17,
+        11,
+        14
+      ]
+    },
+    {
+      "seed": 751032,
+      "step": 88,
+      "swap_step": 88,
+      "active": 5,
+      "visible": 43,
+      "capacities": [
+        5,
+        5
+      ],
+      "positions": [
+        39,
+        20
+      ],
+      "mate_distances": [
+        3,
+        0
+      ],
+      "last_seen_step": 55,
+      "decisions": [
+        "known",
+        "probe"
+      ],
+      "gain": 0,
+      "one_change_gain": 0,
+      "ticks": [
+        28,
+        28,
+        28
+      ]
+    }
+  ]
+}

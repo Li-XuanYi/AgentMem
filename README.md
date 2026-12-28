@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [action order study](docs/research/frontier/) tests whether two
+equally costly actions can leave different amounts of space for later
+decisions. On POPGym ConcentrationHard, a three-byte controller finished
+1,970 of 2,048 deals. Matching its rival's reservation for the first pass
+removed the completion advantage on a separate set of deals.
+
 The [commitment study](docs/research/commitment/) asks when an agent
 should wait before using two records together. In POPGym, a five-byte
 controller reduced search costs, while smaller budgets favored a longer

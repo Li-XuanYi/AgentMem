@@ -1,0 +1,735 @@
+{
+  "cost": {
+    "episodes": 124,
+    "steps": 12696
+  },
+  "events": [
+    {
+      "seed": 749039,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 23,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749064,
+      "actual": 8,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 8,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749073,
+      "actual": 8,
+      "projected": 5,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 8,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749091,
+      "actual": 14,
+      "projected": 8,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 14,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749118,
+      "actual": 23,
+      "projected": 23,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749119,
+      "actual": 27,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749130,
+      "actual": 26,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 26,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749184,
+      "actual": 11,
+      "projected": 5,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 11,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749196,
+      "actual": 20,
+      "projected": 11,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 20,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749207,
+      "actual": 28,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749238,
+      "actual": -1,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749244,
+      "actual": 27,
+      "projected": 17,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749300,
+      "actual": 29,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749310,
+      "actual": 26,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749329,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749334,
+      "actual": 20,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 20,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749357,
+      "actual": -4,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": -4,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749403,
+      "actual": -10,
+      "projected": -13,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749415,
+      "actual": 11,
+      "projected": -4,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749454,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 23,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749476,
+      "actual": 28,
+      "projected": 23,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 28,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749479,
+      "actual": 20,
+      "projected": 2,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 20,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749487,
+      "actual": 26,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749495,
+      "actual": 17,
+      "projected": -4,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749512,
+      "actual": 30,
+      "projected": 29,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 30,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749522,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749527,
+      "actual": 27,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749562,
+      "actual": 28,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 28,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749568,
+      "actual": 29,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749619,
+      "actual": 29,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749658,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749662,
+      "actual": 26,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749671,
+      "actual": 27,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749691,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749739,
+      "actual": -10,
+      "projected": -10,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749782,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749796,
+      "actual": 26,
+      "projected": 14,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749816,
+      "actual": -4,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 749836,
+      "actual": 30,
+      "projected": 29,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 30,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749890,
+      "actual": 28,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 749899,
+      "actual": 27,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "seam"
+    },
+    {
+      "seed": 749950,
+      "actual": 30,
+      "projected": 29,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 30,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749975,
+      "actual": 11,
+      "projected": -4,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 11,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 749993,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750115,
+      "actual": 26,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 26,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750129,
+      "actual": 26,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750154,
+      "actual": 29,
+      "projected": 29,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750185,
+      "actual": 14,
+      "projected": -4,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 14,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750210,
+      "actual": 29,
+      "projected": 29,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750287,
+      "actual": 27,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750294,
+      "actual": 28,
+      "projected": 27,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 28,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750295,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750373,
+      "actual": 2,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750383,
+      "actual": 17,
+      "projected": 8,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750398,
+      "actual": 11,
+      "projected": 8,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750444,
+      "actual": -1,
+      "projected": -7,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": -1,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750543,
+      "actual": 28,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 28,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750547,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 23,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750581,
+      "actual": 29,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750584,
+      "actual": 29,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 29,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750610,
+      "actual": 27,
+      "projected": 23,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750627,
+      "actual": 20,
+      "projected": 11,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 20,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750638,
+      "actual": 28,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750663,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 23,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750668,
+      "actual": 27,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750685,
+      "actual": 23,
+      "projected": 17,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750732,
+      "actual": 23,
+      "projected": 5,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 23,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750733,
+      "actual": 26,
+      "projected": 23,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 26,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750757,
+      "actual": 30,
+      "projected": 30,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 30,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750775,
+      "actual": 26,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 26,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750842,
+      "actual": 26,
+      "projected": 23,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 26,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750851,
+      "actual": 14,
+      "projected": 2,
+      "projected_complete": 0,
+      "source": "known",
+      "known_short": 14,
+      "known_short_complete": 0,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 750890,
+      "actual": 23,
+      "projected": 20,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 750900,
+      "actual": 30,
+      "projected": 30,
+      "projected_complete": 1,
+      "source": "probe"
+    },
+    {
+      "seed": 750956,
+      "actual": 27,
+      "projected": 26,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 27,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    },
+    {
+      "seed": 751012,
+      "actual": 17,
+      "projected": 14,
+      "projected_complete": 0,
+      "source": "probe"
+    },
+    {
+      "seed": 751032,
+      "actual": 28,
+      "projected": 28,
+      "projected_complete": 1,
+      "source": "known",
+      "known_short": 28,
+      "known_short_complete": 1,
+      "removed": 0,
+      "relation": "one_item"
+    }
+  ]
+}

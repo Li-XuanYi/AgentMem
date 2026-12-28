@@ -1,0 +1,186 @@
+{
+  "origin": {
+    "sources": {
+      "ConcentrationHard": "23c010fe308ce960ac08af49666423ecd200449d8743c101f4d80ff223c43f99",
+      "Deck": "bca5004bdec427461226db6484369793b2e71a17ce01e32fa83a1f8d42d2934d"
+    },
+    "versions": {
+      "popgym": "1.0.7",
+      "gymnasium": "1.2.2",
+      "numpy": "2.4.2"
+    }
+  },
+  "start": 749000,
+  "count": 2048,
+  "episodes": 14336,
+  "actions": 1275394,
+  "direct": {
+    "reuse": 11808,
+    "tight_reuse": 11964
+  },
+  "methods": {
+    "front": {
+      "successes": 1995,
+      "flips": 88.689453125,
+      "return": 0.6376108022836539
+    },
+    "old": {
+      "successes": 1945,
+      "flips": 90.2578125,
+      "return": 0.6139103816105769
+    },
+    "reuse": {
+      "successes": 1980,
+      "flips": 89.2080078125,
+      "return": 0.6299203725961539
+    },
+    "tight_front": {
+      "successes": 2005,
+      "flips": 88.625,
+      "return": 0.6416672926682693
+    },
+    "tight_old": {
+      "successes": 1994,
+      "flips": 88.6669921875,
+      "return": 0.6374323918269231
+    },
+    "tight_reuse": {
+      "successes": 1994,
+      "flips": 88.6533203125,
+      "return": 0.6375638521634616
+    },
+    "shared": {
+      "successes": 1994,
+      "flips": 88.650390625,
+      "return": 0.6375920222355769
+    }
+  },
+  "comparisons": {
+    "front-old": {
+      "mean": 0.023700420673076924,
+      "up": 847,
+      "down": 117,
+      "repaired": 54,
+      "harmed": 4,
+      "different_paths": 1289,
+      "completion": {
+        "mean": 0.0244140625,
+        "interval": [
+          0.017578125,
+          0.03173828125
+        ],
+        "positive": 54,
+        "negative": 4,
+        "p": 9.99990000099999e-06
+      }
+    },
+    "front-reuse": {
+      "mean": 0.0076904296875,
+      "up": 319,
+      "down": 61,
+      "repaired": 18,
+      "harmed": 3,
+      "different_paths": 518,
+      "completion": {
+        "mean": 0.00732421875,
+        "interval": [
+          0.0029296875,
+          0.01171875
+        ],
+        "positive": 18,
+        "negative": 3,
+        "p": 0.0016399836001639984
+      }
+    },
+    "tight_front-tight_old": {
+      "mean": 0.004234900841346154,
+      "up": 76,
+      "down": 0,
+      "repaired": 11,
+      "harmed": 0,
+      "different_paths": 94,
+      "completion": {
+        "mean": 0.00537109375,
+        "interval": [
+          0.00244140625,
+          0.0087890625
+        ],
+        "positive": 11,
+        "negative": 0,
+        "p": 0.000989990100098999
+      }
+    },
+    "tight_front-tight_reuse": {
+      "mean": 0.004103440504807692,
+      "up": 62,
+      "down": 0,
+      "repaired": 11,
+      "harmed": 0,
+      "different_paths": 80,
+      "completion": {
+        "mean": 0.00537109375,
+        "interval": [
+          0.00244140625,
+          0.0087890625
+        ],
+        "positive": 11,
+        "negative": 0,
+        "p": 0.000989990100098999
+      }
+    },
+    "tight_front-shared": {
+      "mean": 0.004075270432692308,
+      "up": 59,
+      "down": 0,
+      "repaired": 11,
+      "harmed": 0,
+      "different_paths": 77,
+      "completion": {
+        "mean": 0.00537109375,
+        "interval": [
+          0.00244140625,
+          0.0087890625
+        ],
+        "positive": 11,
+        "negative": 0,
+        "p": 0.000989990100098999
+      }
+    },
+    "shared-tight_reuse": {
+      "mean": 2.8170072115384617e-05,
+      "up": 3,
+      "down": 0,
+      "repaired": 0,
+      "harmed": 0,
+      "different_paths": 3,
+      "completion": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "p": 1.0
+      }
+    },
+    "shared-tight_old": {
+      "mean": 0.00015963040865384616,
+      "up": 17,
+      "down": 0,
+      "repaired": 0,
+      "harmed": 0,
+      "different_paths": 17,
+      "completion": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "p": 1.0
+      }
+    }
+  }
+}

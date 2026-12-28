@@ -1,0 +1,297 @@
+{
+  "origin": {
+    "sources": {
+      "ConcentrationHard": "23c010fe308ce960ac08af49666423ecd200449d8743c101f4d80ff223c43f99",
+      "Deck": "bca5004bdec427461226db6484369793b2e71a17ce01e32fa83a1f8d42d2934d"
+    },
+    "versions": {
+      "popgym": "1.0.7",
+      "gymnasium": "1.2.2",
+      "numpy": "2.4.2"
+    }
+  },
+  "start": 743000,
+  "deals": 2048,
+  "bits": 24,
+  "matched_pair_checks": 2048,
+  "episodes": 14336,
+  "actions": 1348178,
+  "methods": {
+    "front": {
+      "complete": 0.9619140625,
+      "flips": 88.9599609375,
+      "misses": 18.740234375,
+      "revisits": 36.9599609375,
+      "timeout": 0.04638671875,
+      "return": 0.6296011117788461,
+      "successes": 1970,
+      "events": {
+        "scan": 67393,
+        "probe": 40714,
+        "replay": 12590,
+        "known": 49879,
+        "trim": 1966,
+        "loop": 8716,
+        "edge": 377,
+        "seam": 502,
+        "full": 53
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "replay": 2046,
+        "known": 2048,
+        "trim": 1238,
+        "loop": 1810,
+        "edge": 344,
+        "seam": 502,
+        "full": 53
+      }
+    },
+    "old": {
+      "complete": 0.94287109375,
+      "flips": 90.4541015625,
+      "misses": 19.58056640625,
+      "revisits": 38.4541015625,
+      "timeout": 0.06982421875,
+      "return": 0.6098538912259616,
+      "successes": 1931,
+      "events": {
+        "scan": 66582,
+        "probe": 42366,
+        "pay_old": 13849,
+        "cash": 13849,
+        "known": 35857,
+        "seam": 553,
+        "replay": 1088,
+        "loop": 10863,
+        "trim": 102,
+        "full": 75,
+        "edge": 66
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "pay_old": 2048,
+        "cash": 2048,
+        "known": 2048,
+        "seam": 553,
+        "replay": 819,
+        "loop": 1934,
+        "trim": 95,
+        "full": 74,
+        "edge": 59
+      }
+    },
+    "ordinal": {
+      "complete": 0.7939453125,
+      "flips": 96.0693359375,
+      "misses": 23.015625,
+      "revisits": 44.0693359375,
+      "timeout": 0.2529296875,
+      "return": 0.5196627103365384,
+      "successes": 1626,
+      "events": {
+        "scan": 2048,
+        "probe": 50043,
+        "loop": 80148,
+        "replay": 10303,
+        "known": 48332,
+        "full": 2982,
+        "trim": 2261,
+        "edge": 633
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "loop": 2048,
+        "replay": 2028,
+        "known": 2048,
+        "full": 1466,
+        "trim": 1355,
+        "edge": 538
+      }
+    },
+    "reverse": {
+      "complete": 0.92431640625,
+      "flips": 91.501953125,
+      "misses": 20.19921875,
+      "revisits": 39.501953125,
+      "timeout": 0.091796875,
+      "return": 0.5943134014423077,
+      "successes": 1893,
+      "events": {
+        "scan": 65944,
+        "probe": 43580,
+        "full": 3086,
+        "known": 49512,
+        "replay": 11224,
+        "trim": 929,
+        "seam": 606,
+        "loop": 12302,
+        "edge": 213
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "full": 1450,
+        "known": 2048,
+        "replay": 2036,
+        "trim": 703,
+        "seam": 606,
+        "loop": 1941,
+        "edge": 196
+      }
+    },
+    "same_new": {
+      "complete": 0.7021484375,
+      "flips": 97.15625,
+      "misses": 24.375,
+      "revisits": 45.15625,
+      "timeout": 0.3447265625,
+      "return": 0.4621394230769231,
+      "successes": 1438,
+      "events": {
+        "scan": 63576,
+        "probe": 52052,
+        "known": 46642,
+        "replay": 15048,
+        "seam": 794,
+        "loop": 19736,
+        "trim": 486,
+        "full": 353,
+        "edge": 289
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "known": 2048,
+        "replay": 2047,
+        "seam": 794,
+        "loop": 2035,
+        "trim": 415,
+        "full": 329,
+        "edge": 247
+      }
+    },
+    "same_old": {
+      "complete": 0.7021484375,
+      "flips": 97.15625,
+      "misses": 24.375,
+      "revisits": 45.15625,
+      "timeout": 0.3447265625,
+      "return": 0.4621394230769231,
+      "successes": 1438,
+      "events": {
+        "scan": 63576,
+        "probe": 52052,
+        "known": 33961,
+        "pay_old": 12681,
+        "cash": 12681,
+        "seam": 794,
+        "replay": 2367,
+        "loop": 19736,
+        "trim": 486,
+        "full": 353,
+        "edge": 289
+      },
+      "deals_with_event": {
+        "scan": 2048,
+        "probe": 2048,
+        "known": 2048,
+        "pay_old": 2047,
+        "cash": 2047,
+        "seam": 794,
+        "replay": 1517,
+        "loop": 2035,
+        "trim": 415,
+        "full": 329,
+        "edge": 247
+      }
+    },
+    "extra": {
+      "complete": 0.77294921875,
+      "flips": 96.9921875,
+      "misses": 23.6328125,
+      "revisits": 44.9921875,
+      "timeout": 0.29345703125,
+      "return": 0.5018028846153846,
+      "successes": 1583
+    }
+  },
+  "comparisons": {
+    "extra": {
+      "mean": 0.12779822716346154,
+      "up": 1870,
+      "down": 59,
+      "repaired": 401,
+      "harmed": 14,
+      "completion": {
+        "mean": 0.18896484375,
+        "interval": [
+          0.17138671875,
+          0.20654296875
+        ],
+        "positive": 401,
+        "negative": 14,
+        "p": 9.99990000099999e-06
+      }
+    },
+    "ordinal": {
+      "mean": 0.1099384014423077,
+      "up": 1821,
+      "down": 64,
+      "repaired": 353,
+      "harmed": 9,
+      "completion": {
+        "mean": 0.16796875,
+        "interval": [
+          0.15185546875,
+          0.1845703125
+        ],
+        "positive": 353,
+        "negative": 9,
+        "p": 9.99990000099999e-06
+      }
+    },
+    "old": {
+      "mean": 0.019747220552884616,
+      "up": 828,
+      "down": 107,
+      "repaired": 46,
+      "harmed": 7,
+      "completion": {
+        "mean": 0.01904296875,
+        "interval": [
+          0.01220703125,
+          0.0263671875
+        ],
+        "positive": 46,
+        "negative": 7,
+        "p": 9.99990000099999e-06
+      }
+    },
+    "reverse": {
+      "mean": 0.035287710336538464,
+      "up": 1113,
+      "down": 142,
+      "repaired": 90,
+      "harmed": 13,
+      "completion": {
+        "mean": 0.03759765625,
+        "interval": [
+          0.0283203125,
+          0.04736328125
+        ],
+        "positive": 90,
+        "negative": 13,
+        "p": 9.99990000099999e-06
+      }
+    }
+  },
+  "holm": {
+    "extra": 2.999970000299997e-05,
+    "ordinal": 2.999970000299997e-05,
+    "old": 2.999970000299997e-05
+  }
+}

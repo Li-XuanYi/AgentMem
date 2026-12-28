@@ -1,0 +1,899 @@
+{
+  "episodes": 47,
+  "steps": 4828,
+  "events": [
+    {
+      "seed": 749039,
+      "last": 69,
+      "written_at": 83,
+      "removal": 83,
+      "decision": 84,
+      "form": "ordinary",
+      "target": 48,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749064,
+      "last": 63,
+      "written_at": 69,
+      "removal": 69,
+      "decision": 72,
+      "form": "ordinary",
+      "target": 48,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": -7
+    },
+    {
+      "seed": 749073,
+      "last": 80,
+      "written_at": 85,
+      "removal": 85,
+      "decision": 90,
+      "form": "ordinary",
+      "target": 12,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 5
+    },
+    {
+      "seed": 749091,
+      "last": 69,
+      "written_at": 79,
+      "removal": 79,
+      "decision": 80,
+      "form": "ordinary",
+      "target": 50,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 8
+    },
+    {
+      "seed": 749130,
+      "last": 67,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 80,
+      "form": "ordinary",
+      "target": 49,
+      "gain": 1,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749184,
+      "last": 71,
+      "written_at": 79,
+      "removal": 79,
+      "decision": 80,
+      "form": "ordinary",
+      "target": 51,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 5
+    },
+    {
+      "seed": 749196,
+      "last": 65,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 76,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 11
+    },
+    {
+      "seed": 749244,
+      "last": 65,
+      "written_at": 77,
+      "removal": 77,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 1,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 17
+    },
+    {
+      "seed": 749300,
+      "last": 64,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 46,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    },
+    {
+      "seed": 749329,
+      "last": 59,
+      "written_at": 77,
+      "removal": 77,
+      "decision": 94,
+      "form": "ordinary",
+      "target": 41,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 749334,
+      "last": 68,
+      "written_at": 83,
+      "removal": 83,
+      "decision": 90,
+      "form": "ordinary",
+      "target": 47,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749357,
+      "last": 81,
+      "written_at": 87,
+      "removal": 88,
+      "decision": 90,
+      "form": "second",
+      "target": 16,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": -7
+    },
+    {
+      "seed": 749454,
+      "last": 77,
+      "written_at": 83,
+      "removal": 83,
+      "decision": 92,
+      "form": "ordinary",
+      "target": 9,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749476,
+      "last": 52,
+      "written_at": 77,
+      "removal": 77,
+      "decision": 80,
+      "form": "ordinary",
+      "target": 37,
+      "gain": 1,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 23
+    },
+    {
+      "seed": 749479,
+      "last": 73,
+      "written_at": 85,
+      "removal": 85,
+      "decision": 86,
+      "form": "ordinary",
+      "target": 0,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 2
+    },
+    {
+      "seed": 749512,
+      "last": 60,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 88,
+      "form": "ordinary",
+      "target": 43,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 98,
+      "complete": 1,
+      "ticks": 29
+    },
+    {
+      "seed": 749562,
+      "last": 53,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 92,
+      "form": "ordinary",
+      "target": 38,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 102,
+      "complete": 1,
+      "ticks": 27
+    },
+    {
+      "seed": 749568,
+      "last": 62,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 86,
+      "form": "ordinary",
+      "target": 44,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    },
+    {
+      "seed": 749619,
+      "last": 61,
+      "written_at": 71,
+      "removal": 71,
+      "decision": 72,
+      "form": "ordinary",
+      "target": 44,
+      "gain": 1,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749658,
+      "last": 69,
+      "written_at": 77,
+      "removal": 77,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 749671,
+      "last": 53,
+      "written_at": 74,
+      "removal": 74,
+      "decision": 82,
+      "form": "second",
+      "target": 38,
+      "gain": 1,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 749691,
+      "last": 71,
+      "written_at": 77,
+      "removal": 78,
+      "decision": 80,
+      "form": "second",
+      "target": 51,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 749782,
+      "last": 67,
+      "written_at": 79,
+      "removal": 79,
+      "decision": 82,
+      "form": "ordinary",
+      "target": 47,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 749836,
+      "last": 61,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 76,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 98,
+      "complete": 1,
+      "ticks": 29
+    },
+    {
+      "seed": 749950,
+      "last": 61,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 44,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 98,
+      "complete": 1,
+      "ticks": 29
+    },
+    {
+      "seed": 749975,
+      "last": 72,
+      "written_at": 79,
+      "removal": 80,
+      "decision": 82,
+      "form": "second",
+      "target": 48,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": -4
+    },
+    {
+      "seed": 749993,
+      "last": 56,
+      "written_at": 77,
+      "removal": 78,
+      "decision": 84,
+      "form": "second",
+      "target": 39,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 750115,
+      "last": 69,
+      "written_at": 81,
+      "removal": 81,
+      "decision": 84,
+      "form": "ordinary",
+      "target": 48,
+      "gain": 1,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 750185,
+      "last": 72,
+      "written_at": 77,
+      "removal": 77,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 5,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": -4
+    },
+    {
+      "seed": 750210,
+      "last": 61,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 88,
+      "form": "ordinary",
+      "target": 44,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 98,
+      "complete": 1,
+      "ticks": 29
+    },
+    {
+      "seed": 750294,
+      "last": 56,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 86,
+      "form": "ordinary",
+      "target": 39,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 102,
+      "complete": 1,
+      "ticks": 27
+    },
+    {
+      "seed": 750444,
+      "last": 89,
+      "written_at": 97,
+      "removal": 97,
+      "decision": 98,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": -7
+    },
+    {
+      "seed": 750543,
+      "last": 61,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 43,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    },
+    {
+      "seed": 750547,
+      "last": 77,
+      "written_at": 83,
+      "removal": 84,
+      "decision": 90,
+      "form": "second",
+      "target": 0,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 750581,
+      "last": 59,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 84,
+      "form": "ordinary",
+      "target": 42,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    },
+    {
+      "seed": 750584,
+      "last": 61,
+      "written_at": 73,
+      "removal": 73,
+      "decision": 76,
+      "form": "ordinary",
+      "target": 42,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    },
+    {
+      "seed": 750610,
+      "last": 64,
+      "written_at": 73,
+      "removal": 74,
+      "decision": 80,
+      "form": "second",
+      "target": 45,
+      "gain": 1,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 23
+    },
+    {
+      "seed": 750627,
+      "last": 62,
+      "written_at": 75,
+      "removal": 76,
+      "decision": 82,
+      "form": "second",
+      "target": 42,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 11
+    },
+    {
+      "seed": 750663,
+      "last": 67,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 76,
+      "form": "ordinary",
+      "target": 50,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 20
+    },
+    {
+      "seed": 750732,
+      "last": 73,
+      "written_at": 79,
+      "removal": 79,
+      "decision": 80,
+      "form": "ordinary",
+      "target": 5,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 5
+    },
+    {
+      "seed": 750733,
+      "last": 58,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 78,
+      "form": "ordinary",
+      "target": 41,
+      "gain": 1,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 23
+    },
+    {
+      "seed": 750757,
+      "last": 46,
+      "written_at": 71,
+      "removal": 71,
+      "decision": 74,
+      "form": "ordinary",
+      "target": 34,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 96,
+      "complete": 1,
+      "ticks": 30
+    },
+    {
+      "seed": 750775,
+      "last": 64,
+      "written_at": 74,
+      "removal": 74,
+      "decision": 86,
+      "form": "second",
+      "target": 44,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 750842,
+      "last": 73,
+      "written_at": 79,
+      "removal": 80,
+      "decision": 84,
+      "form": "second",
+      "target": 7,
+      "gain": 1,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 23
+    },
+    {
+      "seed": 750851,
+      "last": 81,
+      "written_at": 87,
+      "removal": 87,
+      "decision": 88,
+      "form": "ordinary",
+      "target": 27,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 0,
+      "ticks": 2
+    },
+    {
+      "seed": 750956,
+      "last": 61,
+      "written_at": 71,
+      "removal": 71,
+      "decision": 82,
+      "form": "ordinary",
+      "target": 45,
+      "gain": 0,
+      "lengths": [
+        5,
+        4
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 104,
+      "complete": 1,
+      "ticks": 26
+    },
+    {
+      "seed": 751032,
+      "last": 55,
+      "written_at": 75,
+      "removal": 75,
+      "decision": 88,
+      "form": "ordinary",
+      "target": 39,
+      "gain": 0,
+      "lengths": [
+        6,
+        5
+      ],
+      "exact": true,
+      "deletion_recreates_fork": true,
+      "steps": 100,
+      "complete": 1,
+      "ticks": 28
+    }
+  ]
+}

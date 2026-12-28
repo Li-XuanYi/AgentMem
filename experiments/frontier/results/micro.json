@@ -1,0 +1,41 @@
+[
+  {
+    "ranks": 4,
+    "copies": 2,
+    "codes": 128,
+    "deals": 2520,
+    "policies": 6,
+    "steps": 193344,
+    "events": {
+      "scan": 65112,
+      "probe": 48768,
+      "loop": 20280,
+      "known": 43128,
+      "replay": 6312,
+      "pay_old": 2760,
+      "cash": 2760,
+      "seam": 2016,
+      "full": 2208
+    }
+  },
+  {
+    "ranks": 3,
+    "copies": 4,
+    "codes": 256,
+    "deals": 34650,
+    "policies": 6,
+    "steps": 3716232,
+    "events": {
+      "scan": 1355718,
+      "probe": 907152,
+      "loop": 264426,
+      "known": 845472,
+      "replay": 157152,
+      "pay_old": 80628,
+      "cash": 80628,
+      "seam": 24864,
+      "trim": 96,
+      "edge": 96
+    }
+  }
+]
