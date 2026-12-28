@@ -1,0 +1,85 @@
+{
+  "commit": {
+    "manifest": {
+      "budget": 16384,
+      "completed": "2026-12-27T16:25:38.282653+00:00",
+      "files": {
+        ".aris/catch36data/data/trajectories/fresh.parquet": "7ef7bc4bd04ff8af22e423930c17aa0f39707e6cfa7167a8dfa5b15ffbf94a2a",
+        ".aris/catch36data/data/trajectories/source_native.parquet": "f8f35a8c406a796b16a3419e76cfe18efbcb3125c2c870ddaf8bbbfe554344bb",
+        ".aris/catch36run/commit-fresh.jsonl": "6ef3370cb9cdba870536a5494e69f573741f10ed2183a17a7c934ad856113d36",
+        ".aris/catch36run/commit-source_native.jsonl": "2ba62a40024b554636c4217556c9feda3c4c02d8ea95f6624f89614d0cfcec3d",
+        "experiments/credit_tests/catch_policy/__init__.py": "41a7c1d14f773d59e3f04af545b517cfdb9f980301b47ec8aa3fa1aa8603e4ee",
+        "experiments/credit_tests/catch_run/PLAN.md": "d9802cc46b09eac67de8e62dd3c573f0bfef59c828dee6478eb8482601d9baa7",
+        "experiments/credit_tests/catch_run/runner.py": "02773edd14abee18eba3d2cd60665f7d25f52b248b8eb7230783b1b72e3001ce"
+      },
+      "hashseed": "0",
+      "post": [
+        "rank_bm25_okapi",
+        "lexical_single_shot"
+      ],
+      "pre": [
+        "C1",
+        "coverage",
+        "table_lexical",
+        "head_tail",
+        "sliding_window_16k",
+        "plain_window"
+      ],
+      "python": "3.10.20",
+      "seconds": 50.25,
+      "variants": 640,
+      "versions": {
+        "numpy": "1.26.4",
+        "pyarrow": "23.0.1",
+        "rank-bm25": "0.2.2",
+        "tiktoken": "0.12.0"
+      },
+      "workers": 10
+    },
+    "sha256": "4e60551ebbfbc07e65f7111be11f6301eca3694b3974b84aad9223bd985e6326"
+  },
+  "predict": {
+    "manifest": {
+      "budget": 16384,
+      "completed": "2026-12-27T16:26:21.710886+00:00",
+      "files": {
+        ".aris/catch36data/data/probes/fresh.parquet": "b3789cd24f113285bd2ed6f2846a5349ebe55c84bc2d00d4657c608d4d471925",
+        ".aris/catch36data/data/probes/source_native.parquet": "106e023dc29ffba67dc688979638f896a280036241a329141b370b96fa6ef3db",
+        ".aris/catch36run/commit.json": "4e60551ebbfbc07e65f7111be11f6301eca3694b3974b84aad9223bd985e6326",
+        ".aris/catch36run/predict-fresh.jsonl": "e72bfa898b0ec104157c4f0dcd7cfdbfddfe71f28c51db30dd0927813c2a428b",
+        ".aris/catch36run/predict-source_native.jsonl": "0e6688847f110a33d0f9d5149fdfd3ffe6f9ea043cc24711ce8a6019119e8eb6",
+        "experiments/credit_tests/catch_reader/__init__.py": "394f83d6e71b7cfae017fc7d8483337b19b0347300c9920f4ad220ea4a2d1f3d",
+        "experiments/credit_tests/catch_run/PLAN.md": "d9802cc46b09eac67de8e62dd3c573f0bfef59c828dee6478eb8482601d9baa7",
+        "experiments/credit_tests/catch_run/runner.py": "02773edd14abee18eba3d2cd60665f7d25f52b248b8eb7230783b1b72e3001ce"
+      },
+      "hashseed": "0",
+      "post": [
+        "rank_bm25_okapi",
+        "lexical_single_shot"
+      ],
+      "pre": [
+        "C1",
+        "coverage",
+        "table_lexical",
+        "head_tail",
+        "sliding_window_16k",
+        "plain_window"
+      ],
+      "python": "3.10.20",
+      "seconds": 40.64100000000326,
+      "variants": 640,
+      "versions": {
+        "numpy": "1.26.4",
+        "pyarrow": "23.0.1",
+        "rank-bm25": "0.2.2",
+        "tiktoken": "0.12.0"
+      },
+      "workers": 10
+    },
+    "sha256": "186529ace3b4f17021fffaaac11f238783ee9ef6e92f86f3ae071dc62af716d9"
+  },
+  "score_inputs": {
+    ".aris/catch36data/data/scoring/fresh.parquet": "310802962be27c37d24c99ef9a0c93cf215d76cf3d10395546563cdde77abdeb",
+    ".aris/catch36data/data/scoring/source_native.parquet": "2aa27a58ea650c2262e98390f7010c9e8ed238bc5b4b9f73a1b2d6f5811ada95"
+  }
+}

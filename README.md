@@ -13,6 +13,11 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [active information acquisition and decision tables](docs/research/credit-tests/)
+study reports an independent replication in Memory-RL and a readout audit on
+CATCH-Compose. It explains when a decision-based filter is indistinguishable
+from retaining every condition.
+
 The [decision-memory study](docs/research/decision-memory/) records 21
 hypotheses, three independent reviews per hypothesis and five feasibility
 tests on BABILong, LongMemEval-S and historical τ-bench trajectories.

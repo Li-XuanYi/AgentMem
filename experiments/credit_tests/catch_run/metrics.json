@@ -1,0 +1,814 @@
+{
+  "fresh": {
+    "c1_minus": {
+      "coverage": {
+        "c1_only_events": 0,
+        "changed_outputs": 0,
+        "changed_sets": 0,
+        "changed_texts": 0,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 0,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "head_tail": {
+        "c1_only_events": 7936,
+        "changed_outputs": 0,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 10048,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "lexical_single_shot": {
+        "c1_only_events": 8697,
+        "changed_outputs": 0,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.0,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 8347,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "plain_window": {
+        "c1_only_events": 13025,
+        "changed_outputs": 0,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.0,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 11907,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "rank_bm25_okapi": {
+        "c1_only_events": 8580,
+        "changed_outputs": 0,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.0,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 8970,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "sliding_window_16k": {
+        "c1_only_events": 13194,
+        "changed_outputs": 0,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 11130,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "table_lexical": {
+        "c1_only_events": 342,
+        "changed_outputs": 0,
+        "changed_sets": 80,
+        "changed_texts": 80,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 460,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      }
+    },
+    "methods": {
+      "C1": {
+        "max_charged": 16383,
+        "max_tokens": 16383,
+        "mean_charged": 16343.60625,
+        "pairs": {
+          "action": 0,
+          "combined": 158,
+          "required": 158,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 316,
+          "mapping_error": 0,
+          "required": 316,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "coverage": {
+        "max_charged": 16383,
+        "max_tokens": 16383,
+        "mean_charged": 16343.60625,
+        "pairs": {
+          "action": 0,
+          "combined": 158,
+          "required": 158,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 316,
+          "mapping_error": 0,
+          "required": 316,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "head_tail": {
+        "max_charged": 16380,
+        "max_tokens": 16380,
+        "mean_charged": 16302.65625,
+        "pairs": {
+          "action": 0,
+          "combined": 56,
+          "required": 56,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 112,
+          "mapping_error": 0,
+          "required": 112,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "lexical_single_shot": {
+        "max_charged": 16380,
+        "max_tokens": 15395,
+        "mean_charged": 16347.696875,
+        "pairs": {
+          "action": 0,
+          "combined": 24,
+          "required": 24,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 59,
+          "mapping_error": 0,
+          "required": 59,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "plain_window": {
+        "max_charged": 16352,
+        "max_tokens": 16352,
+        "mean_charged": 15935.55625,
+        "pairs": {
+          "action": 0,
+          "combined": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 0,
+          "mapping_error": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "rank_bm25_okapi": {
+        "max_charged": 16384,
+        "max_tokens": 15395,
+        "mean_charged": 16364.890625,
+        "pairs": {
+          "action": 0,
+          "combined": 22,
+          "required": 22,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 58,
+          "mapping_error": 0,
+          "required": 58,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "required_plus_rule": {
+        "max_charged": 1501,
+        "max_tokens": 1501,
+        "mean_charged": 940.5,
+        "pairs": {
+          "action": 0,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "sliding_window_16k": {
+        "max_charged": 16372,
+        "max_tokens": 15459,
+        "mean_charged": 16086.03125,
+        "pairs": {
+          "action": 0,
+          "combined": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 0,
+          "mapping_error": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "table_lexical": {
+        "max_charged": 16384,
+        "max_tokens": 16384,
+        "mean_charged": 16344.575,
+        "pairs": {
+          "action": 0,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      }
+    },
+    "pairs": 160,
+    "source_clusters": 56,
+    "structure": {
+      "all_edges": 320,
+      "edges": 13512,
+      "injective": 320,
+      "possible_edges": 13512
+    },
+    "variants": 320
+  },
+  "resamples": 10000,
+  "seed": 20260723,
+  "source_native": {
+    "c1_minus": {
+      "coverage": {
+        "c1_only_events": 0,
+        "changed_outputs": 0,
+        "changed_sets": 0,
+        "changed_texts": 0,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 0,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      },
+      "head_tail": {
+        "c1_only_events": 10108,
+        "changed_outputs": 196,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.5987261146496815,
+        "holm_p": 4.263256414560601e-14,
+        "lo": 0.43670886075949367,
+        "nonzero_clusters": 47,
+        "other_only_events": 13378,
+        "p": 1.4210854715202004e-14,
+        "point": 0.51875,
+        "regressed": 0,
+        "repaired": 83
+      },
+      "lexical_single_shot": {
+        "c1_only_events": 7478,
+        "changed_outputs": 10,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.08695652173913043,
+        "lo": 0.0,
+        "nonzero_clusters": 3,
+        "other_only_events": 8148,
+        "p": 0.25,
+        "point": 0.0375,
+        "regressed": 0,
+        "repaired": 6
+      },
+      "plain_window": {
+        "c1_only_events": 13106,
+        "changed_outputs": 320,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.9263803680981595,
+        "lo": 0.7763975155279503,
+        "nonzero_clusters": 53,
+        "other_only_events": 14218,
+        "p": 2.220446049250313e-16,
+        "point": 0.85625,
+        "regressed": 0,
+        "repaired": 137
+      },
+      "rank_bm25_okapi": {
+        "c1_only_events": 7406,
+        "changed_outputs": 2,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.01910828025477707,
+        "lo": 0.0,
+        "nonzero_clusters": 1,
+        "other_only_events": 9509,
+        "p": 1.0,
+        "point": 0.00625,
+        "regressed": 0,
+        "repaired": 1
+      },
+      "sliding_window_16k": {
+        "c1_only_events": 13437,
+        "changed_outputs": 320,
+        "changed_sets": 320,
+        "changed_texts": 320,
+        "hi": 0.9263803680981595,
+        "holm_p": 8.881784197001252e-16,
+        "lo": 0.7763975155279503,
+        "nonzero_clusters": 53,
+        "other_only_events": 13063,
+        "p": 2.220446049250313e-16,
+        "point": 0.85625,
+        "regressed": 0,
+        "repaired": 137
+      },
+      "table_lexical": {
+        "c1_only_events": 3225,
+        "changed_outputs": 0,
+        "changed_sets": 234,
+        "changed_texts": 234,
+        "hi": 0.0,
+        "holm_p": 1,
+        "lo": 0.0,
+        "nonzero_clusters": 0,
+        "other_only_events": 4159,
+        "p": 1.0,
+        "point": 0.0,
+        "regressed": 0,
+        "repaired": 0
+      }
+    },
+    "methods": {
+      "C1": {
+        "max_charged": 16381,
+        "max_tokens": 16381,
+        "mean_charged": 16351.459375,
+        "pairs": {
+          "action": 137,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 137,
+          "success": 137
+        },
+        "pcs": {
+          "hi": 0.9263803680981595,
+          "lo": 0.7763975155279503,
+          "point": 0.85625
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 28,
+          "action": 287,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 287,
+          "success": 287,
+          "valid": 320
+        }
+      },
+      "coverage": {
+        "max_charged": 16381,
+        "max_tokens": 16381,
+        "mean_charged": 16351.459375,
+        "pairs": {
+          "action": 137,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 137,
+          "success": 137
+        },
+        "pcs": {
+          "hi": 0.9263803680981595,
+          "lo": 0.7763975155279503,
+          "point": 0.85625
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 28,
+          "action": 287,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 287,
+          "success": 287,
+          "valid": 320
+        }
+      },
+      "head_tail": {
+        "max_charged": 16376,
+        "max_tokens": 16376,
+        "mean_charged": 16330.18125,
+        "pairs": {
+          "action": 54,
+          "combined": 60,
+          "required": 60,
+          "rule": 160,
+          "state": 54,
+          "success": 54
+        },
+        "pcs": {
+          "hi": 0.40993788819875776,
+          "lo": 0.27044025157232704,
+          "point": 0.3375
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 206,
+          "action": 114,
+          "combined": 120,
+          "mapping_error": 0,
+          "required": 120,
+          "rule": 320,
+          "state": 114,
+          "success": 114,
+          "valid": 320
+        }
+      },
+      "lexical_single_shot": {
+        "max_charged": 16377,
+        "max_tokens": 15357,
+        "mean_charged": 16344.35625,
+        "pairs": {
+          "action": 131,
+          "combined": 154,
+          "required": 154,
+          "rule": 160,
+          "state": 131,
+          "success": 131
+        },
+        "pcs": {
+          "hi": 0.89937106918239,
+          "lo": 0.7295597484276729,
+          "point": 0.81875
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 38,
+          "action": 277,
+          "combined": 310,
+          "mapping_error": 0,
+          "required": 310,
+          "rule": 320,
+          "state": 277,
+          "success": 277,
+          "valid": 320
+        }
+      },
+      "plain_window": {
+        "max_charged": 16341,
+        "max_tokens": 16341,
+        "mean_charged": 15948.571875,
+        "pairs": {
+          "action": 0,
+          "combined": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 0,
+          "mapping_error": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "rank_bm25_okapi": {
+        "max_charged": 16384,
+        "max_tokens": 15332,
+        "mean_charged": 16368.925,
+        "pairs": {
+          "action": 136,
+          "combined": 159,
+          "required": 159,
+          "rule": 160,
+          "state": 136,
+          "success": 136
+        },
+        "pcs": {
+          "hi": 0.9215686274509803,
+          "lo": 0.7701863354037267,
+          "point": 0.85
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 30,
+          "action": 285,
+          "combined": 318,
+          "mapping_error": 0,
+          "required": 318,
+          "rule": 320,
+          "state": 285,
+          "success": 285,
+          "valid": 320
+        }
+      },
+      "required_plus_rule": {
+        "max_charged": 1003,
+        "max_tokens": 1003,
+        "mean_charged": 455.659375,
+        "pairs": {
+          "action": 139,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 139,
+          "success": 139
+        },
+        "pcs": {
+          "hi": 0.937888198757764,
+          "lo": 0.7901234567901234,
+          "point": 0.86875
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 31,
+          "action": 289,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 289,
+          "success": 289,
+          "valid": 320
+        }
+      },
+      "sliding_window_16k": {
+        "max_charged": 16373,
+        "max_tokens": 15394,
+        "mean_charged": 16101.428125,
+        "pairs": {
+          "action": 0,
+          "combined": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0
+        },
+        "pcs": {
+          "hi": 0.0,
+          "lo": 0.0,
+          "point": 0.0
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 320,
+          "action": 0,
+          "combined": 0,
+          "mapping_error": 0,
+          "required": 0,
+          "rule": 0,
+          "state": 0,
+          "success": 0,
+          "valid": 320
+        }
+      },
+      "table_lexical": {
+        "max_charged": 16377,
+        "max_tokens": 16377,
+        "mean_charged": 16350.428125,
+        "pairs": {
+          "action": 137,
+          "combined": 160,
+          "required": 160,
+          "rule": 160,
+          "state": 137,
+          "success": 137
+        },
+        "pcs": {
+          "hi": 0.9263803680981595,
+          "lo": 0.7763975155279503,
+          "point": 0.85625
+        },
+        "status": {
+          "ok": 320
+        },
+        "variants": {
+          "abstain": 28,
+          "action": 287,
+          "combined": 320,
+          "mapping_error": 0,
+          "required": 320,
+          "rule": 320,
+          "state": 287,
+          "success": 287,
+          "valid": 320
+        }
+      }
+    },
+    "pairs": 160,
+    "source_clusters": 56,
+    "structure": {
+      "all_edges": 320,
+      "edges": 5056,
+      "injective": 320,
+      "possible_edges": 5056
+    },
+    "variants": 320
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "format": {
+    "rows": 2960,
+    "injective": 320,
+    "edges": 5056,
+    "changing": 5056,
+    "original_row_count_diff": 320,
+    "old_table_accepted": 0,
+    "deletions": 1596,
+    "successful_deletions": 0
+  },
+  "methods": {
+    "C1": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 4,
+      "pcs": 158
+    },
+    "coverage": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 4,
+      "pcs": 158
+    },
+    "table_lexical": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 0,
+      "pcs": 160
+    },
+    "head_tail": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 208,
+      "pcs": 56
+    },
+    "sliding_window_16k": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 320,
+      "pcs": 0
+    },
+    "plain_window": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 320,
+      "pcs": 0
+    },
+    "rank_bm25_okapi": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 262,
+      "pcs": 22
+    },
+    "lexical_single_shot": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 261,
+      "pcs": 24
+    },
+    "minimal": {
+      "variants": 320,
+      "valid": 320,
+      "abstain": 0,
+      "pcs": 160
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "random": {
+    "n": 8192,
+    "total_steps": 2072576,
+    "avg_return": -0.9989589843750006,
+    "terminal_hits": 0
+  },
+  "path_checks": 128,
+  "path_check_steps": 32384,
+  "records": {
+    "r2": {
+      "early": 38.09375,
+      "any": 143.65625,
+      "later_only": 105.5625,
+      "final_fraction": 1.0
+    },
+    "kg": {
+      "early": 38.28125,
+      "any": 144.21875,
+      "later_only": 105.9375,
+      "final_fraction": 1.0
+    },
+    "local": {
+      "early": 19.40625,
+      "any": 178.25,
+      "later_only": 158.84375,
+      "final_fraction": 0.6875
+    },
+    "ucb": {
+      "early": 142.3125,
+      "any": 179.25,
+      "later_only": 36.9375,
+      "final_fraction": 1.0
+    },
+    "ts": {
+      "early": 184.375,
+      "any": 213.6875,
+      "later_only": 29.3125,
+      "final_fraction": 1.0
+    },
+    "variance": {
+      "early": 50.8125,
+      "any": 126.0625,
+      "later_only": 75.25,
+      "final_fraction": 0.96875
+    },
+    "balanced": {
+      "early": 38.1875,
+      "any": 144.1875,
+      "later_only": 106.0,
+      "final_fraction": 1.0
+    },
+    "empty": {
+      "early": 57.78125,
+      "any": 115.625,
+      "later_only": 57.84375,
+      "final_fraction": 0.40625
+    },
+    "lagged": {
+      "early": 82.4375,
+      "any": 130.8125,
+      "later_only": 48.375,
+      "final_fraction": 0.5
+    }
+  },
+  "new_seeds": {
+    "r2": {
+      "early": 37.984375,
+      "any": 143.046875,
+      "later_only": 105.0625,
+      "final_fraction": 1.0
+    },
+    "kg": {
+      "early": 38.3046875,
+      "any": 144.26953125,
+      "later_only": 105.96484375,
+      "final_fraction": 0.99609375
+    },
+    "ucb": {
+      "early": 140.484375,
+      "any": 177.80859375,
+      "later_only": 37.32421875,
+      "final_fraction": 1.0
+    },
+    "ts": {
+      "early": 184.609375,
+      "any": 214.08203125,
+      "later_only": 29.47265625,
+      "final_fraction": 1.0
+    },
+    "local": {
+      "early": 19.64453125,
+      "any": 178.78515625,
+      "later_only": 159.140625,
+      "final_fraction": 0.54296875
+    }
+  }
+}

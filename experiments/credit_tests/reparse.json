@@ -1,0 +1,20 @@
+{
+  "C1": {
+    "pcs": 93,
+    "changed_selections": 146,
+    "differs_from_c1": 0,
+    "max_tokens": 16384
+  },
+  "coverage": {
+    "pcs": 93,
+    "changed_selections": 146,
+    "differs_from_c1": 0,
+    "max_tokens": 16384
+  },
+  "table_lexical": {
+    "pcs": 160,
+    "changed_selections": 0,
+    "differs_from_c1": 146,
+    "max_tokens": 16384
+  }
+}
