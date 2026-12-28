@@ -1,0 +1,1450 @@
+{
+  "standard": {
+    "counts": {
+      "pairs": 2048,
+      "bit_steps": 146690,
+      "ledger_steps": 146690,
+      "forced_runs": 672,
+      "forced_steps": 63369,
+      "forced_cases": 96,
+      "empty_steps": 6823,
+      "empty_runs": 63,
+      "control_steps": 6823,
+      "positions": 236,
+      "trial_steps": 52320,
+      "only_diff": 0,
+      "drop_diff": 0,
+      "drop_saved": 140,
+      "keep_saved": 1077
+    },
+    "mismatches": [],
+    "episodes": [
+      {
+        "seed": 451029,
+        "writes": 7,
+        "blocks": 4,
+        "locations": 3,
+        "times": [
+          17,
+          18,
+          32,
+          45,
+          46,
+          56,
+          57
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451055,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          15,
+          16
+        ],
+        "saved": 8,
+        "delta": 0.0031250000000000444,
+        "first_split": 25
+      },
+      {
+        "seed": 451091,
+        "writes": 3,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          31,
+          38,
+          43
+        ],
+        "saved": 2,
+        "delta": 0.0010416666666666075,
+        "first_split": 52
+      },
+      {
+        "seed": 451131,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          14,
+          15
+        ],
+        "saved": 48,
+        "delta": 0.018749999999999933,
+        "first_split": 75
+      },
+      {
+        "seed": 451173,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          75
+        ],
+        "saved": 4,
+        "delta": 0.002083333333333326,
+        "first_split": 99
+      },
+      {
+        "seed": 451177,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          16,
+          17
+        ],
+        "saved": 17,
+        "delta": 0.008854166666666718,
+        "first_split": 122
+      },
+      {
+        "seed": 451230,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          91
+        ],
+        "saved": 12,
+        "delta": 0.006249999999999978,
+        "first_split": 109
+      },
+      {
+        "seed": 451238,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          10,
+          11,
+          24,
+          25
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451257,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          6
+        ],
+        "saved": 8,
+        "delta": 0.004166666666666652,
+        "first_split": 49
+      },
+      {
+        "seed": 451275,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          109
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451294,
+        "writes": 2,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          17,
+          19
+        ],
+        "saved": 14,
+        "delta": 0.007291666666666696,
+        "first_split": 38
+      },
+      {
+        "seed": 451295,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          10,
+          11,
+          25
+        ],
+        "saved": 43,
+        "delta": 0.022395833333333393,
+        "first_split": 105
+      },
+      {
+        "seed": 451353,
+        "writes": 11,
+        "blocks": 6,
+        "locations": 5,
+        "times": [
+          14,
+          15,
+          29,
+          35,
+          36,
+          53,
+          54,
+          68,
+          69,
+          79,
+          80
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451360,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          9,
+          10
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451364,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          70
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451406,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          33
+        ],
+        "saved": 18,
+        "delta": 0.009374999999999911,
+        "first_split": 48
+      },
+      {
+        "seed": 451407,
+        "writes": 6,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          11,
+          12,
+          22,
+          23,
+          37,
+          38
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451421,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          1
+        ],
+        "saved": 16,
+        "delta": 0.006249999999999978,
+        "first_split": 24
+      },
+      {
+        "seed": 451447,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          24,
+          25
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451453,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          20
+        ],
+        "saved": 2,
+        "delta": 0.0007812500000000666,
+        "first_split": 133
+      },
+      {
+        "seed": 451511,
+        "writes": 8,
+        "blocks": 5,
+        "locations": 3,
+        "times": [
+          12,
+          13,
+          27,
+          37,
+          38,
+          46,
+          113,
+          114
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451524,
+        "writes": 5,
+        "blocks": 3,
+        "locations": 2,
+        "times": [
+          28,
+          29,
+          60,
+          61,
+          65
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451632,
+        "writes": 9,
+        "blocks": 5,
+        "locations": 4,
+        "times": [
+          10,
+          11,
+          18,
+          20,
+          21,
+          35,
+          36,
+          50,
+          51
+        ],
+        "saved": 12,
+        "delta": 0.006249999999999978,
+        "first_split": 60
+      },
+      {
+        "seed": 451699,
+        "writes": 2,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          29,
+          66
+        ],
+        "saved": 34,
+        "delta": 0.017708333333333326,
+        "first_split": 130
+      },
+      {
+        "seed": 451722,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          9,
+          10,
+          108,
+          109
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451733,
+        "writes": 15,
+        "blocks": 8,
+        "locations": 7,
+        "times": [
+          11,
+          12,
+          24,
+          27,
+          28,
+          40,
+          41,
+          52,
+          53,
+          63,
+          64,
+          76,
+          77,
+          78,
+          79
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451777,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          10,
+          11
+        ],
+        "saved": 4,
+        "delta": 0.0015625000000000222,
+        "first_split": 57
+      },
+      {
+        "seed": 451838,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          10,
+          11,
+          23
+        ],
+        "saved": 20,
+        "delta": 0.0078125,
+        "first_split": 62
+      },
+      {
+        "seed": 451890,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          19
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 21
+      },
+      {
+        "seed": 451903,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          43
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 451944,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          1
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452116,
+        "writes": 13,
+        "blocks": 8,
+        "locations": 5,
+        "times": [
+          9,
+          10,
+          21,
+          22,
+          33,
+          34,
+          46,
+          57,
+          58,
+          72,
+          78,
+          89,
+          90
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452123,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          45,
+          46
+        ],
+        "saved": 20,
+        "delta": 0.0078125,
+        "first_split": 81
+      },
+      {
+        "seed": 452139,
+        "writes": 11,
+        "blocks": 6,
+        "locations": 5,
+        "times": [
+          14,
+          15,
+          27,
+          33,
+          34,
+          51,
+          52,
+          62,
+          63,
+          73,
+          74
+        ],
+        "saved": 2,
+        "delta": 0.0010416666666667185,
+        "first_split": 85
+      },
+      {
+        "seed": 452211,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          15,
+          16,
+          156
+        ],
+        "saved": 14,
+        "delta": 0.005468750000000022,
+        "first_split": 176
+      },
+      {
+        "seed": 452277,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          27
+        ],
+        "saved": 4,
+        "delta": 0.002083333333333326,
+        "first_split": 31
+      },
+      {
+        "seed": 452282,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          46,
+          47,
+          68
+        ],
+        "saved": 10,
+        "delta": 0.00520833333333337,
+        "first_split": 109
+      },
+      {
+        "seed": 452283,
+        "writes": 8,
+        "blocks": 4,
+        "locations": 4,
+        "times": [
+          19,
+          20,
+          33,
+          34,
+          44,
+          45,
+          55,
+          56
+        ],
+        "saved": 4,
+        "delta": 0.002083333333333437,
+        "first_split": 73
+      },
+      {
+        "seed": 452398,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          79
+        ],
+        "saved": 40,
+        "delta": 0.015625,
+        "first_split": 131
+      },
+      {
+        "seed": 452425,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          35,
+          36
+        ],
+        "saved": 24,
+        "delta": 0.012500000000000067,
+        "first_split": 78
+      },
+      {
+        "seed": 452465,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          57
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 121
+      },
+      {
+        "seed": 452524,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          42,
+          43,
+          59,
+          60
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452557,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          8,
+          9
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452636,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          21
+        ],
+        "saved": 4,
+        "delta": 0.0015625000000000222,
+        "first_split": 29
+      },
+      {
+        "seed": 452646,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          37
+        ],
+        "saved": 6,
+        "delta": 0.0031249999999999334,
+        "first_split": 85
+      },
+      {
+        "seed": 452703,
+        "writes": 8,
+        "blocks": 4,
+        "locations": 4,
+        "times": [
+          10,
+          11,
+          27,
+          28,
+          40,
+          41,
+          47,
+          48
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452706,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          45,
+          46
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452715,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          79,
+          80
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452720,
+        "writes": 6,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          22,
+          23,
+          34,
+          35,
+          40,
+          41
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452730,
+        "writes": 23,
+        "blocks": 15,
+        "locations": 8,
+        "times": [
+          7,
+          9,
+          10,
+          25,
+          26,
+          38,
+          39,
+          53,
+          63,
+          64,
+          68,
+          76,
+          83,
+          93,
+          94,
+          101,
+          103,
+          104,
+          120,
+          121,
+          127,
+          129,
+          130
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452735,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          15,
+          16
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452771,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          13
+        ],
+        "saved": 26,
+        "delta": 0.013541666666666674,
+        "first_split": 56
+      },
+      {
+        "seed": 452831,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          68,
+          69
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452862,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          15
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452867,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          14,
+          15,
+          30,
+          31
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452904,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          23,
+          24,
+          32
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452948,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          13,
+          14,
+          31,
+          32
+        ],
+        "saved": 12,
+        "delta": 0.006249999999999978,
+        "first_split": 43
+      },
+      {
+        "seed": 452952,
+        "writes": 3,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          7,
+          61,
+          116
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 452977,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          10,
+          11
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 15
+      },
+      {
+        "seed": 452979,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          10,
+          11,
+          55,
+          56
+        ],
+        "saved": 22,
+        "delta": 0.008593749999999956,
+        "first_split": 75
+      },
+      {
+        "seed": 452981,
+        "writes": 5,
+        "blocks": 3,
+        "locations": 2,
+        "times": [
+          9,
+          10,
+          41,
+          42,
+          67
+        ],
+        "saved": 4,
+        "delta": 0.002083333333333326,
+        "first_split": 73
+      },
+      {
+        "seed": 453032,
+        "writes": 4,
+        "blocks": 3,
+        "locations": 2,
+        "times": [
+          5,
+          7,
+          8,
+          15
+        ],
+        "saved": 2,
+        "delta": 0.0007812500000000666,
+        "first_split": 17
+      },
+      {
+        "seed": 453042,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          100,
+          101
+        ],
+        "saved": 3,
+        "delta": 0.0015625000000000222,
+        "first_split": 115
+      }
+    ],
+    "multiple": {
+      "n": 45,
+      "saved": 319,
+      "changed": 21
+    },
+    "multiple_blocks": {
+      "n": 30,
+      "saved": 195,
+      "changed": 14
+    },
+    "multiple_locations": {
+      "n": 24,
+      "saved": 74,
+      "changed": 9
+    }
+  },
+  "small": {
+    "counts": {
+      "pairs": 1024,
+      "bit_steps": 15675,
+      "ledger_steps": 15675,
+      "forced_runs": 371,
+      "forced_steps": 8015,
+      "forced_cases": 53,
+      "empty_steps": 874,
+      "empty_runs": 33,
+      "control_steps": 874,
+      "positions": 82,
+      "trial_steps": 4306,
+      "only_diff": 0,
+      "drop_diff": 0,
+      "drop_saved": 24,
+      "keep_saved": 76
+    },
+    "mismatches": [],
+    "episodes": [
+      {
+        "seed": 454014,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          4,
+          5
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454038,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454085,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          4,
+          5
+        ],
+        "saved": 12,
+        "delta": 0.027000000000000024,
+        "first_split": 20
+      },
+      {
+        "seed": 454121,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          19,
+          20
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454146,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          2
+        ],
+        "saved": 4,
+        "delta": 0.01200000000000001,
+        "first_split": 9
+      },
+      {
+        "seed": 454194,
+        "writes": 6,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          3,
+          4,
+          10,
+          11,
+          17,
+          18
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454206,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          13,
+          14
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454233,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          12
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454259,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "saved": 4,
+        "delta": 0.01200000000000001,
+        "first_split": 14
+      },
+      {
+        "seed": 454291,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          3
+        ],
+        "saved": 18,
+        "delta": 0.05400000000000005,
+        "first_split": 14
+      },
+      {
+        "seed": 454294,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          3,
+          4,
+          10,
+          11
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454309,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          9,
+          10
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454410,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          5,
+          6
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454466,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          6,
+          7
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454498,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          6,
+          7
+        ],
+        "saved": 2,
+        "delta": 0.0044999999999999485,
+        "first_split": 15
+      },
+      {
+        "seed": 454517,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          4,
+          5
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454605,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          3,
+          4
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454622,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          4,
+          5
+        ],
+        "saved": 2,
+        "delta": 0.006000000000000005,
+        "first_split": 8
+      },
+      {
+        "seed": 454669,
+        "writes": 6,
+        "blocks": 3,
+        "locations": 3,
+        "times": [
+          6,
+          7,
+          14,
+          15,
+          22,
+          23
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454698,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          10,
+          11
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454704,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          6,
+          7,
+          20
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454738,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          3,
+          4
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454741,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          17
+        ],
+        "saved": 2,
+        "delta": 0.0044999999999999485,
+        "first_split": 19
+      },
+      {
+        "seed": 454749,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          1
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454767,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          5,
+          6
+        ],
+        "saved": 2,
+        "delta": 0.0045000000000000595,
+        "first_split": 14
+      },
+      {
+        "seed": 454782,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          1
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454810,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          6,
+          7
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454813,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          4,
+          5
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454836,
+        "writes": 7,
+        "blocks": 4,
+        "locations": 3,
+        "times": [
+          4,
+          5,
+          12,
+          13,
+          20,
+          26,
+          27
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454839,
+        "writes": 2,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          12,
+          13
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454887,
+        "writes": 3,
+        "blocks": 2,
+        "locations": 1,
+        "times": [
+          6,
+          7,
+          18
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454894,
+        "writes": 1,
+        "blocks": 1,
+        "locations": 1,
+        "times": [
+          2
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      },
+      {
+        "seed": 454895,
+        "writes": 4,
+        "blocks": 2,
+        "locations": 2,
+        "times": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "saved": 0,
+        "delta": 0.0,
+        "first_split": 0
+      }
+    ],
+    "multiple": {
+      "n": 26,
+      "saved": 22,
+      "changed": 5
+    },
+    "multiple_blocks": {
+      "n": 9,
+      "saved": 4,
+      "changed": 1
+    },
+    "multiple_locations": {
+      "n": 7,
+      "saved": 4,
+      "changed": 1
+    }
+  }
+}
