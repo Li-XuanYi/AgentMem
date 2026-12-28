@@ -1,0 +1,413 @@
+{
+  "origin": {
+    "sources": {
+      "ConcentrationHard": "23c010fe308ce960ac08af49666423ecd200449d8743c101f4d80ff223c43f99",
+      "Deck": "bca5004bdec427461226db6484369793b2e71a17ce01e32fa83a1f8d42d2934d"
+    },
+    "versions": {
+      "popgym": "1.0.7",
+      "gymnasium": "1.2.2",
+      "numpy": "2.4.2"
+    }
+  },
+  "first_seed": 741000,
+  "count": 1024,
+  "budgets": {
+    "3": {
+      "limit": 4,
+      "d13": {
+        "length": 5,
+        "singles": 173486,
+        "duplicates": 10777,
+        "exits": 54912
+      },
+      "means": {
+        "defer": {
+          "complete": 0.6533203125,
+          "flips": 98.46875,
+          "revisits": 46.46875,
+          "stuck": 0.0,
+          "commitments": 7.9384765625,
+          "successes": 669,
+          "return": 0.44754732572115385,
+          "misses": 25.0654296875,
+          "exits": 0.1669921875,
+          "delayed": 0.2021484375,
+          "final_pair": 0.0,
+          "timeout": 0.40234375,
+          "unfinished": 0.3466796875,
+          "deals_with_exit": 163,
+          "deals_with_deferral": 191
+        },
+        "always": {
+          "complete": 0.6533203125,
+          "flips": 98.46875,
+          "revisits": 46.46875,
+          "stuck": 0.0,
+          "commitments": 7.9375,
+          "successes": 669,
+          "return": 0.44754732572115385,
+          "misses": 25.0654296875,
+          "exits": 0.19921875,
+          "delayed": 0.2880859375,
+          "final_pair": 0.052734375,
+          "timeout": 0.40234375,
+          "unfinished": 0.3466796875,
+          "deals_with_exit": 190,
+          "deals_with_deferral": 250
+        },
+        "extra": {
+          "complete": 0.7578125,
+          "flips": 96.99609375,
+          "revisits": 44.99609375,
+          "stuck": 0.0,
+          "commitments": 7.8837890625,
+          "successes": 776,
+          "return": 0.5028357872596154,
+          "misses": 23.6162109375,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.2998046875,
+          "unfinished": 0.2421875,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        },
+        "immediate": {
+          "complete": 0.6533203125,
+          "flips": 98.466796875,
+          "revisits": 46.466796875,
+          "stuck": 0.0,
+          "commitments": 7.9443359375,
+          "successes": 669,
+          "return": 0.44779146634615385,
+          "misses": 25.060546875,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.40234375,
+          "unfinished": 0.3466796875,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        }
+      },
+      "defer_minus": {
+        "defer": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "always": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "extra": {
+          "mean": -0.055288461538461536,
+          "up": 43,
+          "down": 541,
+          "repaired": 7,
+          "harmed": 114
+        },
+        "immediate": {
+          "mean": -0.000244140625,
+          "up": 10,
+          "down": 6,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "first": {
+        "triggered": 191,
+        "all": {
+          "mean": -0.00028170072115384613,
+          "up": 8,
+          "down": 6,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "conditional": {
+          "mean": -0.0015102698348771646,
+          "up": 8,
+          "down": 6,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "average_extra_steps": 18.001953125
+      }
+    },
+    "4": {
+      "limit": 6,
+      "d13": {
+        "length": 8,
+        "singles": 61949486,
+        "duplicates": 2498977,
+        "exits": 6795360
+      },
+      "means": {
+        "defer": {
+          "complete": 1.0,
+          "flips": 85.173828125,
+          "revisits": 33.173828125,
+          "stuck": 0.0,
+          "commitments": 7.0107421875,
+          "successes": 1024,
+          "return": 0.6810208834134616,
+          "misses": 16.5869140625,
+          "exits": 0.5498046875,
+          "delayed": 0.775390625,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 469,
+          "deals_with_deferral": 600
+        },
+        "always": {
+          "complete": 1.0,
+          "flips": 85.189453125,
+          "revisits": 33.189453125,
+          "stuck": 0.0,
+          "commitments": 7.02734375,
+          "successes": 1024,
+          "return": 0.6808706430288461,
+          "misses": 16.5947265625,
+          "exits": 0.7001953125,
+          "delayed": 1.369140625,
+          "final_pair": 0.4599609375,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 553,
+          "deals_with_deferral": 840
+        },
+        "extra": {
+          "complete": 1.0,
+          "flips": 84.99609375,
+          "revisits": 32.99609375,
+          "stuck": 0.0,
+          "commitments": 7.0966796875,
+          "successes": 1024,
+          "return": 0.6827298677884616,
+          "misses": 16.498046875,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        },
+        "immediate": {
+          "complete": 1.0,
+          "flips": 85.34765625,
+          "revisits": 33.34765625,
+          "stuck": 0.0,
+          "commitments": 7.1796875,
+          "successes": 1024,
+          "return": 0.6793494591346154,
+          "misses": 16.673828125,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        }
+      },
+      "defer_minus": {
+        "defer": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "always": {
+          "mean": 0.00015024038461538462,
+          "up": 8,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "extra": {
+          "mean": -0.001708984375,
+          "up": 84,
+          "down": 134,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "immediate": {
+          "mean": 0.0016714242788461538,
+          "up": 85,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "first": {
+        "triggered": 600,
+        "all": {
+          "mean": 0.0007699819711538461,
+          "up": 50,
+          "down": 8,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "conditional": {
+          "mean": 0.001314102564102564,
+          "up": 50,
+          "down": 8,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "average_extra_steps": 49.861328125
+      }
+    },
+    "5": {
+      "limit": 8,
+      "d13": {
+        "length": 13,
+        "singles": 16926797486,
+        "duplicates": 270606817,
+        "exits": 415134720
+      },
+      "means": {
+        "defer": {
+          "complete": 1.0,
+          "flips": 82.798828125,
+          "revisits": 30.798828125,
+          "stuck": 0.0,
+          "commitments": 6.1357421875,
+          "successes": 1024,
+          "return": 0.703857421875,
+          "misses": 15.3994140625,
+          "exits": 0.7470703125,
+          "delayed": 1.603515625,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 601,
+          "deals_with_deferral": 934
+        },
+        "always": {
+          "complete": 1.0,
+          "flips": 82.880859375,
+          "revisits": 30.880859375,
+          "stuck": 0.0,
+          "commitments": 6.2216796875,
+          "successes": 1024,
+          "return": 0.7030686598557693,
+          "misses": 15.4404296875,
+          "exits": 0.9453125,
+          "delayed": 2.3984375,
+          "final_pair": 0.681640625,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 698,
+          "deals_with_deferral": 1001
+        },
+        "extra": {
+          "complete": 1.0,
+          "flips": 83.486328125,
+          "revisits": 31.486328125,
+          "stuck": 0.0,
+          "commitments": 6.8623046875,
+          "successes": 1024,
+          "return": 0.6972468449519231,
+          "misses": 15.7431640625,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        },
+        "immediate": {
+          "complete": 1.0,
+          "flips": 83.486328125,
+          "revisits": 31.486328125,
+          "stuck": 0.0,
+          "commitments": 6.8623046875,
+          "successes": 1024,
+          "return": 0.6972468449519231,
+          "misses": 15.7431640625,
+          "exits": 0.0,
+          "delayed": 0.0,
+          "final_pair": 0.0,
+          "timeout": 0.0,
+          "unfinished": 0.0,
+          "deals_with_exit": 0,
+          "deals_with_deferral": 0
+        }
+      },
+      "defer_minus": {
+        "defer": {
+          "mean": 0.0,
+          "up": 0,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "always": {
+          "mean": 0.0007887620192307692,
+          "up": 42,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "extra": {
+          "mean": 0.006610576923076923,
+          "up": 312,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "immediate": {
+          "mean": 0.006610576923076923,
+          "up": 312,
+          "down": 0,
+          "repaired": 0,
+          "harmed": 0
+        }
+      },
+      "first": {
+        "triggered": 934,
+        "all": {
+          "mean": 0.0017841045673076923,
+          "up": 142,
+          "down": 48,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "conditional": {
+          "mean": 0.0019560204249711747,
+          "up": 142,
+          "down": 48,
+          "repaired": 0,
+          "harmed": 0
+        },
+        "average_extra_steps": 75.75
+      }
+    }
+  },
+  "episodes": 12288,
+  "steps": 1091338,
+  "extra_episodes": 1725,
+  "extra_steps": 147060,
+  "repeated_prefix_steps": 28882,
+  "primary_defer_minus_immediate": {
+    "mean": 0.006610576923076923,
+    "interval": [
+      0.005953275240384615,
+      0.007267878605769231
+    ],
+    "positive": 312,
+    "negative": 0,
+    "p": 9.99990000099999e-06
+  }
+}

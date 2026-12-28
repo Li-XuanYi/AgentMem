@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [commitment study](docs/research/commitment/) asks when an agent
+should wait before using two records together. In POPGym, a five-byte
+controller reduced search costs, while smaller budgets favored a longer
+list of distinct records. A pathwise proof separates credit relative to
+a fixed baseline from the causal effect of changing one decision.
+
 The [single-replacement study](docs/research/exchange/) traces each
 decision to the proposed memory, the record it would displace, and the
 choice to proceed. Gains across held-out LoCoMo conversations reversed

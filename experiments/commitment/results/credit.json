@@ -1,0 +1,32 @@
+{
+  "totals": {
+    "episodes": 4006,
+    "flips": 332714,
+    "defer_failures": 15769,
+    "defer_gains": 352,
+    "always_failures": 15811,
+    "always_gains": 310,
+    "eager_failures": 16121,
+    "first_added": 180,
+    "first_displaced": 85,
+    "first_positive": 142,
+    "first_negative": 48
+  },
+  "credit_changes": {
+    "0 gained / 0 lost": 715,
+    "0 gained / 1 lost": 45,
+    "0 gained / 2 lost": 2,
+    "1 gained / 0 lost": 135,
+    "1 gained / 1 lost": 28,
+    "1 gained / 2 lost": 1,
+    "2 gained / 0 lost": 3,
+    "2 gained / 1 lost": 4,
+    "2 gained / 2 lost": 1
+  },
+  "ones_before_zero": {
+    "1": 267,
+    "3": 67,
+    "5": 16,
+    "7": 2
+  }
+}
