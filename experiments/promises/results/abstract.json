@@ -1,0 +1,70 @@
+{
+  "1": {
+    "bit_extra": 0,
+    "bit_save": 0,
+    "certified": 2,
+    "larger": 0,
+    "live": 2,
+    "smaller": 0,
+    "tasks": 2,
+    "tight_both": 2,
+    "words": 4
+  },
+  "1+1": {
+    "bit_extra": 0,
+    "bit_save": 1,
+    "certified": 21,
+    "larger": 0,
+    "live": 15,
+    "smaller": 1,
+    "tasks": 9,
+    "tight_both": 9,
+    "words": 48
+  },
+  "1+2": {
+    "bit_extra": 0,
+    "bit_save": 8,
+    "certified": 235,
+    "larger": 0,
+    "live": 145,
+    "smaller": 8,
+    "tasks": 53,
+    "tight_both": 53,
+    "unsafe_rejected": 7,
+    "words": 668
+  },
+  "2": {
+    "bit_extra": 0,
+    "bit_save": 1,
+    "certified": 27,
+    "larger": 0,
+    "live": 21,
+    "smaller": 1,
+    "tasks": 9,
+    "tight_both": 9,
+    "words": 60
+  },
+  "2+1": {
+    "bit_extra": 0,
+    "bit_save": 10,
+    "certified": 286,
+    "larger": 5,
+    "live": 176,
+    "smaller": 10,
+    "tasks": 53,
+    "tight_both": 53,
+    "words": 826
+  },
+  "2+2": {
+    "bit_extra": 0,
+    "bit_save": 75,
+    "certified": 3454,
+    "larger": 9,
+    "live": 1832,
+    "smaller": 85,
+    "tasks": 383,
+    "tight_both": 383,
+    "unsafe_rejected": 151,
+    "words": 13208
+  }
+}

@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [future visits study](docs/research/promises/) distinguishes skipping a
+visit from erasing the obligation. On 6,144 new BabyAI tasks, deferring visits
+saved 1,898 steps over a progress tracker. A simpler one-step check saved
+2,371. Seven failures in the first sample show why an efficient plan can
+still be an unsafe memory update.
+
 The [BabyAI omission study](docs/research/omission/) finds four update
 rules that fit every single-goal demonstration equally well. Transferred
 to longer tasks, they save 0, 111, 0 and 347 actions. Withholding a planned

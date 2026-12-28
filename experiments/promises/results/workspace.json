@@ -1,0 +1,14 @@
+{
+  "ledger": {
+    "maximum": 656,
+    "median": 656,
+    "n": 2191
+  },
+  "promise": {
+    "maximum": 2040,
+    "median": 1672,
+    "n": 2191
+  },
+  "python": "3.14.0",
+  "system": "Windows"
+}

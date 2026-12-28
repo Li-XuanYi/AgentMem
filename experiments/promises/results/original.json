@@ -1,0 +1,384 @@
+{
+  "arms": {
+    "adjacent": {
+      "reward": 0.9399963802761502,
+      "runs": 365,
+      "steps": 221466,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "expert": {
+      "reward": 0.9398629930284288,
+      "runs": 3072,
+      "steps": 222316,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "guard": {
+      "reward": 0.9400755564371744,
+      "runs": 234,
+      "steps": 220902,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "ledger": {
+      "reward": 0.9399437798394097,
+      "runs": 3072,
+      "steps": 221736,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "promise": {
+      "reward": 0.9400568644205729,
+      "runs": 3072,
+      "steps": 221049,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "same": {
+      "reward": 0.9399575975206164,
+      "runs": 178,
+      "steps": 221648,
+      "successes": 3072,
+      "timeouts": 0
+    },
+    "unsafe": {
+      "reward": 0.9266309102376302,
+      "runs": 465,
+      "steps": 306836,
+      "successes": 3029,
+      "timeouts": 43
+    }
+  },
+  "audit": {
+    "guard_diverges_somewhere": 200,
+    "invalid_any": 53,
+    "invalid_on_ledger_path": 53,
+    "invalid_start": 53,
+    "queue_pairs": 3072,
+    "queue_steps": 221736
+  },
+  "by_shape": {
+    "1": {
+      "avg_delta": 0.0,
+      "better": 0,
+      "different_actions": 0,
+      "fewer_steps": 0,
+      "harms": 0,
+      "more_steps": 0,
+      "n": 1014,
+      "repairs": 0,
+      "steps_saved": 0,
+      "worse": 0
+    },
+    "1+1": {
+      "avg_delta": 0.00024816176470588217,
+      "better": 6,
+      "different_actions": 7,
+      "fewer_steps": 6,
+      "harms": 0,
+      "more_steps": 1,
+      "n": 255,
+      "repairs": 0,
+      "steps_saved": 81,
+      "worse": 1
+    },
+    "1+2": {
+      "avg_delta": 0.00027230290456431417,
+      "better": 8,
+      "different_actions": 10,
+      "fewer_steps": 8,
+      "harms": 0,
+      "more_steps": 2,
+      "n": 241,
+      "repairs": 0,
+      "steps_saved": 126,
+      "worse": 2
+    },
+    "2": {
+      "avg_delta": -6.0444874274664514e-06,
+      "better": 14,
+      "different_actions": 25,
+      "fewer_steps": 14,
+      "harms": 0,
+      "more_steps": 6,
+      "n": 1034,
+      "repairs": 0,
+      "steps_saved": -8,
+      "worse": 6
+    },
+    "2+1": {
+      "avg_delta": 0.0005733543417366952,
+      "better": 15,
+      "different_actions": 22,
+      "fewer_steps": 15,
+      "harms": 0,
+      "more_steps": 2,
+      "n": 238,
+      "repairs": 0,
+      "steps_saved": 262,
+      "worse": 2
+    },
+    "2+2": {
+      "avg_delta": 0.00030441810344827543,
+      "better": 25,
+      "different_actions": 32,
+      "fewer_steps": 25,
+      "harms": 0,
+      "more_steps": 7,
+      "n": 290,
+      "repairs": 0,
+      "steps_saved": 226,
+      "worse": 7
+    }
+  },
+  "comparisons": {
+    "adjacent": {
+      "avg_delta": 6.048414442274305e-05,
+      "better": 18,
+      "different_actions": 26,
+      "fewer_steps": 18,
+      "harms": 0,
+      "more_steps": 4,
+      "n": 3072,
+      "repairs": 0,
+      "steps_saved": 417,
+      "worse": 4
+    },
+    "expert": {
+      "avg_delta": 0.00019387139214409693,
+      "better": 117,
+      "different_actions": 154,
+      "fewer_steps": 117,
+      "harms": 0,
+      "more_steps": 23,
+      "n": 3072,
+      "repairs": 0,
+      "steps_saved": 1267,
+      "worse": 23
+    },
+    "guard": {
+      "avg_delta": -1.869201660156252e-05,
+      "better": 7,
+      "different_actions": 18,
+      "fewer_steps": 7,
+      "harms": 0,
+      "more_steps": 10,
+      "n": 3072,
+      "repairs": 0,
+      "steps_saved": -147,
+      "worse": 10
+    },
+    "ledger": {
+      "avg_delta": 0.00011308458116319423,
+      "better": 68,
+      "ci": [
+        9.282430013018131e-07,
+        0.00022167735629611516
+      ],
+      "different_actions": 96,
+      "fewer_steps": 68,
+      "harms": 0,
+      "more_steps": 18,
+      "n": 3072,
+      "randomization_p": 0.036059639403605966,
+      "repairs": 0,
+      "steps_saved": 687,
+      "worse": 18
+    },
+    "same": {
+      "avg_delta": 9.926689995659711e-05,
+      "better": 34,
+      "different_actions": 47,
+      "fewer_steps": 34,
+      "harms": 0,
+      "more_steps": 9,
+      "n": 3072,
+      "repairs": 0,
+      "steps_saved": 599,
+      "worse": 9
+    },
+    "unsafe": {
+      "avg_delta": 0.013425954182942708,
+      "better": 48,
+      "different_actions": 57,
+      "fewer_steps": 48,
+      "harms": 0,
+      "more_steps": 7,
+      "n": 3072,
+      "repairs": 43,
+      "steps_saved": 85787,
+      "worse": 7
+    }
+  },
+  "costs": {
+    "ledger": {
+      "maximum": {
+        "heads": 4,
+        "live": 6,
+        "lower": 5,
+        "overlap": false,
+        "packed": 15,
+        "python_bytes": 48,
+        "qbits": 3,
+        "raw_bits": 27,
+        "raw_packed": 4,
+        "raw_python_bytes": 37,
+        "states": 5,
+        "table_bits": 114
+      },
+      "total": {
+        "heads": 5898,
+        "live": 7731,
+        "lower": 6338,
+        "overlap": 0,
+        "packed": 14189,
+        "python_bytes": 115565,
+        "qbits": 2814,
+        "raw_bits": 46350,
+        "raw_packed": 7203,
+        "raw_python_bytes": 108579,
+        "states": 6338,
+        "table_bits": 96875
+      }
+    },
+    "promise": {
+      "maximum": {
+        "heads": 4,
+        "live": 6,
+        "lower": 5,
+        "overlap": false,
+        "packed": 15,
+        "python_bytes": 48,
+        "qbits": 3,
+        "raw_bits": 27,
+        "raw_packed": 4,
+        "raw_python_bytes": 37,
+        "states": 5,
+        "table_bits": 114
+      },
+      "total": {
+        "heads": 5750,
+        "live": 7731,
+        "lower": 6165,
+        "overlap": 0,
+        "packed": 13836,
+        "python_bytes": 115212,
+        "qbits": 2677,
+        "raw_bits": 46350,
+        "raw_packed": 7203,
+        "raw_python_bytes": 108579,
+        "states": 6165,
+        "table_bits": 94061
+      }
+    },
+    "strata": {
+      "packed_equal": {
+        "avg_delta": 1.2734857584076832e-05,
+        "better": 2,
+        "different_actions": 3,
+        "fewer_steps": 2,
+        "harms": 0,
+        "more_steps": 1,
+        "n": 2914,
+        "repairs": 0,
+        "steps_saved": 95,
+        "worse": 1
+      },
+      "packed_less": {
+        "avg_delta": 0.0015544734589041057,
+        "better": 58,
+        "different_actions": 82,
+        "fewer_steps": 58,
+        "harms": 0,
+        "more_steps": 14,
+        "n": 146,
+        "repairs": 0,
+        "steps_saved": 434,
+        "worse": 14
+      },
+      "packed_more": {
+        "avg_delta": 0.0069444444444444475,
+        "better": 8,
+        "different_actions": 11,
+        "fewer_steps": 8,
+        "harms": 0,
+        "more_steps": 3,
+        "n": 12,
+        "repairs": 0,
+        "steps_saved": 158,
+        "worse": 3
+      },
+      "qbits_equal": {
+        "avg_delta": 4.340277777777773e-05,
+        "better": 16,
+        "different_actions": 22,
+        "fewer_steps": 16,
+        "harms": 0,
+        "more_steps": 6,
+        "n": 2937,
+        "repairs": 0,
+        "steps_saved": 271,
+        "worse": 6
+      },
+      "qbits_less": {
+        "avg_delta": 0.0016290509259259222,
+        "better": 52,
+        "different_actions": 74,
+        "fewer_steps": 52,
+        "harms": 0,
+        "more_steps": 12,
+        "n": 135,
+        "repairs": 0,
+        "steps_saved": 416,
+        "worse": 12
+      },
+      "qbits_more": {
+        "n": 0
+      },
+      "states_equal": {
+        "avg_delta": 1.2734857584076832e-05,
+        "better": 2,
+        "different_actions": 3,
+        "fewer_steps": 2,
+        "harms": 0,
+        "more_steps": 1,
+        "n": 2914,
+        "repairs": 0,
+        "steps_saved": 95,
+        "worse": 1
+      },
+      "states_less": {
+        "avg_delta": 0.0015544734589041057,
+        "better": 58,
+        "different_actions": 82,
+        "fewer_steps": 58,
+        "harms": 0,
+        "more_steps": 14,
+        "n": 146,
+        "repairs": 0,
+        "steps_saved": 434,
+        "worse": 14
+      },
+      "states_more": {
+        "avg_delta": 0.0069444444444444475,
+        "better": 8,
+        "different_actions": 11,
+        "fewer_steps": 8,
+        "harms": 0,
+        "more_steps": 3,
+        "n": 12,
+        "repairs": 0,
+        "steps_saved": 158,
+        "worse": 3
+      }
+    }
+  },
+  "different_dispatch": 144,
+  "examples": [
+    512364,
+    511719
+  ],
+  "n_layouts": 3072,
+  "raw_cheaper_or_equal": 3072
+}

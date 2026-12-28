@@ -1,0 +1,4354 @@
+{
+  "abstract": {
+    "promise": {
+      "order_only": 140,
+      "safe_to_erase": 708,
+      "unchanged": 1343
+    },
+    "unsafe": {
+      "order_only": 138,
+      "plan_invalid": 158,
+      "safe_to_erase": 435,
+      "unchanged": 1460
+    }
+  },
+  "failure_counts": {
+    "order_only": 7,
+    "plan_invalid": 36
+  },
+  "natural": {
+    "promise": {
+      "order_only": 77,
+      "safe_to_erase": 399,
+      "unchanged": 2596
+    },
+    "unsafe": {
+      "order_only": 41,
+      "plan_invalid": 53,
+      "safe_to_erase": 286,
+      "unchanged": 2692
+    }
+  },
+  "orders": {
+    "all_orders": 3769,
+    "invalid": 10789,
+    "one_order_only": 256
+  },
+  "replays": [
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 54,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 73,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 99,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          54,
+          [
+            0
+          ]
+        ],
+        [
+          65,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          91,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 91,
+      "seed": 511027,
+      "split": 57,
+      "targets": [
+        [
+          "key",
+          "blue"
+        ],
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "door",
+          "blue"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 65,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 74,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          54,
+          [
+            0
+          ]
+        ],
+        [
+          71,
+          [
+            1
+          ]
+        ],
+        [
+          80,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 80,
+      "seed": 511081,
+      "split": 53,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "box",
+          "green"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 20,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 21,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          20,
+          [
+            1
+          ]
+        ],
+        [
+          21,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          22,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 22,
+      "seed": 511144,
+      "split": 22,
+      "targets": [
+        [
+          "box",
+          "red"
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "box",
+          "red"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 1,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 41,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          3,
+          [
+            1
+          ]
+        ],
+        [
+          41,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          51,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 51,
+      "seed": 511233,
+      "split": 42,
+      "targets": [
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "ball",
+          "yellow"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        4,
+        3
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            1
+          ],
+          "hits": [
+            2
+          ],
+          "t": 19,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            1
+          ],
+          "t": 53,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          19,
+          [
+            2
+          ]
+        ],
+        [
+          53,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          85,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 85,
+      "seed": 511325,
+      "split": 54,
+      "targets": [
+        [
+          "door",
+          "green"
+        ],
+        [
+          "door",
+          "green"
+        ],
+        [
+          "key",
+          "purple"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 21,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 65,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 80,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          21,
+          [
+            0
+          ]
+        ],
+        [
+          80,
+          [
+            2
+          ]
+        ],
+        [
+          81,
+          [
+            2
+          ]
+        ],
+        [
+          87,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          93,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 93,
+      "seed": 511365,
+      "split": 58,
+      "targets": [
+        [
+          "box",
+          "red"
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "key",
+          "red"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 86,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 100,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          88,
+          [
+            1
+          ]
+        ],
+        [
+          102,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 102,
+      "seed": 511442,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "door",
+          "green"
+        ],
+        [
+          "box",
+          "blue"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 14,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 73,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 91,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          6,
+          [
+            0
+          ]
+        ],
+        [
+          26,
+          [
+            1
+          ]
+        ],
+        [
+          60,
+          [
+            2
+          ]
+        ],
+        [
+          78,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 78,
+      "seed": 511521,
+      "split": 2,
+      "targets": [
+        [
+          "key",
+          null
+        ],
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "ball",
+          "purple"
+        ],
+        [
+          "key",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        8,
+        6
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 28,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            3
+          ],
+          "t": 35,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            2
+          ],
+          "t": 45,
+          "true_remaining": [
+            3
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          20,
+          [
+            3
+          ]
+        ],
+        [
+          21,
+          [
+            3
+          ]
+        ],
+        [
+          28,
+          [
+            0
+          ]
+        ],
+        [
+          35,
+          [
+            3
+          ]
+        ],
+        [
+          45,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          53,
+          [
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 53,
+      "seed": 511581,
+      "split": 46,
+      "targets": [
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "box",
+          null
+        ],
+        [
+          "box",
+          "green"
+        ],
+        [
+          "door",
+          "grey"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        6,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            1,
+            2
+          ],
+          "t": 100,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 106,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          5,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          100,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          106,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 106,
+      "seed": 511655,
+      "split": 2,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "ball",
+          null
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "box",
+          null
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 16,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 27,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 145,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          150,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          173,
+          [
+            1
+          ]
+        ],
+        [
+          184,
+          [
+            2
+          ]
+        ],
+        [
+          204,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 204,
+      "seed": 511714,
+      "split": 14,
+      "targets": [
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "box",
+          "red"
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        4,
+        11
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 40,
+          "true_remaining": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            1,
+            3
+          ],
+          "t": 65,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          2,
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          36,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 36,
+      "seed": 511753,
+      "split": 2,
+      "targets": [
+        [
+          "ball",
+          null
+        ],
+        [
+          "ball",
+          "blue"
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "ball",
+          "blue"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 3,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 16,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 41,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            1
+          ]
+        ],
+        [
+          7,
+          [
+            1
+          ]
+        ],
+        [
+          29,
+          [
+            2
+          ]
+        ],
+        [
+          163,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 163,
+      "seed": 511848,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "ball",
+          null
+        ],
+        [
+          "box",
+          "red"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 17,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 22,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 35,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          17,
+          [
+            0
+          ]
+        ],
+        [
+          33,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          44,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 44,
+      "seed": 511891,
+      "split": 18,
+      "targets": [
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "ball",
+          "red"
+        ],
+        [
+          "ball",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 5,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 12,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 124,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          7,
+          [
+            2
+          ]
+        ],
+        [
+          8,
+          [
+            2
+          ]
+        ],
+        [
+          16,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          24,
+          [
+            2
+          ]
+        ],
+        [
+          27,
+          [
+            1
+          ]
+        ],
+        [
+          28,
+          [
+            2
+          ]
+        ],
+        [
+          36,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 36,
+      "seed": 511911,
+      "split": 2,
+      "targets": [
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "box",
+          null
+        ],
+        [
+          "door",
+          null
+        ],
+        [
+          "key",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 3,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 9,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          2,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          7,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 7,
+      "seed": 511919,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "ball",
+          "grey"
+        ],
+        [
+          "box",
+          null
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 85,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 115,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          89,
+          [
+            1
+          ]
+        ],
+        [
+          119,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 119,
+      "seed": 512034,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "ball",
+          "purple"
+        ],
+        [
+          "box",
+          "yellow"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 45,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 97,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 123,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          104,
+          [
+            2
+          ]
+        ],
+        [
+          105,
+          [
+            2
+          ]
+        ],
+        [
+          128,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          145,
+          [
+            1
+          ]
+        ],
+        [
+          156,
+          [
+            2
+          ]
+        ],
+        [
+          176,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 176,
+      "seed": 512116,
+      "split": 43,
+      "targets": [
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "ball",
+          "purple"
+        ],
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "ball",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 3,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 156,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 176,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          3,
+          [
+            0
+          ]
+        ],
+        [
+          105,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          156,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 156,
+      "seed": 512179,
+      "split": 105,
+      "targets": [
+        [
+          "key",
+          "red"
+        ],
+        [
+          "box",
+          "yellow"
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "box",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 51,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 53,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          23,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          55,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 55,
+      "seed": 512309,
+      "split": 16,
+      "targets": [
+        [
+          "ball",
+          null
+        ],
+        [
+          "door",
+          "green"
+        ],
+        [
+          "ball",
+          null
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        4,
+        3
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            1
+          ],
+          "hits": [
+            2
+          ],
+          "t": 8,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            1
+          ],
+          "t": 25,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          8,
+          [
+            2
+          ]
+        ],
+        [
+          9,
+          [
+            2
+          ]
+        ],
+        [
+          15,
+          [
+            2
+          ]
+        ],
+        [
+          17,
+          [
+            2
+          ]
+        ],
+        [
+          18,
+          [
+            2
+          ]
+        ],
+        [
+          25,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          32,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 32,
+      "seed": 512344,
+      "split": 26,
+      "targets": [
+        [
+          "key",
+          null
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "door",
+          null
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 33,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 80,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          45,
+          [
+            1
+          ]
+        ],
+        [
+          46,
+          [
+            1
+          ]
+        ],
+        [
+          76,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          93,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 93,
+      "seed": 512424,
+      "split": 26,
+      "targets": [
+        [
+          "door",
+          "red"
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "door",
+          "red"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 2,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 54,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          4,
+          [
+            1
+          ]
+        ],
+        [
+          54,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          66,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 66,
+      "seed": 512463,
+      "split": 1,
+      "targets": [
+        [
+          "ball",
+          null
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "ball",
+          null
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 22,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 94,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          22,
+          [
+            1
+          ]
+        ],
+        [
+          23,
+          [
+            1
+          ]
+        ],
+        [
+          31,
+          [
+            0
+          ]
+        ],
+        [
+          39,
+          [
+            1
+          ]
+        ],
+        [
+          66,
+          [
+            1
+          ]
+        ],
+        [
+          67,
+          [
+            1
+          ]
+        ],
+        [
+          100,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 100,
+      "seed": 512524,
+      "split": 18,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "door",
+          "grey"
+        ],
+        [
+          "box",
+          "red"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 49,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 59,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 144,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          36,
+          [
+            2
+          ]
+        ],
+        [
+          37,
+          [
+            2
+          ]
+        ],
+        [
+          49,
+          [
+            0
+          ]
+        ],
+        [
+          50,
+          [
+            0
+          ]
+        ],
+        [
+          61,
+          [
+            0
+          ]
+        ],
+        [
+          62,
+          [
+            0
+          ]
+        ],
+        [
+          66,
+          [
+            0
+          ]
+        ],
+        [
+          91,
+          [
+            0
+          ]
+        ],
+        [
+          124,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          131,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 131,
+      "seed": 512610,
+      "split": 50,
+      "targets": [
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "box",
+          "red"
+        ],
+        [
+          "door",
+          "green"
+        ],
+        [
+          "box",
+          "red"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 38,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 45,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 143,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          38,
+          [
+            0
+          ]
+        ],
+        [
+          143,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          144,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 144,
+      "seed": 512737,
+      "split": 43,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "ball",
+          "green"
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "ball",
+          "green"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 1,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 107,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 202,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          77,
+          [
+            0
+          ]
+        ],
+        [
+          78,
+          [
+            0
+          ]
+        ],
+        [
+          187,
+          [
+            0
+          ]
+        ],
+        [
+          188,
+          [
+            0
+          ]
+        ],
+        [
+          194,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          200,
+          [
+            0
+          ]
+        ],
+        [
+          228,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 228,
+      "seed": 512811,
+      "split": 104,
+      "targets": [
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "box",
+          "yellow"
+        ],
+        [
+          "key",
+          "green"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 70,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 115,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 133,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          28,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          72,
+          [
+            1
+          ]
+        ],
+        [
+          117,
+          [
+            2
+          ]
+        ],
+        [
+          135,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 135,
+      "seed": 512996,
+      "split": 26,
+      "targets": [
+        [
+          "ball",
+          "purple"
+        ],
+        [
+          "key",
+          "purple"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "ball",
+          "purple"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 65,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 123,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 135,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          67,
+          [
+            1
+          ]
+        ],
+        [
+          68,
+          [
+            1
+          ]
+        ],
+        [
+          125,
+          [
+            2
+          ]
+        ],
+        [
+          137,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 137,
+      "seed": 513023,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "door",
+          "grey"
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        8,
+        6
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 5,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            3
+          ],
+          "t": 13,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            2
+          ],
+          "t": 18,
+          "true_remaining": [
+            3
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          5,
+          [
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            3
+          ]
+        ],
+        [
+          14,
+          [
+            3
+          ]
+        ],
+        [
+          18,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          22,
+          [
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 22,
+      "seed": 513031,
+      "split": 19,
+      "targets": [
+        [
+          "box",
+          "green"
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "key",
+          "red"
+        ],
+        [
+          "door",
+          "purple"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        4,
+        11
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 4,
+          "true_remaining": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            1,
+            3
+          ],
+          "t": 39,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          9,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          12,
+          [
+            2
+          ]
+        ],
+        [
+          43,
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 43,
+      "seed": 513158,
+      "split": 1,
+      "targets": [
+        [
+          "key",
+          null
+        ],
+        [
+          "key",
+          null
+        ],
+        [
+          "ball",
+          null
+        ],
+        [
+          "key",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 16,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 67,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 74,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          16,
+          [
+            0
+          ]
+        ],
+        [
+          29,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          115,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 115,
+      "seed": 513159,
+      "split": 17,
+      "targets": [
+        [
+          "key",
+          "purple"
+        ],
+        [
+          "ball",
+          null
+        ],
+        [
+          "door",
+          "purple"
+        ],
+        [
+          "ball",
+          null
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 35,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 123,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          62,
+          [
+            1
+          ]
+        ],
+        [
+          63,
+          [
+            1
+          ]
+        ],
+        [
+          109,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          136,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 136,
+      "seed": 513402,
+      "split": 29,
+      "targets": [
+        [
+          "door",
+          "red"
+        ],
+        [
+          "door",
+          "grey"
+        ],
+        [
+          "door",
+          "red"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 28,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 44,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 90,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          28,
+          [
+            0
+          ]
+        ],
+        [
+          34,
+          [
+            0
+          ]
+        ],
+        [
+          35,
+          [
+            0
+          ]
+        ],
+        [
+          45,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          53,
+          [
+            0
+          ]
+        ],
+        [
+          69,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 69,
+      "seed": 513580,
+      "split": 29,
+      "targets": [
+        [
+          "door",
+          "green"
+        ],
+        [
+          "box",
+          "green"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "box",
+          "green"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 97,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 120,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          29,
+          [
+            1
+          ]
+        ],
+        [
+          60,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 60,
+      "seed": 513590,
+      "split": 1,
+      "targets": [
+        [
+          "box",
+          null
+        ],
+        [
+          "ball",
+          "purple"
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        5
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            1
+          ],
+          "t": 98,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 125,
+          "true_remaining": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          72,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          106,
+          [
+            1
+          ]
+        ]
+      ],
+      "promise_steps": 106,
+      "seed": 513595,
+      "split": 68,
+      "targets": [
+        [
+          "ball",
+          "grey"
+        ],
+        [
+          "ball",
+          "green"
+        ],
+        [
+          "ball",
+          "grey"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 2,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 10,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 26,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          14,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          17,
+          [
+            1
+          ]
+        ],
+        [
+          26,
+          [
+            2
+          ]
+        ],
+        [
+          36,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 36,
+      "seed": 513658,
+      "split": 2,
+      "targets": [
+        [
+          "door",
+          null
+        ],
+        [
+          "box",
+          "red"
+        ],
+        [
+          "key",
+          "green"
+        ],
+        [
+          "door",
+          "green"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 4,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 56,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 78,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          22,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          56,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 56,
+      "seed": 513685,
+      "split": 18,
+      "targets": [
+        [
+          "box",
+          "red"
+        ],
+        [
+          "ball",
+          "blue"
+        ],
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "ball",
+          "blue"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        4,
+        10
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 45,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 60,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            3
+          ],
+          "t": 72,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          45,
+          [
+            0
+          ]
+        ],
+        [
+          66,
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          77,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 77,
+      "seed": 513728,
+      "split": 57,
+      "targets": [
+        [
+          "key",
+          "red"
+        ],
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "box",
+          "grey"
+        ],
+        [
+          "key",
+          "yellow"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        1,
+        8,
+        6
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            0
+          ],
+          "t": 3,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            3
+          ],
+          "t": 82,
+          "true_remaining": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            1,
+            2
+          ],
+          "t": 145,
+          "true_remaining": [
+            3
+          ]
+        }
+      ],
+      "kept": [
+        0,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          3,
+          [
+            0
+          ]
+        ],
+        [
+          82,
+          [
+            3
+          ]
+        ],
+        [
+          145,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          204,
+          [
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 204,
+      "seed": 513771,
+      "split": 146,
+      "targets": [
+        [
+          "key",
+          "blue"
+        ],
+        [
+          "box",
+          null
+        ],
+        [
+          "box",
+          "green"
+        ],
+        [
+          "key",
+          "grey"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        8,
+        5
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 54,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            2
+          ],
+          "hits": [
+            3
+          ],
+          "t": 58,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            2
+          ],
+          "t": 59,
+          "true_remaining": [
+            3
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          54,
+          [
+            1
+          ]
+        ],
+        [
+          58,
+          [
+            3
+          ]
+        ],
+        [
+          59,
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          60,
+          [
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 60,
+      "seed": 513817,
+      "split": 60,
+      "targets": [
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "ball",
+          "green"
+        ],
+        [
+          "door",
+          "blue"
+        ],
+        [
+          "box",
+          "green"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        2,
+        4,
+        9
+      ],
+      "category": "plan_invalid",
+      "changes": [
+        {
+          "assumed_remaining": [
+            2,
+            3
+          ],
+          "hits": [
+            1
+          ],
+          "t": 7,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [
+            3
+          ],
+          "hits": [
+            2
+          ],
+          "t": 155,
+          "true_remaining": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            3
+          ],
+          "t": 162,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2,
+        3
+      ],
+      "promise_hits": [
+        [
+          148,
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          153,
+          [
+            1
+          ]
+        ],
+        [
+          165,
+          [
+            2
+          ]
+        ],
+        [
+          172,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "promise_steps": 172,
+      "seed": 513874,
+      "split": 2,
+      "targets": [
+        [
+          "box",
+          "purple"
+        ],
+        [
+          "key",
+          "yellow"
+        ],
+        [
+          "ball",
+          "yellow"
+        ],
+        [
+          "box",
+          "purple"
+        ]
+      ],
+      "timeout": 2304,
+      "widths": [
+        2,
+        2
+      ]
+    },
+    {
+      "abstract_counterexample": [
+        4,
+        3
+      ],
+      "category": "order_only",
+      "changes": [
+        {
+          "assumed_remaining": [
+            1
+          ],
+          "hits": [
+            2
+          ],
+          "t": 58,
+          "true_remaining": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "assumed_remaining": [],
+          "hits": [
+            0,
+            1
+          ],
+          "t": 127,
+          "true_remaining": [
+            2
+          ]
+        }
+      ],
+      "kept": [
+        1,
+        2
+      ],
+      "promise_hits": [
+        [
+          58,
+          [
+            2
+          ]
+        ],
+        [
+          59,
+          [
+            2
+          ]
+        ],
+        [
+          71,
+          [
+            2
+          ]
+        ],
+        [
+          127,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          179,
+          [
+            2
+          ]
+        ]
+      ],
+      "promise_steps": 179,
+      "seed": 513995,
+      "split": 128,
+      "targets": [
+        [
+          "key",
+          null
+        ],
+        [
+          "key",
+          "grey"
+        ],
+        [
+          "door",
+          "purple"
+        ]
+      ],
+      "timeout": 1728,
+      "widths": [
+        1,
+        2
+      ]
+    }
+  ]
+}

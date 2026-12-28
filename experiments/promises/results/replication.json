@@ -1,0 +1,299 @@
+{
+  "arms": {
+    "guard": {
+      "reward": 0.9391232384575738,
+      "runs": 537,
+      "steps": 447573,
+      "successes": 6144,
+      "timeouts": 0
+    },
+    "ledger": {
+      "reward": 0.9389448801676432,
+      "runs": 6144,
+      "steps": 449944,
+      "successes": 6144,
+      "timeouts": 0
+    },
+    "promise": {
+      "reward": 0.9390931659274631,
+      "runs": 456,
+      "steps": 448046,
+      "successes": 6144,
+      "timeouts": 0
+    }
+  },
+  "by_shape": {
+    "1": {
+      "avg_delta": 0.0,
+      "better": 0,
+      "different_actions": 0,
+      "fewer_steps": 0,
+      "harms": 0,
+      "more_steps": 0,
+      "n": 2070,
+      "repairs": 0,
+      "steps_saved": 0,
+      "worse": 0
+    },
+    "1+1": {
+      "avg_delta": -2.334412350597654e-05,
+      "better": 8,
+      "different_actions": 13,
+      "fewer_steps": 8,
+      "harms": 0,
+      "more_steps": 2,
+      "n": 502,
+      "repairs": 0,
+      "steps_saved": -15,
+      "worse": 2
+    },
+    "1+2": {
+      "avg_delta": 0.00013447745901639353,
+      "better": 13,
+      "different_actions": 17,
+      "fewer_steps": 13,
+      "harms": 0,
+      "more_steps": 2,
+      "n": 488,
+      "repairs": 0,
+      "steps_saved": 126,
+      "worse": 2
+    },
+    "2": {
+      "avg_delta": 8.978150651858993e-05,
+      "better": 39,
+      "different_actions": 52,
+      "fewer_steps": 39,
+      "harms": 0,
+      "more_steps": 9,
+      "n": 2071,
+      "repairs": 0,
+      "steps_saved": 238,
+      "worse": 9
+    },
+    "2+1": {
+      "avg_delta": 0.0005177756033920419,
+      "better": 34,
+      "different_actions": 49,
+      "fewer_steps": 34,
+      "harms": 0,
+      "more_steps": 9,
+      "n": 511,
+      "repairs": 0,
+      "steps_saved": 508,
+      "worse": 9
+    },
+    "2+2": {
+      "avg_delta": 0.0008100410856573698,
+      "better": 48,
+      "different_actions": 56,
+      "fewer_steps": 48,
+      "harms": 0,
+      "more_steps": 4,
+      "n": 502,
+      "repairs": 0,
+      "steps_saved": 1041,
+      "worse": 4
+    }
+  },
+  "comparisons": {
+    "guard": {
+      "avg_delta": -3.0072530110677054e-05,
+      "better": 7,
+      "different_actions": 28,
+      "fewer_steps": 7,
+      "harms": 0,
+      "more_steps": 20,
+      "n": 6144,
+      "repairs": 0,
+      "steps_saved": -473,
+      "worse": 20
+    },
+    "ledger": {
+      "avg_delta": 0.00014828575981987836,
+      "better": 142,
+      "ci": [
+        7.215658823649079e-05,
+        0.0002237998114691839
+      ],
+      "different_actions": 187,
+      "fewer_steps": 142,
+      "harms": 0,
+      "more_steps": 26,
+      "n": 6144,
+      "randomization_p": 3.999960000399996e-05,
+      "repairs": 0,
+      "steps_saved": 1898,
+      "worse": 26
+    }
+  },
+  "costs": {
+    "ledger": {
+      "maximum": {
+        "heads": 4,
+        "live": 6,
+        "lower": 5,
+        "overlap": false,
+        "packed": 15,
+        "python_bytes": 48,
+        "qbits": 3,
+        "raw_bits": 27,
+        "raw_packed": 4,
+        "raw_python_bytes": 37,
+        "states": 5,
+        "table_bits": 114
+      },
+      "total": {
+        "heads": 11707,
+        "live": 15326,
+        "lower": 12542,
+        "overlap": 0,
+        "packed": 27779,
+        "python_bytes": 230531,
+        "qbits": 5548,
+        "raw_bits": 91758,
+        "raw_packed": 14291,
+        "raw_python_bytes": 217043,
+        "states": 12542,
+        "table_bits": 189162
+      }
+    },
+    "promise": {
+      "maximum": {
+        "heads": 4,
+        "live": 6,
+        "lower": 5,
+        "overlap": false,
+        "packed": 15,
+        "python_bytes": 48,
+        "qbits": 3,
+        "raw_bits": 27,
+        "raw_packed": 4,
+        "raw_python_bytes": 37,
+        "states": 5,
+        "table_bits": 114
+      },
+      "total": {
+        "heads": 11472,
+        "live": 15326,
+        "lower": 12270,
+        "overlap": 0,
+        "packed": 27179,
+        "python_bytes": 229931,
+        "qbits": 5326,
+        "raw_bits": 91758,
+        "raw_packed": 14291,
+        "raw_python_bytes": 217043,
+        "states": 12270,
+        "table_bits": 184405
+      }
+    },
+    "strata": {
+      "packed_equal": {
+        "avg_delta": 2.448456344487853e-05,
+        "better": 10,
+        "different_actions": 12,
+        "fewer_steps": 10,
+        "harms": 0,
+        "more_steps": 1,
+        "n": 5887,
+        "repairs": 0,
+        "steps_saved": 369,
+        "worse": 1
+      },
+      "packed_less": {
+        "avg_delta": 0.002930243945868943,
+        "better": 118,
+        "different_actions": 154,
+        "fewer_steps": 118,
+        "harms": 0,
+        "more_steps": 21,
+        "n": 234,
+        "repairs": 0,
+        "steps_saved": 1360,
+        "worse": 21
+      },
+      "packed_more": {
+        "avg_delta": 0.0035326086956521756,
+        "better": 14,
+        "different_actions": 21,
+        "fewer_steps": 14,
+        "harms": 0,
+        "more_steps": 4,
+        "n": 23,
+        "repairs": 0,
+        "steps_saved": 169,
+        "worse": 4
+      },
+      "qbits_equal": {
+        "avg_delta": 4.4978262704710445e-05,
+        "better": 31,
+        "different_actions": 42,
+        "fewer_steps": 31,
+        "harms": 0,
+        "more_steps": 5,
+        "n": 5923,
+        "repairs": 0,
+        "steps_saved": 643,
+        "worse": 5
+      },
+      "qbits_less": {
+        "avg_delta": 0.002917020173453994,
+        "better": 111,
+        "different_actions": 145,
+        "fewer_steps": 111,
+        "harms": 0,
+        "more_steps": 21,
+        "n": 221,
+        "repairs": 0,
+        "steps_saved": 1255,
+        "worse": 21
+      },
+      "qbits_more": {
+        "n": 0
+      },
+      "states_equal": {
+        "avg_delta": 2.448456344487853e-05,
+        "better": 10,
+        "different_actions": 12,
+        "fewer_steps": 10,
+        "harms": 0,
+        "more_steps": 1,
+        "n": 5887,
+        "repairs": 0,
+        "steps_saved": 369,
+        "worse": 1
+      },
+      "states_less": {
+        "avg_delta": 0.002930243945868943,
+        "better": 118,
+        "different_actions": 154,
+        "fewer_steps": 118,
+        "harms": 0,
+        "more_steps": 21,
+        "n": 234,
+        "repairs": 0,
+        "steps_saved": 1360,
+        "worse": 21
+      },
+      "states_more": {
+        "avg_delta": 0.0035326086956521756,
+        "better": 14,
+        "different_actions": 21,
+        "fewer_steps": 14,
+        "harms": 0,
+        "more_steps": 4,
+        "n": 23,
+        "repairs": 0,
+        "steps_saved": 169,
+        "worse": 4
+      }
+    }
+  },
+  "examples": [
+    523906,
+    523187
+  ],
+  "n_layouts": 6144,
+  "raw_cheaper_or_equal": 6144
+}
