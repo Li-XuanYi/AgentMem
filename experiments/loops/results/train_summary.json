@@ -1,0 +1,380 @@
+{
+  "errors": 0,
+  "isolated": {
+    "all": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 106,
+      "mean_value": 6.537242472266223e-05,
+      "n": 1262,
+      "reverse": 0,
+      "success_flip": 16
+    },
+    "by_op": {
+      "door": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 103,
+        "mean_value": 0.0,
+        "n": 68,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "lift": {
+        "flip": 7,
+        "max_flip_gap": 52,
+        "max_gap": 78,
+        "mean_value": 0.0009733333333333285,
+        "n": 45,
+        "reverse": 0,
+        "success_flip": 8
+      },
+      "look": {
+        "flip": 6,
+        "max_flip_gap": 31,
+        "max_gap": 81,
+        "mean_value": 0.00021499999999999975,
+        "n": 180,
+        "reverse": 0,
+        "success_flip": 8
+      }
+    },
+    "by_verb": {
+      "goto": {
+        "flip": 6,
+        "max_flip_gap": 31,
+        "max_gap": 60,
+        "mean_value": 0.0006910714285714278,
+        "n": 56,
+        "reverse": 0,
+        "success_flip": 8
+      },
+      "open": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 103,
+        "mean_value": 0.0,
+        "n": 118,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "pickup": {
+        "flip": 7,
+        "max_flip_gap": 52,
+        "max_gap": 81,
+        "mean_value": 0.0003680672268907545,
+        "n": 119,
+        "reverse": 0,
+        "success_flip": 8
+      }
+    },
+    "by_verb_op": {
+      "goto": {
+        "look": {
+          "flip": 6,
+          "max_flip_gap": 31,
+          "max_gap": 60,
+          "mean_value": 0.0006910714285714278,
+          "n": 56,
+          "reverse": 0,
+          "success_flip": 8
+        }
+      },
+      "open": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 103,
+          "mean_value": 0.0,
+          "n": 68,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 59,
+          "mean_value": 0.0,
+          "n": 50,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      },
+      "pickup": {
+        "lift": {
+          "flip": 7,
+          "max_flip_gap": 52,
+          "max_gap": 78,
+          "mean_value": 0.0009733333333333285,
+          "n": 45,
+          "reverse": 0,
+          "success_flip": 8
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 81,
+          "mean_value": 0.0,
+          "n": 74,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      }
+    },
+    "clean": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 106,
+      "mean_value": 6.537242472266223e-05,
+      "n": 1262,
+      "reverse": 0,
+      "success_flip": 16
+    },
+    "clean_other": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 106,
+      "mean_value": 0.0,
+      "n": 969,
+      "reverse": 0,
+      "success_flip": 0
+    },
+    "clean_same": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.0002815699658703063,
+      "n": 293,
+      "reverse": 0,
+      "success_flip": 16
+    },
+    "clean_same_gap16": {
+      "flip": 5,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.0003364485981308399,
+      "n": 107,
+      "reverse": 0,
+      "success_flip": 5
+    },
+    "clean_same_gap32": {
+      "flip": 2,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.00024545454545454366,
+      "n": 44,
+      "reverse": 0,
+      "success_flip": 2
+    },
+    "clean_same_gap64": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 103,
+      "mean_value": 0.0,
+      "n": 6,
+      "reverse": 0,
+      "success_flip": 0
+    }
+  },
+  "level": "BabyAI-MiniBossLevel-v0",
+  "measured": 595,
+  "opportunities": 582,
+  "pairs": {
+    "all": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 106,
+      "mean_value": 4.6848381601362715e-05,
+      "n": 1761,
+      "reverse": 0,
+      "success_flip": 18
+    },
+    "by_op": {
+      "door": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 103,
+        "mean_value": 0.0,
+        "n": 117,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "lift": {
+        "flip": 7,
+        "max_flip_gap": 52,
+        "max_gap": 78,
+        "mean_value": 0.00046595744680850835,
+        "n": 94,
+        "reverse": 0,
+        "success_flip": 8
+      },
+      "look": {
+        "flip": 6,
+        "max_flip_gap": 31,
+        "max_gap": 98,
+        "mean_value": 0.00017048458149779717,
+        "n": 227,
+        "reverse": 0,
+        "success_flip": 8
+      }
+    },
+    "by_verb": {
+      "goto": {
+        "flip": 6,
+        "max_flip_gap": 31,
+        "max_gap": 60,
+        "mean_value": 0.0002909774436090222,
+        "n": 133,
+        "reverse": 0,
+        "success_flip": 8
+      },
+      "open": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 103,
+        "mean_value": 0.0,
+        "n": 167,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "pickup": {
+        "flip": 7,
+        "max_flip_gap": 52,
+        "max_gap": 81,
+        "mean_value": 0.00031739130434782454,
+        "n": 138,
+        "reverse": 0,
+        "success_flip": 8
+      }
+    },
+    "by_verb_op": {
+      "goto": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 57,
+          "mean_value": 0.0,
+          "n": 26,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "lift": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 53,
+          "mean_value": 0.0,
+          "n": 37,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 6,
+          "max_flip_gap": 31,
+          "max_gap": 60,
+          "mean_value": 0.0005528571428571423,
+          "n": 70,
+          "reverse": 0,
+          "success_flip": 8
+        }
+      },
+      "open": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 103,
+          "mean_value": 0.0,
+          "n": 91,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 98,
+          "mean_value": 0.0,
+          "n": 76,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      },
+      "pickup": {
+        "lift": {
+          "flip": 7,
+          "max_flip_gap": 52,
+          "max_gap": 78,
+          "mean_value": 0.0007684210526315751,
+          "n": 57,
+          "reverse": 0,
+          "success_flip": 8
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 81,
+          "mean_value": 0.0,
+          "n": 81,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      }
+    },
+    "clean": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 106,
+      "mean_value": 4.847238542890702e-05,
+      "n": 1702,
+      "reverse": 0,
+      "success_flip": 16
+    },
+    "clean_other": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 106,
+      "mean_value": 0.0,
+      "n": 1264,
+      "reverse": 0,
+      "success_flip": 0
+    },
+    "clean_same": {
+      "flip": 13,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.00018835616438356105,
+      "n": 438,
+      "reverse": 0,
+      "success_flip": 16
+    },
+    "clean_same_gap16": {
+      "flip": 5,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.00023684210526315702,
+      "n": 152,
+      "reverse": 0,
+      "success_flip": 5
+    },
+    "clean_same_gap32": {
+      "flip": 2,
+      "max_flip_gap": 52,
+      "max_gap": 103,
+      "mean_value": 0.00017142857142857018,
+      "n": 63,
+      "reverse": 0,
+      "success_flip": 2
+    },
+    "clean_same_gap64": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 103,
+      "mean_value": 0.0,
+      "n": 8,
+      "reverse": 0,
+      "success_flip": 0
+    }
+  },
+  "query_steps": 806305,
+  "screened": 6144,
+  "unequal": 59,
+  "unmatched": 0
+}

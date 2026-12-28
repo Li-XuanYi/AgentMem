@@ -1,0 +1,132 @@
+{
+  "goto": {
+    "actions": {
+      "active_keep": "02210052222022523112411222022522202111021222221222314",
+      "active_skip": "022100522220225231124112220225222021121222221222314",
+      "sham_keep": "02266052222022523112411222022522202111021222221222314",
+      "sham_skip": "0226605222202252311241122202252220211212222212223146666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666"
+    },
+    "cut": 36,
+    "mission": "go to the red box and go to a ball, then put the yellow key next to the grey key",
+    "row": {
+      "active_b": true,
+      "active_keep": {
+        "error": "",
+        "mask": 9,
+        "reward": 0.88075,
+        "steps": 53,
+        "success": 1,
+        "timeout": 0
+      },
+      "active_late": false,
+      "active_skip": {
+        "error": "",
+        "mask": 9,
+        "reward": 0.88525,
+        "steps": 51,
+        "success": 1,
+        "timeout": 0
+      },
+      "clean": true,
+      "da": 0.0044999999999999485,
+      "ds": -0.88075,
+      "equal": true,
+      "flip": true,
+      "gap": 31,
+      "interaction": 0.88525,
+      "isolated": true,
+      "matched": true,
+      "moment": 3,
+      "op": "look",
+      "reverse": false,
+      "same": true,
+      "seed": 554783,
+      "sham_b": false,
+      "sham_keep": {
+        "error": "",
+        "mask": 8,
+        "reward": 0.88075,
+        "steps": 53,
+        "success": 1,
+        "timeout": 0
+      },
+      "sham_late": false,
+      "sham_skip": {
+        "error": "",
+        "mask": 8,
+        "reward": 0.0,
+        "steps": 400,
+        "success": 0,
+        "timeout": 1
+      },
+      "success_flip": true,
+      "value": 0.0022499999999999742,
+      "verb": "goto"
+    }
+  },
+  "pickup": {
+    "actions": {
+      "active_keep": "113402213124020252220225222213122222212222122504122220340034122220302224",
+      "active_skip": "11340221312402025222022522221312222221222212250412222034022220302224",
+      "sham_keep": "1166022131240202522202252222131222222122221225041222203400341222203022240213",
+      "sham_skip": "11660221312402025222022522221312222221222212250412222034022220302224021346666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666"
+    },
+    "cut": 56,
+    "mission": "pick up the red key and pick up a green key, then put the green box next to the red key and pick up the red key",
+    "row": {
+      "active_b": true,
+      "active_keep": {
+        "error": "",
+        "mask": 11,
+        "reward": 0.8704000000000001,
+        "steps": 72,
+        "success": 1,
+        "timeout": 0
+      },
+      "active_late": false,
+      "active_skip": {
+        "error": "",
+        "mask": 11,
+        "reward": 0.8775999999999999,
+        "steps": 68,
+        "success": 1,
+        "timeout": 0
+      },
+      "clean": true,
+      "da": 0.007199999999999873,
+      "ds": -0.8632,
+      "equal": true,
+      "flip": true,
+      "gap": 52,
+      "interaction": 0.8703999999999998,
+      "isolated": true,
+      "matched": true,
+      "moment": 2,
+      "op": "lift",
+      "reverse": false,
+      "same": true,
+      "seed": 550535,
+      "sham_b": false,
+      "sham_keep": {
+        "error": "",
+        "mask": 9,
+        "reward": 0.8632,
+        "steps": 76,
+        "success": 1,
+        "timeout": 0
+      },
+      "sham_late": false,
+      "sham_skip": {
+        "error": "",
+        "mask": 9,
+        "reward": 0.0,
+        "steps": 500,
+        "success": 0,
+        "timeout": 1
+      },
+      "success_flip": true,
+      "value": 0.0035999999999999366,
+      "verb": "pickup"
+    }
+  }
+}
