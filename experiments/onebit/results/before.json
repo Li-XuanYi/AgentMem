@@ -1,0 +1,282 @@
+{
+  "5300": {
+    "seed": 5300,
+    "digests": {
+      "source": "a95d24c0497eb85b69558370d3739cc553ed6758e1e846b7407384b04a66b2fc",
+      "target": "055b9c9e0e4ab0151889b4c59476f1aaafd2b7ec8aa6df2129e74f94fd1f23b2",
+      "params": "a4ec31fdb81457c679aa502190be38dbffe4d50ecedfac8c3e7fced9febe9faf"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6358,
+        "successes": 306,
+        "sizes": [
+          264,
+          749,
+          514
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 358,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5301": {
+    "seed": 5301,
+    "digests": {
+      "source": "202437acbe382db7b151cf156a9765fbdcbe2c3a39e1a0cc37753a14a9c8d198",
+      "target": "3c84f084abbb8cb0750e30bd6d7235398c0edc35f4ab6e36e454469d53f82ba9",
+      "params": "e36a79f4cbd012e73512d876cfb808a80ee294803ec7337f1c227e0571a28d20"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6363,
+        "successes": 280,
+        "sizes": [
+          229,
+          814,
+          484
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 344,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5302": {
+    "seed": 5302,
+    "digests": {
+      "source": "e863124fee36a54cfb2dea2fa8fb05a50e999335444eb15a26d8e885fff646e9",
+      "target": "21de48364af16d4a718f1e262fa9ec25224928b6734d726cffa6771e96b3a5f9",
+      "params": "f68c1cf3d5851d69f5d645daad4211f10c36a7df68fe9b4695f79b896ad263a1"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6300,
+        "successes": 315,
+        "sizes": [
+          278,
+          779,
+          470
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 384,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5303": {
+    "seed": 5303,
+    "digests": {
+      "source": "0a532ec4a91f5d7a2cd930a21b26aed45e4609a8e880db46f7d3e77644c4e15f",
+      "target": "d8c6b14618112640a07a90fd6f1b4f75488179fa760c26041c6902e0d242694d",
+      "params": "ba7acac2ee3f10f4c0673893603275c8c277d018e5ee993b43e146dd081b92ee"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6337,
+        "successes": 288,
+        "sizes": [
+          232,
+          834,
+          461
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 350,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5304": {
+    "seed": 5304,
+    "digests": {
+      "source": "cb972da533ce00bb9a9da8a67f3d41c1fd87b148fd1f89a937eec7e4bae3014d",
+      "target": "c2b972ad2e19fdbb0f6985700299997f353af74041df41f6bf82215ed5958cdc",
+      "params": "b18899d53a8227f711ffaabcaf8c0f05302be933250ed77250de88b5ffa107a1"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6353,
+        "successes": 310,
+        "sizes": [
+          240,
+          802,
+          485
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 369,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5305": {
+    "seed": 5305,
+    "digests": {
+      "source": "66917c6e2fd3ed6a602c3903640626e43ed75a3017314eb8b2e701d77474c576",
+      "target": "cb16edb4afa794419167e74226e6dec0c891d25bf68d0bafe31d779ff2e97794",
+      "params": "938525c9705438c998c85276e4f366071f61aa3478054321b290d40fc9cea34c"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6390,
+        "successes": 295,
+        "sizes": [
+          230,
+          785,
+          512
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 353,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5306": {
+    "seed": 5306,
+    "digests": {
+      "source": "c8f0af16e372303ee42c8331a08a32554724340795904cca8359db289d8a5d41",
+      "target": "570c852fceb0323df9f3cb68b605d5523e316e37b1aaf7a230ec6a399dbe5db4",
+      "params": "fd44865e5639a1fbf83ba896f7373ed42daf0aaa828cb553651c5385f0ea3539"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6361,
+        "successes": 275,
+        "sizes": [
+          218,
+          838,
+          471
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 335,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5307": {
+    "seed": 5307,
+    "digests": {
+      "source": "9bb436ba0eaeb74a0bfbb351a73cde5df714f714d5d13e7dd008d1fab1e8cff7",
+      "target": "5d24e7e7c8707eaec8763c3f28d7f75c2c6d291588330d13de321d9b99fb0408",
+      "params": "31063ce89669e443be526d76191963f7a494fbbf06ab15b650d3c830120b14e1"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6336,
+        "successes": 311,
+        "sizes": [
+          265,
+          769,
+          493
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 378,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5308": {
+    "seed": 5308,
+    "digests": {
+      "source": "7a40ff78afc30758a75c97aead3cad381587912dc373e2a54c0c19a3d357afec",
+      "target": "e511ddfaf81c8035a78f8a5ee07a2a37bcd8fc66d1e83e6c076dc228390cf980",
+      "params": "89cdb6fa1c3d7c342494356cd74e5f7f8239e51a3ace7fb6fa876ec8f5ef9688"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6334,
+        "successes": 301,
+        "sizes": [
+          228,
+          845,
+          454
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 371,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  },
+  "5309": {
+    "seed": 5309,
+    "digests": {
+      "source": "62657812fb824b01905b7fc9448c21c3fa5ce984d673bb14ab77b8b1b84638c8",
+      "target": "ef0605dcbf58cb9a7ebbfe291cb54b441043e493d14ebb4c7ab0377066b6d287",
+      "params": "68bdf01abed32aff70a813733ca15f68edae92ea5e9557e2441ba489a695e50f"
+    },
+    "logs": {
+      "mixed": {
+        "shown": 6415,
+        "successes": 306,
+        "sizes": [
+          205,
+          810,
+          512
+        ]
+      },
+      "fixed": {
+        "shown": 7635,
+        "successes": 352,
+        "sizes": [
+          0,
+          0,
+          1527
+        ]
+      }
+    }
+  }
+}
