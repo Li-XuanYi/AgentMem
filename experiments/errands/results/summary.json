@@ -1,0 +1,1722 @@
+{
+  "standard": {
+    "environment": "BabyAI-GoToSeq-v0",
+    "first": 451000,
+    "last": 453047,
+    "n": 2048,
+    "distinct_resets": 2048,
+    "methods": {
+      "expert": {
+        "reward": 0.9405907948811849,
+        "successes": 2048,
+        "steps": 147149,
+        "truncations": 0,
+        "runs": 2048,
+        "executed_steps": 147149
+      },
+      "ledger": {
+        "reward": 0.9406948089599609,
+        "successes": 2048,
+        "steps": 146690,
+        "truncations": 0,
+        "runs": 2048,
+        "executed_steps": 146690
+      },
+      "serial": {
+        "reward": 0.9405907948811849,
+        "successes": 2048,
+        "steps": 147149,
+        "truncations": 0,
+        "runs": 265,
+        "executed_steps": 23832
+      },
+      "skip": {
+        "reward": 0.9406631469726563,
+        "successes": 2048,
+        "steps": 146830,
+        "truncations": 0,
+        "runs": 63,
+        "executed_steps": 6504
+      },
+      "early": {
+        "reward": 0.9405907948811849,
+        "successes": 2048,
+        "steps": 147149,
+        "truncations": 0,
+        "runs": 63,
+        "executed_steps": 6823
+      },
+      "late": {
+        "reward": 0.9406948089599609,
+        "successes": 2048,
+        "steps": 146690,
+        "truncations": 0,
+        "runs": 210,
+        "executed_steps": 17723
+      },
+      "boundary": {
+        "reward": 0.9406948089599609,
+        "successes": 2048,
+        "steps": 146690,
+        "truncations": 0,
+        "runs": 35,
+        "executed_steps": 3004
+      }
+    },
+    "comparison": {
+      "expert": {
+        "n": 2048,
+        "avg_delta": 0.00010401407877604177,
+        "better": 32,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 459,
+        "fewer_steps": 32,
+        "more_steps": 0,
+        "differ_from_ledger": 36,
+        "randomization_p": 9.99990000099999e-06,
+        "ci": [
+          6.052335103352873e-05,
+          0.00015335400899251335
+        ]
+      },
+      "serial": {
+        "n": 2048,
+        "avg_delta": 0.00010401407877604177,
+        "better": 32,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 459,
+        "fewer_steps": 32,
+        "more_steps": 0,
+        "differ_from_ledger": 35
+      },
+      "skip": {
+        "n": 2048,
+        "avg_delta": 3.1661987304687435e-05,
+        "better": 11,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 140,
+        "fewer_steps": 11,
+        "more_steps": 0,
+        "differ_from_ledger": 13
+      },
+      "early": {
+        "n": 2048,
+        "avg_delta": 0.00010401407877604177,
+        "better": 32,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 459,
+        "fewer_steps": 32,
+        "more_steps": 0,
+        "differ_from_ledger": 35
+      },
+      "late": {
+        "n": 2048,
+        "avg_delta": 0.0,
+        "better": 0,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 0,
+        "fewer_steps": 0,
+        "more_steps": 0,
+        "differ_from_ledger": 0
+      },
+      "boundary": {
+        "n": 2048,
+        "avg_delta": 0.0,
+        "better": 0,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 0,
+        "fewer_steps": 0,
+        "more_steps": 0,
+        "differ_from_ledger": 0
+      }
+    },
+    "serial_vs_expert": {
+      "n": 2048,
+      "avg_delta": 0.0,
+      "better": 0,
+      "worse": 0,
+      "repairs": 0,
+      "harms": 0,
+      "steps_saved": 0,
+      "fewer_steps": 0,
+      "more_steps": 0,
+      "differ_from_ledger": null
+    },
+    "groups": {
+      "1": {
+        "expert": {
+          "n": 685,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 685,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 685,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 685,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "1then1": {
+        "expert": {
+          "n": 155,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 155,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 155,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 155,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "2then1": {
+        "expert": {
+          "n": 181,
+          "avg_delta": 0.0007452808471454886,
+          "better": 20,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 259,
+          "fewer_steps": 20,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        },
+        "early": {
+          "n": 181,
+          "avg_delta": 0.0007452808471454886,
+          "better": 20,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 259,
+          "fewer_steps": 20,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        },
+        "skip": {
+          "n": 181,
+          "avg_delta": 0.0002244475138121536,
+          "better": 7,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 78,
+          "fewer_steps": 7,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "serial": {
+          "n": 181,
+          "avg_delta": 0.0007452808471454886,
+          "better": 20,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 259,
+          "fewer_steps": 20,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        }
+      },
+      "eligible": {
+        "expert": {
+          "n": 356,
+          "avg_delta": 0.0005983731273408245,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "early": {
+          "n": 356,
+          "avg_delta": 0.0005983731273408245,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "skip": {
+          "n": 356,
+          "avg_delta": 0.00018214536516853895,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "serial": {
+          "n": 356,
+          "avg_delta": 0.0005983731273408245,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        }
+      },
+      "2": {
+        "expert": {
+          "n": 661,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 661,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 661,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 661,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "2then2": {
+        "expert": {
+          "n": 175,
+          "avg_delta": 0.00044642857142857207,
+          "better": 12,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 200,
+          "fewer_steps": 12,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "early": {
+          "n": 175,
+          "avg_delta": 0.00044642857142857207,
+          "better": 12,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 200,
+          "fewer_steps": 12,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "skip": {
+          "n": 175,
+          "avg_delta": 0.00013839285714285752,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 62,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 5
+        },
+        "serial": {
+          "n": 175,
+          "avg_delta": 0.00044642857142857207,
+          "better": 12,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 200,
+          "fewer_steps": 12,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        }
+      },
+      "1then2": {
+        "expert": {
+          "n": 191,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 1
+        },
+        "early": {
+          "n": 191,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 191,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 191,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "early_match": {
+        "expert": {
+          "n": 63,
+          "avg_delta": 0.0033812830687830722,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "early": {
+          "n": 63,
+          "avg_delta": 0.0033812830687830722,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "skip": {
+          "n": 63,
+          "avg_delta": 0.0010292658730158709,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "serial": {
+          "n": 63,
+          "avg_delta": 0.0033812830687830722,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        }
+      },
+      "repeat": {
+        "expert": {
+          "n": 45,
+          "avg_delta": 0.0032928240740740817,
+          "better": 21,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 319,
+          "fewer_steps": 21,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        },
+        "early": {
+          "n": 45,
+          "avg_delta": 0.0032928240740740817,
+          "better": 21,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 319,
+          "fewer_steps": 21,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        },
+        "skip": {
+          "n": 45,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 45,
+          "avg_delta": 0.0032928240740740817,
+          "better": 21,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 319,
+          "fewer_steps": 21,
+          "more_steps": 0,
+          "differ_from_ledger": 22
+        }
+      },
+      "early_split": {
+        "expert": {
+          "n": 35,
+          "avg_delta": 0.00608630952380953,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "early": {
+          "n": 35,
+          "avg_delta": 0.00608630952380953,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        },
+        "skip": {
+          "n": 35,
+          "avg_delta": 0.0018526785714285676,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "serial": {
+          "n": 35,
+          "avg_delta": 0.00608630952380953,
+          "better": 32,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 459,
+          "fewer_steps": 32,
+          "more_steps": 0,
+          "differ_from_ledger": 35
+        }
+      },
+      "age16": {
+        "expert": {
+          "n": 25,
+          "avg_delta": 0.006947916666666672,
+          "better": 19,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 380,
+          "fewer_steps": 19,
+          "more_steps": 0,
+          "differ_from_ledger": 20
+        },
+        "early": {
+          "n": 25,
+          "avg_delta": 0.006947916666666672,
+          "better": 19,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 380,
+          "fewer_steps": 19,
+          "more_steps": 0,
+          "differ_from_ledger": 20
+        },
+        "skip": {
+          "n": 25,
+          "avg_delta": 0.001989583333333331,
+          "better": 7,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 110,
+          "fewer_steps": 7,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "serial": {
+          "n": 25,
+          "avg_delta": 0.006947916666666672,
+          "better": 19,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 380,
+          "fewer_steps": 19,
+          "more_steps": 0,
+          "differ_from_ledger": 20
+        }
+      },
+      "age32": {
+        "expert": {
+          "n": 13,
+          "avg_delta": 0.009515224358974374,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 266,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 12
+        },
+        "early": {
+          "n": 13,
+          "avg_delta": 0.009515224358974374,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 266,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 12
+        },
+        "skip": {
+          "n": 13,
+          "avg_delta": 0.0026241987179487225,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 76,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 5
+        },
+        "serial": {
+          "n": 13,
+          "avg_delta": 0.009515224358974374,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 266,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 12
+        }
+      },
+      "once": {
+        "expert": {
+          "n": 18,
+          "avg_delta": 0.003602430555555548,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "early": {
+          "n": 18,
+          "avg_delta": 0.003602430555555548,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "skip": {
+          "n": 18,
+          "avg_delta": 0.003602430555555548,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        },
+        "serial": {
+          "n": 18,
+          "avg_delta": 0.003602430555555548,
+          "better": 11,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 140,
+          "fewer_steps": 11,
+          "more_steps": 0,
+          "differ_from_ledger": 13
+        }
+      },
+      "also_at_close": {
+        "expert": {
+          "n": 5,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 5,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 5,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 5,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      }
+    },
+    "delay": {
+      "age": {
+        "n": 35,
+        "median": 17,
+        "min": 1,
+        "max": 96
+      },
+      "oldest": {
+        "n": 35,
+        "median": 40,
+        "min": 1,
+        "max": 158
+      },
+      "to_first_action": {
+        "n": 35,
+        "median": 43,
+        "min": 2,
+        "max": 161
+      },
+      "from_last_to_action": {
+        "n": 35,
+        "median": 20,
+        "min": 2,
+        "max": 113
+      }
+    },
+    "errors": 0
+  },
+  "small": {
+    "environment": "BabyAI-GoToSeqS5R2-v0",
+    "first": 454000,
+    "last": 455023,
+    "n": 1024,
+    "distinct_resets": 1024,
+    "methods": {
+      "expert": {
+        "reward": 0.92444189453125,
+        "successes": 1024,
+        "steps": 15727,
+        "truncations": 0,
+        "runs": 1024,
+        "executed_steps": 15727
+      },
+      "ledger": {
+        "reward": 0.924577392578125,
+        "successes": 1024,
+        "steps": 15675,
+        "truncations": 0,
+        "runs": 1024,
+        "executed_steps": 15675
+      },
+      "serial": {
+        "reward": 0.924455810546875,
+        "successes": 1024,
+        "steps": 15721,
+        "truncations": 0,
+        "runs": 152,
+        "executed_steps": 3038
+      },
+      "skip": {
+        "reward": 0.924508544921875,
+        "successes": 1024,
+        "steps": 15699,
+        "truncations": 0,
+        "runs": 33,
+        "executed_steps": 852
+      },
+      "early": {
+        "reward": 0.924455810546875,
+        "successes": 1024,
+        "steps": 15721,
+        "truncations": 0,
+        "runs": 33,
+        "executed_steps": 874
+      },
+      "late": {
+        "reward": 0.924577392578125,
+        "successes": 1024,
+        "steps": 15675,
+        "truncations": 0,
+        "runs": 122,
+        "executed_steps": 2245
+      },
+      "boundary": {
+        "reward": 0.924577392578125,
+        "successes": 1024,
+        "steps": 15675,
+        "truncations": 0,
+        "runs": 33,
+        "executed_steps": 677
+      }
+    },
+    "comparison": {
+      "expert": {
+        "n": 1024,
+        "avg_delta": 0.00013549804687499993,
+        "better": 11,
+        "worse": 1,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 52,
+        "fewer_steps": 11,
+        "more_steps": 1,
+        "differ_from_ledger": 13,
+        "randomization_p": 0.0026099739002609975,
+        "ci": [
+          3.515624999999992e-05,
+          0.00027687377929687504
+        ]
+      },
+      "serial": {
+        "n": 1024,
+        "avg_delta": 0.00012158203125000005,
+        "better": 8,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 46,
+        "fewer_steps": 8,
+        "more_steps": 0,
+        "differ_from_ledger": 8
+      },
+      "skip": {
+        "n": 1024,
+        "avg_delta": 6.884765625000001e-05,
+        "better": 3,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 24,
+        "fewer_steps": 3,
+        "more_steps": 0,
+        "differ_from_ledger": 3
+      },
+      "early": {
+        "n": 1024,
+        "avg_delta": 0.00012158203125000005,
+        "better": 8,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 46,
+        "fewer_steps": 8,
+        "more_steps": 0,
+        "differ_from_ledger": 8
+      },
+      "late": {
+        "n": 1024,
+        "avg_delta": 0.0,
+        "better": 0,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 0,
+        "fewer_steps": 0,
+        "more_steps": 0,
+        "differ_from_ledger": 0
+      },
+      "boundary": {
+        "n": 1024,
+        "avg_delta": 0.0,
+        "better": 0,
+        "worse": 0,
+        "repairs": 0,
+        "harms": 0,
+        "steps_saved": 0,
+        "fewer_steps": 0,
+        "more_steps": 0,
+        "differ_from_ledger": 0
+      }
+    },
+    "serial_vs_expert": {
+      "n": 1024,
+      "avg_delta": 1.3916015624999877e-05,
+      "better": 3,
+      "worse": 1,
+      "repairs": 0,
+      "harms": 0,
+      "steps_saved": 6,
+      "fewer_steps": 3,
+      "more_steps": 1,
+      "differ_from_ledger": null
+    },
+    "groups": {
+      "2": {
+        "expert": {
+          "n": 341,
+          "avg_delta": -1.3196480938416596e-05,
+          "better": 0,
+          "worse": 1,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": -1,
+          "fewer_steps": 0,
+          "more_steps": 1,
+          "differ_from_ledger": 1
+        },
+        "early": {
+          "n": 341,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 341,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 341,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "1then1": {
+        "expert": {
+          "n": 97,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 97,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 97,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 97,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "1": {
+        "expert": {
+          "n": 355,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 355,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 355,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 355,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "2then1": {
+        "expert": {
+          "n": 72,
+          "avg_delta": 0.0011666666666666676,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 28,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 4
+        },
+        "early": {
+          "n": 72,
+          "avg_delta": 0.0011666666666666676,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 28,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 4
+        },
+        "skip": {
+          "n": 72,
+          "avg_delta": 0.0009166666666666675,
+          "better": 2,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 22,
+          "fewer_steps": 2,
+          "more_steps": 0,
+          "differ_from_ledger": 2
+        },
+        "serial": {
+          "n": 72,
+          "avg_delta": 0.0011666666666666676,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 28,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 4
+        }
+      },
+      "eligible": {
+        "expert": {
+          "n": 146,
+          "avg_delta": 0.0008989726027397259,
+          "better": 9,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 49,
+          "fewer_steps": 9,
+          "more_steps": 0,
+          "differ_from_ledger": 10
+        },
+        "early": {
+          "n": 146,
+          "avg_delta": 0.0008527397260273976,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "skip": {
+          "n": 146,
+          "avg_delta": 0.0004828767123287672,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "serial": {
+          "n": 146,
+          "avg_delta": 0.0008527397260273976,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        }
+      },
+      "1then2": {
+        "expert": {
+          "n": 85,
+          "avg_delta": 0.00014117647058823542,
+          "better": 2,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 4,
+          "fewer_steps": 2,
+          "more_steps": 0,
+          "differ_from_ledger": 2
+        },
+        "early": {
+          "n": 85,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 85,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 85,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "2then2": {
+        "expert": {
+          "n": 74,
+          "avg_delta": 0.0006385135135135122,
+          "better": 5,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 21,
+          "fewer_steps": 5,
+          "more_steps": 0,
+          "differ_from_ledger": 6
+        },
+        "early": {
+          "n": 74,
+          "avg_delta": 0.000547297297297297,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 18,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 4
+        },
+        "skip": {
+          "n": 74,
+          "avg_delta": 6.0810810810810117e-05,
+          "better": 1,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 2,
+          "fewer_steps": 1,
+          "more_steps": 0,
+          "differ_from_ledger": 1
+        },
+        "serial": {
+          "n": 74,
+          "avg_delta": 0.000547297297297297,
+          "better": 4,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 18,
+          "fewer_steps": 4,
+          "more_steps": 0,
+          "differ_from_ledger": 4
+        }
+      },
+      "early_match": {
+        "expert": {
+          "n": 33,
+          "avg_delta": 0.0037727272727272744,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 9
+        },
+        "early": {
+          "n": 33,
+          "avg_delta": 0.0037727272727272744,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "skip": {
+          "n": 33,
+          "avg_delta": 0.0021363636363636368,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "serial": {
+          "n": 33,
+          "avg_delta": 0.0037727272727272744,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        }
+      },
+      "repeat": {
+        "expert": {
+          "n": 26,
+          "avg_delta": 0.0020769230769230786,
+          "better": 5,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 22,
+          "fewer_steps": 5,
+          "more_steps": 0,
+          "differ_from_ledger": 6
+        },
+        "early": {
+          "n": 26,
+          "avg_delta": 0.0020769230769230786,
+          "better": 5,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 22,
+          "fewer_steps": 5,
+          "more_steps": 0,
+          "differ_from_ledger": 5
+        },
+        "skip": {
+          "n": 26,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 26,
+          "avg_delta": 0.0020769230769230786,
+          "better": 5,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 22,
+          "fewer_steps": 5,
+          "more_steps": 0,
+          "differ_from_ledger": 5
+        }
+      },
+      "also_at_close": {
+        "expert": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      },
+      "early_split": {
+        "expert": {
+          "n": 8,
+          "avg_delta": 0.015562500000000007,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "early": {
+          "n": 8,
+          "avg_delta": 0.015562500000000007,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        },
+        "skip": {
+          "n": 8,
+          "avg_delta": 0.008812500000000001,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "serial": {
+          "n": 8,
+          "avg_delta": 0.015562500000000007,
+          "better": 8,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 46,
+          "fewer_steps": 8,
+          "more_steps": 0,
+          "differ_from_ledger": 8
+        }
+      },
+      "once": {
+        "expert": {
+          "n": 7,
+          "avg_delta": 0.010071428571428573,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "early": {
+          "n": 7,
+          "avg_delta": 0.010071428571428573,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "skip": {
+          "n": 7,
+          "avg_delta": 0.010071428571428573,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        },
+        "serial": {
+          "n": 7,
+          "avg_delta": 0.010071428571428573,
+          "better": 3,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 24,
+          "fewer_steps": 3,
+          "more_steps": 0,
+          "differ_from_ledger": 3
+        }
+      },
+      "age16": {
+        "expert": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "early": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "skip": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        },
+        "serial": {
+          "n": 1,
+          "avg_delta": 0.0,
+          "better": 0,
+          "worse": 0,
+          "repairs": 0,
+          "harms": 0,
+          "steps_saved": 0,
+          "fewer_steps": 0,
+          "more_steps": 0,
+          "differ_from_ledger": 0
+        }
+      }
+    },
+    "delay": {
+      "age": {
+        "n": 8,
+        "median": 4.0,
+        "min": 1,
+        "max": 11
+      },
+      "oldest": {
+        "n": 8,
+        "median": 5.5,
+        "min": 1,
+        "max": 12
+      },
+      "to_first_action": {
+        "n": 8,
+        "median": 9.0,
+        "min": 2,
+        "max": 16
+      },
+      "from_last_to_action": {
+        "n": 8,
+        "median": 7.5,
+        "min": 2,
+        "max": 15
+      }
+    },
+    "errors": 0
+  }
+}
