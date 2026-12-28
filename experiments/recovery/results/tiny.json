@@ -1,0 +1,139 @@
+[
+  {
+    "n": 3,
+    "bits": 3,
+    "values": 20,
+    "widths": [
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "correct": 90,
+    "perfect": 12,
+    "tables": {
+      "pairs": 400,
+      "bytes_per_table": 64,
+      "first_error_step_zero_if_perfect": {
+        "0": 240,
+        "3": 40,
+        "4": 120
+      },
+      "values_with_changed_hits": 8,
+      "forced_correct": 82
+    },
+    "modulo_correct_w_1_to_n_plus_1": [
+      68,
+      96,
+      100,
+      100
+    ],
+    "backups": {
+      "solver_calls": 384,
+      "triples": 7680,
+      "alternate_ties_kept": 56
+    },
+    "exchange": {
+      "merges": 3,
+      "splits": 35,
+      "pairs": 37,
+      "nonadditive_pairs": 0
+    }
+  },
+  {
+    "n": 4,
+    "bits": 4,
+    "values": 70,
+    "widths": [
+      1,
+      2,
+      3,
+      3,
+      2,
+      3,
+      2
+    ],
+    "correct": 478,
+    "perfect": 60,
+    "tables": {
+      "pairs": 4900,
+      "bytes_per_table": 128,
+      "first_error_step_zero_if_perfect": {
+        "0": 4200,
+        "4": 140,
+        "5": 560
+      },
+      "values_with_changed_hits": 10,
+      "forced_correct": 466
+    },
+    "modulo_correct_w_1_to_n_plus_1": [
+      302,
+      450,
+      486,
+      490,
+      490
+    ],
+    "backups": {
+      "solver_calls": 384,
+      "triples": 9600,
+      "alternate_ties_kept": 50
+    },
+    "exchange": {
+      "merges": 12,
+      "splits": 47,
+      "pairs": 265,
+      "nonadditive_pairs": 2
+    }
+  },
+  {
+    "n": 5,
+    "bits": 4,
+    "values": 252,
+    "widths": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "correct": 1926,
+    "perfect": 108,
+    "tables": {
+      "pairs": 63504,
+      "bytes_per_table": 128,
+      "first_error_step_zero_if_perfect": {
+        "0": 27216,
+        "3": 10584,
+        "5": 7560,
+        "7": 4536,
+        "8": 13608
+      },
+      "values_with_changed_hits": 112,
+      "forced_correct": 1814
+    },
+    "modulo_correct_w_1_to_n_plus_1": [
+      1292,
+      1996,
+      2220,
+      2264,
+      2268,
+      2268
+    ],
+    "backups": {
+      "solver_calls": 384,
+      "triples": 11520,
+      "alternate_ties_kept": 35
+    },
+    "exchange": {
+      "merges": 7,
+      "splits": 179,
+      "pairs": 861,
+      "nonadditive_pairs": 239
+    }
+  }
+]
