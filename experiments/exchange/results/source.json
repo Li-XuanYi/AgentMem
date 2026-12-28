@@ -1,0 +1,213 @@
+{
+  "evaluations": 22905,
+  "folds": 10,
+  "n": 1527,
+  "pairs": {
+    "j1": {
+      "adjacent": {
+        "exact": {"delta": 0.014407334643091027, "flip_p": 0.046875, "losses": 1, "ties": 2, "wins": 7},
+        "partial": {"delta": 0.017392986842888612, "flip_p": 0.00390625, "losses": 1, "ties": 0, "wins": 9}
+      },
+      "bridge_direct": {
+        "exact": {"delta": 0.0366732154551408, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.04040834011364463, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "conditional": {
+        "exact": {"delta": -0.007203667321545514, "flip_p": 0.03125, "losses": 6, "ties": 4, "wins": 0},
+        "partial": {"delta": -0.008005397789287775, "flip_p": 0.0078125, "losses": 8, "ties": 2, "wins": 0}
+      },
+      "coverage": {
+        "exact": {"delta": 0.025540275049115914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.027998385955163956, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "cross": {
+        "exact": {"delta": 0.03994760969220694, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.04422846672355512, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "direct": {
+        "exact": {"delta": 0.011132940406024885, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9},
+        "partial": {"delta": 0.011657018585251557, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9}
+      },
+      "equal": {
+        "exact": {"delta": 0.025540275049115914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.027998385955163956, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "fusion": {
+        "exact": {"delta": 0.01768172888015717, "flip_p": 0.015625, "losses": 1, "ties": 0, "wins": 9},
+        "partial": {"delta": 0.01770200991097914, "flip_p": 0.009765625, "losses": 1, "ties": 0, "wins": 9}
+      },
+      "gap": {
+        "exact": {"delta": 0.03994760969220694, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.04422846672355512, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "group": {
+        "exact": {"delta": 0.022920759659463, "flip_p": 0.015625, "losses": 1, "ties": 0, "wins": 9},
+        "partial": {"delta": 0.026159267858678475, "flip_p": 0.005859375, "losses": 1, "ties": 0, "wins": 9}
+      },
+      "j2": {
+        "exact": {"delta": 0.025540275049115914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.028325825378870573, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "linear_neighbor": {
+        "exact": {"delta": 0.014407334643091027, "flip_p": 0.046875, "losses": 1, "ties": 2, "wins": 7},
+        "partial": {"delta": 0.017392986842888612, "flip_p": 0.00390625, "losses": 1, "ties": 0, "wins": 9}
+      },
+      "long": {
+        "exact": {"delta": 0.024885396201702686, "flip_p": 0.0234375, "losses": 1, "ties": 2, "wins": 7},
+        "partial": {"delta": 0.027681365058575286, "flip_p": 0.0078125, "losses": 0, "ties": 2, "wins": 8}
+      },
+      "mmr": {
+        "exact": {"delta": 0.034053700065487885, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.038258154564637874, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "nearest": {
+        "exact": {"delta": 0.04060248853962017, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9},
+        "partial": {"delta": 0.04599663961157087, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "noprior": {
+        "exact": {"delta": 0.0, "flip_p": 1.0, "losses": 3, "ties": 5, "wins": 2},
+        "partial": {"delta": -0.0008890476473973631, "flip_p": 0.765625, "losses": 5, "ties": 2, "wins": 3}
+      },
+      "point": {
+        "exact": {"delta": 0.005239030779305829, "flip_p": 0.09375, "losses": 1, "ties": 3, "wins": 6},
+        "partial": {"delta": 0.006183643904665522, "flip_p": 0.0390625, "losses": 1, "ties": 2, "wins": 7}
+      },
+      "random": {
+        "exact": {"delta": 0.02619515389652914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.0289807042262838, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "raw": {
+        "exact": {"delta": 0.025540275049115914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.027998385955163956, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "real": {
+        "exact": {"delta": -0.006548788474132285, "flip_p": 0.203125, "losses": 5, "ties": 3, "wins": 2},
+        "partial": {"delta": -0.0076729971621916715, "flip_p": 0.109375, "losses": 7, "ties": 1, "wins": 2}
+      },
+      "short": {
+        "exact": {"delta": 0.06483300589390963, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.07385081992154685, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      },
+      "shuffle": {
+        "exact": {"delta": 0.025540275049115914, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10},
+        "partial": {"delta": 0.027998385955163956, "flip_p": 0.001953125, "losses": 0, "ties": 0, "wins": 10}
+      }
+    },
+    "j2": {
+      "adjacent": {
+        "exact": {"delta": -0.011132940406024885, "flip_p": 0.095703125, "losses": 8, "ties": 0, "wins": 2},
+        "partial": {"delta": -0.010932838535981959, "flip_p": 0.095703125, "losses": 8, "ties": 0, "wins": 2}
+      },
+      "bridge_direct": {
+        "exact": {"delta": 0.011132940406024885, "flip_p": 0.046875, "losses": 1, "ties": 3, "wins": 6},
+        "partial": {"delta": 0.012082514734774062, "flip_p": 0.015625, "losses": 1, "ties": 2, "wins": 7}
+      },
+      "conditional": {
+        "exact": {"delta": -0.03274394237066143, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0},
+        "partial": {"delta": -0.036331223168158344, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "coverage": {"exact": {"delta": 0.0, "flip_p": 1.0, "losses": 0, "ties": 10, "wins": 0}, "partial": {"delta": -0.0003274394237066143, "flip_p": 1.0, "losses": 1, "ties": 9, "wins": 0}},
+      "cross": {
+        "exact": {"delta": 0.014407334643091027, "flip_p": 0.015625, "losses": 1, "ties": 1, "wins": 8},
+        "partial": {"delta": 0.015902641344684557, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9}
+      },
+      "direct": {
+        "exact": {"delta": -0.014407334643091027, "flip_p": 0.0078125, "losses": 8, "ties": 2, "wins": 0},
+        "partial": {"delta": -0.016668806793619016, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "equal": {"exact": {"delta": 0.0, "flip_p": 1.0, "losses": 0, "ties": 10, "wins": 0}, "partial": {"delta": -0.0003274394237066143, "flip_p": 1.0, "losses": 1, "ties": 9, "wins": 0}},
+      "fusion": {
+        "exact": {"delta": -0.007858546168958742, "flip_p": 0.169921875, "losses": 7, "ties": 0, "wins": 3},
+        "partial": {"delta": -0.010623815467891432, "flip_p": 0.103515625, "losses": 7, "ties": 0, "wins": 3}
+      },
+      "gap": {
+        "exact": {"delta": 0.014407334643091027, "flip_p": 0.015625, "losses": 1, "ties": 1, "wins": 8},
+        "partial": {"delta": 0.015902641344684557, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9}
+      },
+      "group": {
+        "exact": {"delta": -0.0026195153896529143, "flip_p": 0.76171875, "losses": 6, "ties": 1, "wins": 3},
+        "partial": {"delta": -0.0021665575201920955, "flip_p": 0.71484375, "losses": 8, "ties": 0, "wins": 2}
+      },
+      "j1": {
+        "exact": {"delta": -0.025540275049115914, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0},
+        "partial": {"delta": -0.028325825378870573, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "linear_neighbor": {
+        "exact": {"delta": -0.011132940406024885, "flip_p": 0.095703125, "losses": 8, "ties": 0, "wins": 2},
+        "partial": {"delta": -0.010932838535981959, "flip_p": 0.095703125, "losses": 8, "ties": 0, "wins": 2}
+      },
+      "long": {
+        "exact": {"delta": -0.0006548788474132286, "flip_p": 1.0, "losses": 5, "ties": 1, "wins": 4},
+        "partial": {"delta": -0.0006444603202952863, "flip_p": 0.916015625, "losses": 5, "ties": 0, "wins": 5}
+      },
+      "mmr": {
+        "exact": {"delta": 0.008513425016371971, "flip_p": 0.0625, "losses": 1, "ties": 4, "wins": 5},
+        "partial": {"delta": 0.009932329185767304, "flip_p": 0.03125, "losses": 1, "ties": 2, "wins": 7}
+      },
+      "nearest": {
+        "exact": {"delta": 0.015062213490504257, "flip_p": 0.05078125, "losses": 2, "ties": 1, "wins": 7},
+        "partial": {"delta": 0.0176708142327003, "flip_p": 0.0234375, "losses": 2, "ties": 1, "wins": 7}
+      },
+      "noprior": {
+        "exact": {"delta": -0.025540275049115914, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0},
+        "partial": {"delta": -0.029214873026267935, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "point": {
+        "exact": {"delta": -0.020301244269810084, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0},
+        "partial": {"delta": -0.02214218147420505, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "random": {
+        "exact": {"delta": 0.0006548788474132286, "flip_p": 1.0, "losses": 0, "ties": 9, "wins": 1},
+        "partial": {"delta": 0.0006548788474132286, "flip_p": 1.0, "losses": 0, "ties": 9, "wins": 1}
+      },
+      "raw": {"exact": {"delta": 0.0, "flip_p": 1.0, "losses": 0, "ties": 10, "wins": 0}, "partial": {"delta": -0.0003274394237066143, "flip_p": 1.0, "losses": 1, "ties": 9, "wins": 0}},
+      "real": {
+        "exact": {"delta": -0.032089063523248196, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0},
+        "partial": {"delta": -0.03599882254106224, "flip_p": 0.001953125, "losses": 10, "ties": 0, "wins": 0}
+      },
+      "short": {
+        "exact": {"delta": 0.03929273084479371, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9},
+        "partial": {"delta": 0.04552499454267628, "flip_p": 0.00390625, "losses": 0, "ties": 1, "wins": 9}
+      },
+      "shuffle": {"exact": {"delta": 0.0, "flip_p": 1.0, "losses": 0, "ties": 10, "wins": 0}, "partial": {"delta": -0.0003274394237066143, "flip_p": 1.0, "losses": 1, "ties": 9, "wins": 0}}
+    }
+  },
+  "prespecified": {
+    "folds": [{"cross": 44, "direct": {"correct": 48, "gain": 4, "loss": 0, "selected": 130}, "j1": {"correct": 49, "gain": 5, "loss": 0, "selected": 130}, "j2": {"correct": 46, "gain": 3, "loss": 1, "selected": 33}, "n": 149, "raw": {"correct": 46, "gain": 3, "loss": 1, "selected": 33}}, {"cross": 29, "direct": {"correct": 34, "gain": 7, "loss": 2, "selected": 71}, "j1": {"correct": 35, "gain": 7, "loss": 1, "selected": 74}, "j2": {"correct": 34, "gain": 5, "loss": 0, "selected": 23}, "n": 81, "raw": {"correct": 34, "gain": 5, "loss": 0, "selected": 23}}, {"cross": 53, "direct": {"correct": 57, "gain": 4, "loss": 0, "selected": 125}, "j1": {"correct": 57, "gain": 4, "loss": 0, "selected": 133}, "j2": {"correct": 54, "gain": 1, "loss": 0, "selected": 34}, "n": 152, "raw": {"correct": 54, "gain": 1, "loss": 0, "selected": 33}}, {"cross": 69, "direct": {"correct": 78, "gain": 10, "loss": 1, "selected": 166}, "j1": {"correct": 79, "gain": 11, "loss": 1, "selected": 171}, "j2": {"correct": 74, "gain": 5, "loss": 0, "selected": 55}, "n": 197, "raw": {"correct": 74, "gain": 5, "loss": 0, "selected": 58}}, {"cross": 93, "direct": {"correct": 92, "gain": 0, "loss": 1, "selected": 157}, "j1": {"correct": 94, "gain": 2, "loss": 1, "selected": 162}, "j2": {"correct": 92, "gain": 0, "loss": 1, "selected": 54}, "n": 177, "raw": {"correct": 92, "gain": 0, "loss": 1, "selected": 55}}, {"cross": 52, "direct": {"correct": 57, "gain": 5, "loss": 0, "selected": 106}, "j1": {"correct": 60, "gain": 8, "loss": 0, "selected": 111}, "j2": {"correct": 53, "gain": 1, "loss": 0, "selected": 26}, "n": 123, "raw": {"correct": 53, "gain": 1, "loss": 0, "selected": 26}}, {"cross": 60, "direct": {"correct": 63, "gain": 3, "loss": 0, "selected": 130}, "j1": {"correct": 67, "gain": 7, "loss": 0, "selected": 136}, "j2": {"correct": 60, "gain": 0, "loss": 0, "selected": 32}, "n": 149, "raw": {"correct": 60, "gain": 0, "loss": 0, "selected": 33}}, {"cross": 79, "direct": {"correct": 83, "gain": 5, "loss": 1, "selected": 166}, "j1": {"correct": 84, "gain": 6, "loss": 1, "selected": 168}, "j2": {"correct": 82, "gain": 4, "loss": 1, "selected": 41}, "n": 191, "raw": {"correct": 82, "gain": 4, "loss": 1, "selected": 41}}, {"cross": 49, "direct": {"correct": 54, "gain": 6, "loss": 1, "selected": 139}, "j1": {"correct": 55, "gain": 7, "loss": 1, "selected": 138}, "j2": {"correct": 52, "gain": 3, "loss": 0, "selected": 42}, "n": 153, "raw": {"correct": 52, "gain": 3, "loss": 0, "selected": 41}}, {"cross": 49, "direct": {"correct": 55, "gain": 7, "loss": 1, "selected": 133}, "j1": {"correct": 58, "gain": 10, "loss": 1, "selected": 136}, "j2": {"correct": 52, "gain": 3, "loss": 0, "selected": 41}, "n": 155, "raw": {"correct": 52, "gain": 3, "loss": 0, "selected": 40}}],
+    "total": {
+      "cross": 577,
+      "direct": {"correct": 621, "gain": 51, "loss": 7, "selected": 1323},
+      "j1": {"correct": 638, "gain": 67, "loss": 6, "selected": 1359},
+      "j2": {"correct": 599, "gain": 25, "loss": 3, "selected": 381},
+      "n": 1527,
+      "raw": {"correct": 599, "gain": 25, "loss": 3, "selected": 383}
+    }
+  },
+  "sha256": "8e3be5d57ff2ff9ec5cd05939592f468c5f3f1fd95d13e431932bdf6bf0fd6fd",
+  "totals": {
+    "adjacent": {"correct": 616, "gain": 42, "loss": 3, "recall": 0.43672476472083543, "selected": 342},
+    "bridge_direct": {"correct": 582, "gain": 5, "loss": 0, "recall": 0.4137094114500794, "selected": 52},
+    "conditional": {"correct": 649, "gain": 75, "loss": 3, "recall": 0.4621231493530118, "selected": 1338},
+    "coverage": {"correct": 599, "gain": 25, "loss": 3, "recall": 0.4261193656085601, "selected": 379},
+    "cross": {"correct": 577, "gain": 0, "loss": 0, "recall": 0.40988928484016895, "selected": 0},
+    "direct": {"correct": 621, "gain": 51, "loss": 7, "recall": 0.4424607329784725, "selected": 1323},
+    "equal": {"correct": 599, "gain": 25, "loss": 3, "recall": 0.4261193656085601, "selected": 380},
+    "fusion": {"correct": 611, "gain": 40, "loss": 6, "recall": 0.43641574165274494, "selected": 1253},
+    "gap": {"correct": 577, "gain": 0, "loss": 0, "recall": 0.40988928484016895, "selected": 0},
+    "group": {"correct": 603, "gain": 31, "loss": 5, "recall": 0.4279584837050456, "selected": 897},
+    "j1": {"correct": 638, "gain": 67, "loss": 6, "recall": 0.454117751563724, "selected": 1359},
+    "j2": {"correct": 599, "gain": 25, "loss": 3, "recall": 0.4257919261848535, "selected": 381},
+    "linear_neighbor": {"correct": 616, "gain": 42, "loss": 3, "recall": 0.43672476472083543, "selected": 346},
+    "long": {"correct": 600, "gain": 41, "loss": 18, "recall": 0.4264363865051488, "selected": 1479},
+    "mmr": {"correct": 586, "gain": 12, "loss": 3, "recall": 0.4158595969990862, "selected": 446},
+    "nearest": {"correct": 576, "gain": 9, "loss": 10, "recall": 0.4081211119521532, "selected": 423},
+    "noprior": {"correct": 638, "gain": 68, "loss": 7, "recall": 0.4550067992111214, "selected": 1384},
+    "point": {"correct": 630, "gain": 59, "loss": 6, "recall": 0.44793410765905856, "selected": 1328},
+    "random": {"correct": 598, "gain": 24, "loss": 3, "recall": 0.4251370473374403, "selected": 388},
+    "raw": {"correct": 599, "gain": 25, "loss": 3, "recall": 0.4261193656085601, "selected": 383},
+    "real": {"correct": 648, "gain": 77, "loss": 6, "recall": 0.4617907487259157, "selected": 1395},
+    "short": {"correct": 539, "gain": 2, "loss": 40, "recall": 0.38026693164217723, "selected": 1471},
+    "shuffle": {"correct": 599, "gain": 25, "loss": 3, "recall": 0.4261193656085601, "selected": 379}
+  },
+  "upstream": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376"
+}

@@ -13,6 +13,11 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [single-replacement study](docs/research/exchange/) traces each
+decision to the proposed memory, the record it would displace, and the
+choice to proceed. Gains across held-out LoCoMo conversations reversed
+on two other datasets.
+
 The [evidence delivery study](docs/research/delivery-credit/) measures how
 often changing the top five records repairs a missing fact or pushes out a
 necessary one. It also tests when temporarily hiding a summary reveals a

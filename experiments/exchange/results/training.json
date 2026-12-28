@@ -1,0 +1,68 @@
+{
+  "fit": {
+    "optimization": {
+      "bridge_direct": {"fun": 0.2147392449097298, "loss": "direct", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 106890, "nit": 16, "success": true},
+      "conditional": {"fun": 0.7479891817193857, "loss": "conditional", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 26050, "nit": 41, "success": true},
+      "coverage": {"fun": 1.0287355468134602, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 5, "success": true},
+      "direct": {"fun": 0.19824680164053993, "loss": "direct", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 106890, "nit": 27, "success": true},
+      "equal": {"fun": 1.0287347215356772, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 6, "success": true},
+      "j1": {"fun": 0.7471594738994499, "loss": "log", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 106890, "nit": 51, "success": true},
+      "j2": {"fun": 1.0286920651211948, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 6, "success": true},
+      "noprior": {"fun": 0.6744494950259506, "loss": "log", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 106890, "nit": 53, "success": true},
+      "point": {"fun": 0.15339075854335052, "loss": "point", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 855120, "nit": 24, "success": true},
+      "random": {"fun": 1.028690527124441, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 6, "success": true},
+      "raw": {"fun": 1.0287236820447803, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 6, "success": true},
+      "real": {"fun": 0.4414581289634382, "loss": "log", "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH", "n": 3054, "nit": 34, "success": true},
+      "shuffle": {"fun": 1.02873554681346, "loss": "conditional", "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL", "n": 26050, "nit": 5, "success": true}
+    },
+    "seconds": 13.285642400034703,
+    "supervision": {
+      "expanded": {
+        "already_complete": 21910,
+        "calls": 962010,
+        "decisive": 26050,
+        "impossible": 58930,
+        "informative_questions": 695,
+        "questions": 1527,
+        "rows": 106890,
+        "unique_calls": 619962,
+        "unique_visits": 2992920,
+        "visits": 4703160
+      },
+      "real": {"already_complete": 1095, "calls": 27486, "decisive": 286, "impossible": 1673, "informative_questions": 175, "questions": 1527, "rows": 3054, "visits": 134376}
+    }
+  },
+  "j1_parameter_count": 20,
+  "j2_weights": [2.9244387995028327, 0.080472772338056],
+  "predict_seconds": {"beam": 0.02558409998891875, "lme": 0.03272140002809465},
+  "predictions_sha256": "d6c4a8ccf9119f3c1838641876a1c48f520a5587f9fca66dcb18f7067d2e71b9",
+  "raw_design": {
+    "beam": {
+      "match_max": 7.554585595490761,
+      "match_mean": 2.0463724353850608,
+      "match_median": 1.8120263314707914,
+      "match_p90": 3.4268165786472715,
+      "questions": 400,
+      "rows": 800,
+      "seconds": 3.28861250000773
+    },
+    "lme": {
+      "match_max": 9.32881132215717,
+      "match_mean": 3.1219471428225227,
+      "match_median": 2.9133280376092383,
+      "match_p90": 5.611352674831879,
+      "questions": 500,
+      "rows": 1000,
+      "seconds": 4.48590669996338
+    },
+    "train": {
+      "match_max": 8.715499669162801,
+      "match_mean": 2.3426611665331283,
+      "match_median": 2.049141612014875,
+      "match_p90": 3.9910760226332482,
+      "questions": 1527,
+      "rows": 106890,
+      "seconds": 6.416724400012754
+    }
+  }
+}
