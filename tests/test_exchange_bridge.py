@@ -1,7 +1,12 @@
 """Synthetic packets for J2. No retrieval cache or evidence labels required."""
 import unittest
 
-import numpy as np
+try:
+    import numpy as np
+except ModuleNotFoundError as exc:
+    if exc.name != "numpy":
+        raise
+    raise unittest.SkipTest("Exchange links require NumPy") from exc
 
 from experiments.exchange.bridge import build
 

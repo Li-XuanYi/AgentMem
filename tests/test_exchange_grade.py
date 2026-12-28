@@ -4,8 +4,13 @@ import json
 import unittest
 from unittest.mock import patch
 
-from experiments.delivery_credit import score
-from experiments.exchange.grade import evaluate
+try:
+    from experiments.delivery_credit import score
+    from experiments.exchange.grade import evaluate
+except ModuleNotFoundError as exc:
+    if exc.name not in {"numpy", "scipy"}:
+        raise
+    raise unittest.SkipTest(f"Exchange grading requires {exc.name}") from exc
 
 
 IDS = list(reversed(range(12)))
