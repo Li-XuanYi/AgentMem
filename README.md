@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [cross-domain reference study](docs/research/offers/) uses ConvLab-2
+to test when an assistant should reuse an earlier constraint. A learned
+condition repaired 14 of 1,024 simulated dialogues and broke none. A fixed
+condition and direct policy search matched it. In training, a single
+intervention sometimes created new occasions to apply the same rule.
+
 The [action order study](docs/research/frontier/) tests whether two
 equally costly actions can leave different amounts of space for later
 decisions. On POPGym ConcentrationHard, a three-byte controller finished

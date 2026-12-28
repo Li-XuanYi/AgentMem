@@ -1,0 +1,119 @@
+{
+  "counts": {
+    "active_pairs": 170,
+    "bases": 109,
+    "different": 8,
+    "no_second_trigger": 157,
+    "optimistic": 8,
+    "pessimistic": 0,
+    "reentered": 13,
+    "singles": 123,
+    "turns": 1615
+  },
+  "examples": [
+    {
+      "first": 3,
+      "full_gain": 0,
+      "full_triggers": 2,
+      "next": 5,
+      "seed": 431009,
+      "single_gain": 0
+    },
+    {
+      "first": 4,
+      "full_gain": -1,
+      "full_triggers": 15,
+      "next": 7,
+      "seed": 431026,
+      "single_gain": 0
+    },
+    {
+      "first": 3,
+      "full_gain": 0,
+      "full_triggers": 4,
+      "next": 4,
+      "seed": 431028,
+      "single_gain": 0
+    },
+    {
+      "first": 5,
+      "full_gain": -1,
+      "full_triggers": 14,
+      "next": 8,
+      "seed": 431073,
+      "single_gain": 0
+    },
+    {
+      "first": 3,
+      "full_gain": 0,
+      "full_triggers": 3,
+      "next": 4,
+      "seed": 431108,
+      "single_gain": 0
+    },
+    {
+      "first": 3,
+      "full_gain": -1,
+      "full_triggers": 2,
+      "next": 4,
+      "seed": 431144,
+      "single_gain": 0
+    },
+    {
+      "first": 3,
+      "full_gain": -1,
+      "full_triggers": 2,
+      "next": 4,
+      "seed": 431164,
+      "single_gain": 0
+    },
+    {
+      "first": 4,
+      "full_gain": -1,
+      "full_triggers": 2,
+      "next": 5,
+      "seed": 431169,
+      "single_gain": 0
+    },
+    {
+      "first": 3,
+      "full_gain": -1,
+      "full_triggers": 3,
+      "next": 4,
+      "seed": 431291,
+      "single_gain": 0
+    },
+    {
+      "first": 4,
+      "full_gain": -1,
+      "full_triggers": 15,
+      "next": 7,
+      "seed": 431318,
+      "single_gain": -1
+    },
+    {
+      "first": 3,
+      "full_gain": 0,
+      "full_triggers": 2,
+      "next": 4,
+      "seed": 431425,
+      "single_gain": 0
+    },
+    {
+      "first": 4,
+      "full_gain": -1,
+      "full_triggers": 2,
+      "next": 5,
+      "seed": 431443,
+      "single_gain": 0
+    },
+    {
+      "first": 5,
+      "full_gain": -1,
+      "full_triggers": 4,
+      "next": 6,
+      "seed": 431459,
+      "single_gain": 0
+    }
+  ]
+}

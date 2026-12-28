@@ -1,0 +1,435 @@
+{
+  "cost": {
+    "logical_runs": 7168,
+    "runs": 1226,
+    "turns": 7096
+  },
+  "groups": {
+    "first_gap_1": {
+      "delta": 1,
+      "exact_p": 0.25,
+      "harms": 0,
+      "hits": 3,
+      "n": 3,
+      "reference": 0,
+      "repairs": 3
+    },
+    "first_gap_2": {
+      "delta": 1,
+      "exact_p": 0.00390625,
+      "harms": 0,
+      "hits": 9,
+      "n": 9,
+      "reference": 0,
+      "repairs": 9
+    },
+    "first_gap_3": {
+      "delta": 1,
+      "exact_p": 0.5,
+      "harms": 0,
+      "hits": 2,
+      "n": 2,
+      "reference": 0,
+      "repairs": 2
+    },
+    "first_unseen": {
+      "delta": 0.014492753623188406,
+      "exact_p": 0.0001220703125,
+      "harms": 0,
+      "hits": 959,
+      "n": 966,
+      "reference": 945,
+      "repairs": 14
+    },
+    "none": {
+      "delta": 0,
+      "exact_p": 1.0,
+      "harms": 0,
+      "hits": 1003,
+      "n": 1010,
+      "reference": 1003,
+      "repairs": 0
+    },
+    "one": {
+      "delta": 1,
+      "exact_p": 0.0001220703125,
+      "harms": 0,
+      "hits": 14,
+      "n": 14,
+      "reference": 0,
+      "repairs": 14
+    },
+    "seen": {
+      "delta": 0,
+      "exact_p": 1.0,
+      "harms": 0,
+      "hits": 52,
+      "n": 52,
+      "reference": 52,
+      "repairs": 0
+    },
+    "unseen": {
+      "delta": 0.01440329218106996,
+      "exact_p": 0.0001220703125,
+      "harms": 0,
+      "hits": 965,
+      "n": 972,
+      "reference": 951,
+      "repairs": 14
+    }
+  },
+  "max_multiplicity": 11,
+  "methods": {
+    "always": {
+      "book": {
+        "n": 394,
+        "value": 0.9137055837563451
+      },
+      "gaps": {
+        "1": 34,
+        "2": 102,
+        "3": 66,
+        "4": 49,
+        "5": 34,
+        "6": 25,
+        "7": 17,
+        "8": 16,
+        "9": 16,
+        "10": 15,
+        "11": 13,
+        "12": 13,
+        "13": 13,
+        "14": 13,
+        "15": 13,
+        "16": 13,
+        "17": 10,
+        "18": 4
+      },
+      "per_dialogue": {
+        "0": 825,
+        "1": 144,
+        "2": 31,
+        "3": 3,
+        "4": 4,
+        "8": 3,
+        "9": 1,
+        "14": 1,
+        "15": 5,
+        "16": 6,
+        "17": 1
+      },
+      "recall": {
+        "n": 976,
+        "value": 0.9669301327088212
+      },
+      "total": {
+        "complete": 952,
+        "done": 1024,
+        "lookups": 4481,
+        "success": 902,
+        "turns": 5671
+      },
+      "triggers": 466,
+      "vs_official": {
+        "delta": -0.0986328125,
+        "exact_p": 9.245962500366385e-22,
+        "harms": 113,
+        "hits": 902,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 12
+      }
+    },
+    "direct": {
+      "book": {
+        "n": 394,
+        "value": 1.0
+      },
+      "gaps": {
+        "1": 3,
+        "2": 9,
+        "3": 2
+      },
+      "per_dialogue": {
+        "0": 1010,
+        "1": 14
+      },
+      "recall": {
+        "n": 976,
+        "value": 1.0
+      },
+      "total": {
+        "complete": 1024,
+        "done": 1024,
+        "lookups": 4156,
+        "success": 1017,
+        "turns": 5380
+      },
+      "triggers": 14,
+      "vs_official": {
+        "delta": 0.013671875,
+        "exact_p": 0.0001220703125,
+        "harms": 0,
+        "hits": 1017,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 14
+      }
+    },
+    "known": {
+      "book": {
+        "n": 394,
+        "value": 1.0
+      },
+      "gaps": {
+        "1": 3,
+        "2": 9,
+        "3": 2
+      },
+      "per_dialogue": {
+        "0": 1010,
+        "1": 14
+      },
+      "recall": {
+        "n": 976,
+        "value": 1.0
+      },
+      "total": {
+        "complete": 1024,
+        "done": 1024,
+        "lookups": 4156,
+        "success": 1017,
+        "turns": 5380
+      },
+      "triggers": 14,
+      "vs_official": {
+        "delta": 0.013671875,
+        "exact_p": 0.0001220703125,
+        "harms": 0,
+        "hits": 1017,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 14
+      }
+    },
+    "local": {
+      "book": {
+        "n": 394,
+        "value": 1.0
+      },
+      "gaps": {
+        "1": 3,
+        "2": 9,
+        "3": 2
+      },
+      "per_dialogue": {
+        "0": 1010,
+        "1": 14
+      },
+      "recall": {
+        "n": 976,
+        "value": 1.0
+      },
+      "total": {
+        "complete": 1024,
+        "done": 1024,
+        "lookups": 4156,
+        "success": 1017,
+        "turns": 5380
+      },
+      "triggers": 14,
+      "vs_official": {
+        "delta": 0.013671875,
+        "exact_p": 0.0001220703125,
+        "harms": 0,
+        "hits": 1017,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 14
+      }
+    },
+    "official": {
+      "book": {
+        "n": 394,
+        "value": 0.9898477157360406
+      },
+      "gaps": {},
+      "per_dialogue": {
+        "0": 1024
+      },
+      "recall": {
+        "n": 976,
+        "value": 0.991974043715847
+      },
+      "total": {
+        "complete": 1010,
+        "done": 1024,
+        "lookups": 4201,
+        "success": 1003,
+        "turns": 5420
+      },
+      "triggers": 0,
+      "vs_official": {
+        "delta": 0,
+        "exact_p": 1.0,
+        "harms": 0,
+        "hits": 1003,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 0
+      }
+    },
+    "placebo": {
+      "book": {
+        "n": 394,
+        "value": 0.9911167512690355
+      },
+      "gaps": {
+        "1": 3
+      },
+      "per_dialogue": {
+        "0": 1021,
+        "1": 3
+      },
+      "recall": {
+        "n": 976,
+        "value": 0.9933401639344263
+      },
+      "total": {
+        "complete": 1013,
+        "done": 1024,
+        "lookups": 4191,
+        "success": 1006,
+        "turns": 5410
+      },
+      "triggers": 3,
+      "vs_official": {
+        "delta": 0.0029296875,
+        "exact_p": 0.25,
+        "harms": 0,
+        "hits": 1006,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 3
+      }
+    },
+    "unlimited": {
+      "book": {
+        "n": 394,
+        "value": 1.0
+      },
+      "gaps": {
+        "1": 3,
+        "2": 9,
+        "3": 2
+      },
+      "per_dialogue": {
+        "0": 1010,
+        "1": 14
+      },
+      "recall": {
+        "n": 976,
+        "value": 1.0
+      },
+      "total": {
+        "complete": 1024,
+        "done": 1024,
+        "lookups": 4156,
+        "success": 1017,
+        "turns": 5380
+      },
+      "triggers": 14,
+      "vs_official": {
+        "delta": 0.013671875,
+        "exact_p": 0.0001220703125,
+        "harms": 0,
+        "hits": 1017,
+        "n": 1024,
+        "reference": 1003,
+        "repairs": 14
+      }
+    }
+  },
+  "n": 1024,
+  "primary": {
+    "delta": 0.013671875,
+    "exact_p": 0.0001220703125,
+    "harms": 0,
+    "hits": 1017,
+    "interval": [
+      0.0068359375,
+      0.021484375
+    ],
+    "n": 1024,
+    "reference": 1003,
+    "repairs": 14
+  },
+  "revision": "b014b81fcb1ff74f54681917eee39c14c87af3e5",
+  "rules": {
+    "always": "*",
+    "direct": "same",
+    "known": "same",
+    "local": "same",
+    "official": "",
+    "placebo": "day",
+    "unlimited": "same"
+  },
+  "start": 441000,
+  "unique_goals": 984,
+  "versus": {
+    "always": {
+      "delta": 0.1123046875,
+      "exact_p": 4.81482486096809e-35,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 902,
+      "repairs": 115
+    },
+    "direct": {
+      "delta": 0,
+      "exact_p": 1.0,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 1017,
+      "repairs": 0
+    },
+    "known": {
+      "delta": 0,
+      "exact_p": 1.0,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 1017,
+      "repairs": 0
+    },
+    "official": {
+      "delta": 0.013671875,
+      "exact_p": 0.0001220703125,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 1003,
+      "repairs": 14
+    },
+    "placebo": {
+      "delta": 0.0107421875,
+      "exact_p": 0.0009765625,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 1006,
+      "repairs": 11
+    },
+    "unlimited": {
+      "delta": 0,
+      "exact_p": 1.0,
+      "harms": 0,
+      "hits": 1017,
+      "n": 1024,
+      "reference": 1017,
+      "repairs": 0
+    }
+  }
+}

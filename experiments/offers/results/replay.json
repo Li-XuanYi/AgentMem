@@ -1,0 +1,15 @@
+{
+  "candidate_words_in_prefix": 43,
+  "checked_logs": 312,
+  "checked_turns": 1767,
+  "literal_area": 9,
+  "literal_day": 3,
+  "literal_price": 2,
+  "local_same_prefix": "same",
+  "prefix_local_turns": 852,
+  "test_runs": 4096,
+  "test_turns": 21881,
+  "train_bases": 109,
+  "train_turns": 1945,
+  "train_words": 170
+}
