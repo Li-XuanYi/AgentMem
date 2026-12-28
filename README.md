@@ -13,6 +13,13 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [retrospective credit study](docs/research/reserve/) asks which rejected
+records a writer needs to reconstruct a different past. On 84,743 single
+deletions, a compact reserve reproduced the full-scan choices exactly.
+Learning from those replacements reduced retrieval coverage. The
+[research note](paper/reserve.md) derives a minimum payload rule and
+shows why 158 changed outcomes involved only 17 distinct questions.
+
 The [streaming archive study](docs/research/intervals/) follows 222 memory
 decisions to the end of their conversations. At 36 boundaries a locally
 optimal exchange improves immediate coverage but reduces final coverage.

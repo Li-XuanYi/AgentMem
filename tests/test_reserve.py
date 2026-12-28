@@ -2,9 +2,22 @@ import unittest
 
 from experiments.reserve.check import finite, separation, sharp_examples
 from experiments.reserve.slots import cut, depths, layout, reference, TIERS
+from experiments.reserve.union import check, possible, union, worst
 
 
 class CertificateTests(unittest.TestCase):
+    def test_arbitrary_summary(self):
+        self.assertEqual(check(), {"summaries": 7270, "bounds": 48})
+        self.assertEqual(worst((1, 1), (((2, 1), 0),), (1, 2)), 2)
+        self.assertEqual(worst((2, 1), (((2, 1), 2),), (1, 2)), 6)
+        self.assertFalse(possible([0, 0], 1, (2, 0), 3))
+        self.assertFalse(possible([3, 0], 0, (2, 0), 1))
+        self.assertTrue(possible([3, 0], 0, (2, 0), 2))
+
+    def test_positive_quota_assumption(self):
+        self.assertEqual(union([0], [1], (((1, 0), 1),)), [])
+        self.assertEqual(union([0], [1], (((1, 0), 1), ((0, 1), 0))), [0])
+
     def test_short_orders(self):
         self.assertEqual(finite(2, 4), {"interventions": 2816, "updates": 6144})
         self.assertGreater(sharp_examples(2), 100)
