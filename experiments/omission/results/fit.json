@@ -1,0 +1,2914 @@
+{
+  "curve": {
+    "direct": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1416,
+          "steps": 267
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1370,
+          "steps": 262
+        },
+        {
+          "hand_optimal": true,
+          "program": 34,
+          "solutions": 193,
+          "steps": 276
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1368,
+          "steps": 289
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1422,
+          "steps": 310
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1324,
+          "steps": 362
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1422,
+          "steps": 358
+        },
+        {
+          "hand_optimal": true,
+          "program": 222,
+          "solutions": 52,
+          "steps": 371
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1345,
+          "steps": 592
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1365,
+          "steps": 527
+        },
+        {
+          "hand_optimal": true,
+          "program": 1273,
+          "solutions": 8,
+          "steps": 554
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1360,
+          "steps": 559
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1304,
+          "steps": 638
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1309,
+          "steps": 636
+        },
+        {
+          "hand_optimal": true,
+          "program": 230,
+          "solutions": 7,
+          "steps": 604
+        },
+        {
+          "hand_optimal": true,
+          "program": 286,
+          "solutions": 22,
+          "steps": 739
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1334,
+          "solutions": 7,
+          "steps": 1123
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1289,
+          "steps": 1092
+        },
+        {
+          "hand_optimal": true,
+          "program": 1590,
+          "solutions": 6,
+          "steps": 1124
+        },
+        {
+          "hand_optimal": true,
+          "program": 1270,
+          "solutions": 4,
+          "steps": 1174
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 3,
+          "steps": 1265
+        },
+        {
+          "hand_optimal": true,
+          "program": 0,
+          "solutions": 1273,
+          "steps": 1161
+        },
+        {
+          "hand_optimal": false,
+          "program": 1314,
+          "solutions": 2,
+          "steps": 1198
+        },
+        {
+          "hand_optimal": true,
+          "program": 342,
+          "solutions": 9,
+          "steps": 1527
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1334,
+          "solutions": 3,
+          "steps": 2277
+        },
+        {
+          "hand_optimal": true,
+          "program": 662,
+          "solutions": 17,
+          "steps": 2349
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 2511
+        },
+        {
+          "hand_optimal": true,
+          "program": 1270,
+          "solutions": 2,
+          "steps": 2320
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 2498
+        },
+        {
+          "hand_optimal": true,
+          "program": 1590,
+          "solutions": 6,
+          "steps": 2398
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 2,
+          "steps": 2510
+        },
+        {
+          "hand_optimal": true,
+          "program": 1590,
+          "solutions": 5,
+          "steps": 2528
+        }
+      ]
+    },
+    "pair": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 94
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 45
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 71
+        },
+        {
+          "hand_optimal": true,
+          "program": 1630,
+          "solutions": 4,
+          "steps": 48
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 6,
+          "steps": 76
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 4,
+          "steps": 55
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 73
+        },
+        {
+          "hand_optimal": true,
+          "program": 814,
+          "solutions": 10,
+          "steps": 55
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 180
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 117
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 173
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 139
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 6,
+          "steps": 126
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 94
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 129
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 122
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 293
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 393
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 360
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 251
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 295
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 234
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 289
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 312
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 576
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 727
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 660
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 541
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 555
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 580
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 502
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 592
+        }
+      ]
+    },
+    "passive": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 647,
+          "steps": 149
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 636,
+          "steps": 142
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 619,
+          "steps": 143
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 657,
+          "steps": 157
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 650,
+          "steps": 178
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 630,
+          "steps": 197
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 627,
+          "steps": 198
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 631,
+          "steps": 216
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 619,
+          "steps": 330
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 629,
+          "steps": 289
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 602,
+          "steps": 286
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 624,
+          "steps": 309
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 618,
+          "steps": 369
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 618,
+          "steps": 348
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 613,
+          "steps": 331
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 606,
+          "steps": 407
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 610,
+          "steps": 646
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 606,
+          "steps": 606
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 596,
+          "steps": 622
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 612,
+          "steps": 655
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 608,
+          "steps": 750
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 610,
+          "steps": 632
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 600,
+          "steps": 676
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 586,
+          "steps": 827
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 588,
+          "steps": 1304
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 582,
+          "steps": 1327
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 566,
+          "steps": 1455
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 588,
+          "steps": 1319
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 582,
+          "steps": 1448
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 593,
+          "steps": 1322
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 578,
+          "steps": 1434
+        },
+        {
+          "hand_optimal": true,
+          "program": 10,
+          "solutions": 568,
+          "steps": 1417
+        }
+      ]
+    },
+    "prefix": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 298,
+          "solutions": 6,
+          "steps": 118
+        },
+        {
+          "hand_optimal": false,
+          "program": 1118,
+          "solutions": 9,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 341,
+          "solutions": 11,
+          "steps": 133
+        },
+        {
+          "hand_optimal": false,
+          "program": 37,
+          "solutions": 62,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1706,
+          "solutions": 2,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 5,
+          "steps": 165
+        },
+        {
+          "hand_optimal": false,
+          "program": 1622,
+          "solutions": 2,
+          "steps": 160
+        },
+        {
+          "hand_optimal": false,
+          "program": 1686,
+          "solutions": 1,
+          "steps": 155
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 262
+        },
+        {
+          "hand_optimal": true,
+          "program": 726,
+          "solutions": 35,
+          "steps": 238
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 268
+        },
+        {
+          "hand_optimal": false,
+          "program": 1641,
+          "solutions": 2,
+          "steps": 250
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 269
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 288
+        },
+        {
+          "hand_optimal": false,
+          "program": 1630,
+          "solutions": 1,
+          "steps": 273
+        },
+        {
+          "hand_optimal": false,
+          "program": 1646,
+          "solutions": 1,
+          "steps": 332
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 477
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 486
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 502
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 519
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 515
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 529
+        },
+        {
+          "hand_optimal": true,
+          "program": 1322,
+          "solutions": 2,
+          "steps": 522
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 700
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 973
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1022
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1056
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1001
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1050
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1111
+        }
+      ]
+    },
+    "single": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 54
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 8,
+          "steps": 29
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 8,
+          "steps": 55
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 8,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 59
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 56
+        },
+        {
+          "hand_optimal": true,
+          "program": 1682,
+          "solutions": 8,
+          "steps": 85
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 192
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 118
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 128
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 194
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 111
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 134
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 223
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 301
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 251
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 308
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 320
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 332
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 265
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 298
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 543
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 598
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 555
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 596
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 705
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 723
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 674
+        },
+        {
+          "hand_optimal": true,
+          "program": 1714,
+          "solutions": 4,
+          "steps": 612
+        }
+      ]
+    },
+    "single_OR": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 54
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 29
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 55
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 59
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 56
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 85
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 192
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 118
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 128
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 194
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 111
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 134
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 223
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 301
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 251
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 308
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 320
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 332
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 265
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 298
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 543
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 598
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 555
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 596
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 705
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 723
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 674
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 612
+        }
+      ]
+    },
+    "whole": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 1707,
+          "solutions": 5,
+          "steps": 118
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1310,
+          "solutions": 7,
+          "steps": 133
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1686,
+          "solutions": 2,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 4,
+          "steps": 165
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 160
+        },
+        {
+          "hand_optimal": true,
+          "program": 1566,
+          "solutions": 6,
+          "steps": 155
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 262
+        },
+        {
+          "hand_optimal": true,
+          "program": 1718,
+          "solutions": 2,
+          "steps": 238
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 268
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 250
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 269
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 288
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 273
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 332
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 477
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 486
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 502
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 519
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 515
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 529
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 522
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 700
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 973
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1022
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1056
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1001
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1050
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1111
+        }
+      ]
+    },
+    "whole_OR": {
+      "8": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 2,
+          "steps": 118
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 120
+        },
+        {
+          "hand_optimal": true,
+          "program": 1310,
+          "solutions": 3,
+          "steps": 133
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 132
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 4,
+          "steps": 165
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 160
+        },
+        {
+          "hand_optimal": true,
+          "program": 1566,
+          "solutions": 4,
+          "steps": 155
+        }
+      ],
+      "16": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 262
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 238
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 268
+        },
+        {
+          "hand_optimal": true,
+          "program": 1694,
+          "solutions": 2,
+          "steps": 250
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 269
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 288
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 273
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 332
+        }
+      ],
+      "32": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 477
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 486
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 502
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 519
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 515
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 529
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 522
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 700
+        }
+      ],
+      "64": [
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 973
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1022
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1056
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1001
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1050
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1076
+        },
+        {
+          "hand_optimal": true,
+          "program": 1726,
+          "solutions": 1,
+          "steps": 1111
+        }
+      ]
+    }
+  },
+  "models": {
+    "direct": {
+      "hand_loss": -327000,
+      "ids": [
+        1726
+      ],
+      "loss": -327000,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 19391,
+      "trials": 1024
+    },
+    "direct_cap": {
+      "hand_loss": -219000,
+      "ids": [
+        1726
+      ],
+      "loss": -219000,
+      "n": 225,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 8344,
+      "trials": 450
+    },
+    "direct_half": {
+      "hand_loss": -219000,
+      "ids": [
+        1726
+      ],
+      "loss": -219000,
+      "n": 256,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 9457,
+      "trials": 512
+    },
+    "direct_half_cap": {
+      "hand_loss": -219000,
+      "ids": [
+        1726
+      ],
+      "loss": -219000,
+      "n": 225,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 8344,
+      "trials": 450
+    },
+    "pair": {
+      "hand_loss": 0,
+      "ids": [
+        1726
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 4733,
+      "trials": 512
+    },
+    "passive": {
+      "hand_loss": 0,
+      "ids": [
+        10,
+        11,
+        14,
+        15,
+        21,
+        23,
+        29,
+        31,
+        47,
+        53,
+        55,
+        61,
+        63,
+        74,
+        75,
+        78,
+        79,
+        85,
+        87,
+        93,
+        95,
+        111,
+        117,
+        119,
+        125,
+        127,
+        138,
+        139,
+        142,
+        143,
+        157,
+        159,
+        175,
+        181,
+        183,
+        189,
+        191,
+        202,
+        203,
+        206,
+        207,
+        221,
+        223,
+        239,
+        245,
+        247,
+        253,
+        255,
+        266,
+        267,
+        270,
+        271,
+        285,
+        287,
+        303,
+        317,
+        319,
+        330,
+        331,
+        334,
+        335,
+        349,
+        351,
+        367,
+        381,
+        383,
+        394,
+        395,
+        398,
+        399,
+        413,
+        415,
+        431,
+        445,
+        447,
+        458,
+        459,
+        462,
+        463,
+        477,
+        479,
+        495,
+        509,
+        511,
+        522,
+        523,
+        526,
+        527,
+        533,
+        535,
+        541,
+        543,
+        559,
+        565,
+        567,
+        573,
+        575,
+        586,
+        587,
+        590,
+        591,
+        605,
+        607,
+        623,
+        637,
+        639,
+        650,
+        651,
+        654,
+        655,
+        669,
+        671,
+        687,
+        701,
+        703,
+        714,
+        715,
+        718,
+        719,
+        733,
+        735,
+        751,
+        765,
+        767,
+        778,
+        779,
+        782,
+        783,
+        797,
+        799,
+        815,
+        829,
+        831,
+        842,
+        843,
+        846,
+        847,
+        861,
+        863,
+        879,
+        893,
+        895,
+        906,
+        907,
+        910,
+        911,
+        917,
+        919,
+        925,
+        927,
+        943,
+        949,
+        951,
+        957,
+        959,
+        970,
+        971,
+        974,
+        975,
+        989,
+        991,
+        1007,
+        1013,
+        1015,
+        1021,
+        1023,
+        1034,
+        1035,
+        1038,
+        1039,
+        1053,
+        1055,
+        1071,
+        1077,
+        1079,
+        1085,
+        1087,
+        1098,
+        1099,
+        1102,
+        1103,
+        1117,
+        1119,
+        1135,
+        1149,
+        1151,
+        1162,
+        1163,
+        1166,
+        1167,
+        1181,
+        1183,
+        1199,
+        1213,
+        1215,
+        1226,
+        1227,
+        1230,
+        1231,
+        1245,
+        1247,
+        1263,
+        1277,
+        1279,
+        1290,
+        1291,
+        1294,
+        1295,
+        1309,
+        1311,
+        1327,
+        1341,
+        1343,
+        1354,
+        1355,
+        1358,
+        1359,
+        1365,
+        1367,
+        1373,
+        1375,
+        1391,
+        1397,
+        1399,
+        1405,
+        1407,
+        1418,
+        1419,
+        1422,
+        1423,
+        1429,
+        1431,
+        1437,
+        1439,
+        1455,
+        1461,
+        1463,
+        1469,
+        1471,
+        1482,
+        1483,
+        1486,
+        1487,
+        1501,
+        1503,
+        1519,
+        1533,
+        1535,
+        1546,
+        1547,
+        1550,
+        1551,
+        1557,
+        1559,
+        1565,
+        1567,
+        1583,
+        1589,
+        1591,
+        1597,
+        1599,
+        1610,
+        1611,
+        1614,
+        1615,
+        1621,
+        1623,
+        1629,
+        1631,
+        1647,
+        1653,
+        1655,
+        1661,
+        1663,
+        1674,
+        1675,
+        1678,
+        1679,
+        1694,
+        1695,
+        1710,
+        1711,
+        1726,
+        1727,
+        1738,
+        1739,
+        1742,
+        1743,
+        1749,
+        1751,
+        1757,
+        1759,
+        1775,
+        1781,
+        1783,
+        1789,
+        1791,
+        1802,
+        1803,
+        1806,
+        1807,
+        1813,
+        1815,
+        1821,
+        1823,
+        1839,
+        1845,
+        1847,
+        1853,
+        1855,
+        1866,
+        1867,
+        1870,
+        1871,
+        1877,
+        1879,
+        1885,
+        1887,
+        1903,
+        1909,
+        1911,
+        1917,
+        1919,
+        1930,
+        1931,
+        1934,
+        1935,
+        1949,
+        1951,
+        1967,
+        1981,
+        1983,
+        1994,
+        1995,
+        1998,
+        1999,
+        2013,
+        2015,
+        2031,
+        2045,
+        2047,
+        2058,
+        2059,
+        2062,
+        2063,
+        2077,
+        2079,
+        2095,
+        2109,
+        2111,
+        2122,
+        2123,
+        2126,
+        2127,
+        2141,
+        2143,
+        2159,
+        2173,
+        2175,
+        2186,
+        2187,
+        2190,
+        2191,
+        2205,
+        2207,
+        2223,
+        2237,
+        2239,
+        2250,
+        2251,
+        2254,
+        2255,
+        2261,
+        2263,
+        2269,
+        2271,
+        2287,
+        2293,
+        2295,
+        2301,
+        2303,
+        2314,
+        2315,
+        2318,
+        2319,
+        2325,
+        2327,
+        2333,
+        2335,
+        2351,
+        2357,
+        2359,
+        2365,
+        2367,
+        2378,
+        2379,
+        2382,
+        2383,
+        2397,
+        2399,
+        2415,
+        2429,
+        2431,
+        2442,
+        2443,
+        2446,
+        2447,
+        2461,
+        2463,
+        2479,
+        2485,
+        2487,
+        2493,
+        2495,
+        2506,
+        2507,
+        2510,
+        2511,
+        2525,
+        2527,
+        2543,
+        2557,
+        2559,
+        2570,
+        2571,
+        2574,
+        2575,
+        2589,
+        2591,
+        2607,
+        2621,
+        2623,
+        2634,
+        2635,
+        2638,
+        2639,
+        2653,
+        2655,
+        2671,
+        2685,
+        2687,
+        2698,
+        2699,
+        2702,
+        2703,
+        2709,
+        2711,
+        2717,
+        2719,
+        2735,
+        2741,
+        2743,
+        2749,
+        2751,
+        2762,
+        2763,
+        2766,
+        2767,
+        2781,
+        2783,
+        2799,
+        2805,
+        2807,
+        2813,
+        2815,
+        2826,
+        2827,
+        2830,
+        2831,
+        2845,
+        2847,
+        2863,
+        2869,
+        2871,
+        2877,
+        2879,
+        2890,
+        2891,
+        2894,
+        2895,
+        2909,
+        2911,
+        2927,
+        2941,
+        2943,
+        2954,
+        2955,
+        2958,
+        2959,
+        2973,
+        2975,
+        2991,
+        3005,
+        3007,
+        3018,
+        3019,
+        3022,
+        3023,
+        3037,
+        3039,
+        3055,
+        3069,
+        3071,
+        3082,
+        3083,
+        3086,
+        3087,
+        3101,
+        3103,
+        3119,
+        3133,
+        3135
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 10,
+      "rule": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "solutions": 512,
+      "steps": 11026,
+      "trials": 512
+    },
+    "passive_cap": {
+      "hand_loss": 0,
+      "ids": [
+        10,
+        11,
+        14,
+        15,
+        21,
+        23,
+        29,
+        31,
+        47,
+        53,
+        55,
+        61,
+        63,
+        74,
+        75,
+        78,
+        79,
+        85,
+        87,
+        93,
+        95,
+        111,
+        117,
+        119,
+        125,
+        127,
+        138,
+        139,
+        142,
+        143,
+        157,
+        159,
+        175,
+        181,
+        183,
+        189,
+        191,
+        202,
+        203,
+        206,
+        207,
+        221,
+        223,
+        239,
+        245,
+        247,
+        253,
+        255,
+        266,
+        267,
+        270,
+        271,
+        285,
+        287,
+        303,
+        317,
+        319,
+        330,
+        331,
+        334,
+        335,
+        349,
+        351,
+        367,
+        381,
+        383,
+        394,
+        395,
+        398,
+        399,
+        413,
+        415,
+        431,
+        445,
+        447,
+        458,
+        459,
+        462,
+        463,
+        477,
+        479,
+        495,
+        509,
+        511,
+        522,
+        523,
+        526,
+        527,
+        533,
+        535,
+        541,
+        543,
+        559,
+        565,
+        567,
+        573,
+        575,
+        586,
+        587,
+        590,
+        591,
+        605,
+        607,
+        623,
+        629,
+        631,
+        637,
+        639,
+        650,
+        651,
+        654,
+        655,
+        669,
+        671,
+        687,
+        701,
+        703,
+        714,
+        715,
+        718,
+        719,
+        733,
+        735,
+        751,
+        765,
+        767,
+        778,
+        779,
+        782,
+        783,
+        797,
+        799,
+        815,
+        829,
+        831,
+        842,
+        843,
+        846,
+        847,
+        861,
+        863,
+        879,
+        893,
+        895,
+        906,
+        907,
+        910,
+        911,
+        917,
+        919,
+        925,
+        927,
+        943,
+        949,
+        951,
+        957,
+        959,
+        970,
+        971,
+        974,
+        975,
+        981,
+        983,
+        989,
+        991,
+        1007,
+        1013,
+        1015,
+        1021,
+        1023,
+        1034,
+        1035,
+        1038,
+        1039,
+        1045,
+        1047,
+        1053,
+        1055,
+        1071,
+        1077,
+        1079,
+        1085,
+        1087,
+        1098,
+        1099,
+        1102,
+        1103,
+        1117,
+        1119,
+        1135,
+        1149,
+        1151,
+        1162,
+        1163,
+        1166,
+        1167,
+        1181,
+        1183,
+        1199,
+        1213,
+        1215,
+        1226,
+        1227,
+        1230,
+        1231,
+        1245,
+        1247,
+        1263,
+        1277,
+        1279,
+        1290,
+        1291,
+        1294,
+        1295,
+        1309,
+        1311,
+        1327,
+        1341,
+        1343,
+        1354,
+        1355,
+        1358,
+        1359,
+        1365,
+        1367,
+        1373,
+        1375,
+        1391,
+        1397,
+        1399,
+        1405,
+        1407,
+        1418,
+        1419,
+        1422,
+        1423,
+        1429,
+        1431,
+        1437,
+        1439,
+        1455,
+        1461,
+        1463,
+        1469,
+        1471,
+        1482,
+        1483,
+        1486,
+        1487,
+        1501,
+        1503,
+        1519,
+        1533,
+        1535,
+        1546,
+        1547,
+        1550,
+        1551,
+        1557,
+        1559,
+        1565,
+        1567,
+        1583,
+        1589,
+        1591,
+        1597,
+        1599,
+        1610,
+        1611,
+        1614,
+        1615,
+        1621,
+        1623,
+        1629,
+        1631,
+        1647,
+        1653,
+        1655,
+        1661,
+        1663,
+        1674,
+        1675,
+        1678,
+        1679,
+        1694,
+        1695,
+        1710,
+        1711,
+        1726,
+        1727,
+        1738,
+        1739,
+        1742,
+        1743,
+        1749,
+        1751,
+        1757,
+        1759,
+        1775,
+        1781,
+        1783,
+        1789,
+        1791,
+        1802,
+        1803,
+        1806,
+        1807,
+        1813,
+        1815,
+        1821,
+        1823,
+        1839,
+        1845,
+        1847,
+        1853,
+        1855,
+        1866,
+        1867,
+        1870,
+        1871,
+        1877,
+        1879,
+        1885,
+        1887,
+        1903,
+        1909,
+        1911,
+        1917,
+        1919,
+        1930,
+        1931,
+        1934,
+        1935,
+        1949,
+        1951,
+        1967,
+        1981,
+        1983,
+        1994,
+        1995,
+        1998,
+        1999,
+        2013,
+        2015,
+        2031,
+        2045,
+        2047,
+        2058,
+        2059,
+        2062,
+        2063,
+        2077,
+        2079,
+        2095,
+        2109,
+        2111,
+        2122,
+        2123,
+        2126,
+        2127,
+        2141,
+        2143,
+        2159,
+        2173,
+        2175,
+        2186,
+        2187,
+        2190,
+        2191,
+        2205,
+        2207,
+        2223,
+        2237,
+        2239,
+        2250,
+        2251,
+        2254,
+        2255,
+        2261,
+        2263,
+        2269,
+        2271,
+        2287,
+        2293,
+        2295,
+        2301,
+        2303,
+        2314,
+        2315,
+        2318,
+        2319,
+        2325,
+        2327,
+        2333,
+        2335,
+        2351,
+        2357,
+        2359,
+        2365,
+        2367,
+        2378,
+        2379,
+        2382,
+        2383,
+        2397,
+        2399,
+        2415,
+        2429,
+        2431,
+        2442,
+        2443,
+        2446,
+        2447,
+        2461,
+        2463,
+        2479,
+        2485,
+        2487,
+        2493,
+        2495,
+        2506,
+        2507,
+        2510,
+        2511,
+        2525,
+        2527,
+        2543,
+        2557,
+        2559,
+        2570,
+        2571,
+        2574,
+        2575,
+        2589,
+        2591,
+        2607,
+        2621,
+        2623,
+        2634,
+        2635,
+        2638,
+        2639,
+        2653,
+        2655,
+        2671,
+        2685,
+        2687,
+        2698,
+        2699,
+        2702,
+        2703,
+        2709,
+        2711,
+        2717,
+        2719,
+        2735,
+        2741,
+        2743,
+        2749,
+        2751,
+        2762,
+        2763,
+        2766,
+        2767,
+        2773,
+        2775,
+        2781,
+        2783,
+        2799,
+        2805,
+        2807,
+        2813,
+        2815,
+        2826,
+        2827,
+        2830,
+        2831,
+        2845,
+        2847,
+        2863,
+        2869,
+        2871,
+        2877,
+        2879,
+        2890,
+        2891,
+        2894,
+        2895,
+        2909,
+        2911,
+        2927,
+        2941,
+        2943,
+        2954,
+        2955,
+        2958,
+        2959,
+        2973,
+        2975,
+        2991,
+        3005,
+        3007,
+        3018,
+        3019,
+        3022,
+        3023,
+        3037,
+        3039,
+        3055,
+        3069,
+        3071,
+        3082,
+        3083,
+        3086,
+        3087,
+        3101,
+        3103,
+        3119,
+        3133,
+        3135
+      ],
+      "loss": 0,
+      "n": 391,
+      "program": 10,
+      "rule": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "solutions": 520,
+      "steps": 8353,
+      "trials": 391
+    },
+    "prefix": {
+      "hand_loss": 71,
+      "ids": [
+        1726
+      ],
+      "loss": 71,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 8365,
+      "trials": 512
+    },
+    "single": {
+      "hand_loss": 0,
+      "ids": [
+        1714,
+        1718,
+        1722,
+        1726
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 1714,
+      "rule": [
+        3,
+        5,
+        3,
+        2
+      ],
+      "solutions": 4,
+      "steps": 5006,
+      "trials": 512
+    },
+    "single_OR": {
+      "hand_loss": 0,
+      "ids": [
+        1726
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 5006,
+      "trials": 512
+    },
+    "whole": {
+      "hand_loss": 0,
+      "ids": [
+        1726
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 8365,
+      "trials": 512
+    },
+    "whole_OR": {
+      "hand_loss": 0,
+      "ids": [
+        1726
+      ],
+      "loss": 0,
+      "n": 512,
+      "program": 1726,
+      "rule": [
+        3,
+        5,
+        3,
+        14
+      ],
+      "solutions": 1,
+      "steps": 8365,
+      "trials": 512
+    }
+  },
+  "spent": {
+    "branches": 2803,
+    "screen": 6144,
+    "steps": 39626
+  },
+  "train": {
+    "later": {
+      "at": 96,
+      "called": 463,
+      "early_or_at": 209,
+      "empty": 232,
+      "failed_with_hit": 0,
+      "first_late_seeds": [
+        481060,
+        481099,
+        481123,
+        481159,
+        481164
+      ],
+      "last_seed": 486823,
+      "late": 71,
+      "late_success": 71,
+      "n": 512,
+      "success_without_hit": 0,
+      "successes": 280,
+      "timeout": 0
+    },
+    "pair": {
+      "at": 106,
+      "called": 298,
+      "early_or_at": 214,
+      "empty": 298,
+      "failed_with_hit": 0,
+      "first_late_seeds": [],
+      "last_seed": 482501,
+      "late": 0,
+      "late_success": 0,
+      "n": 512,
+      "success_without_hit": 0,
+      "successes": 214,
+      "timeout": 0
+    }
+  }
+}
