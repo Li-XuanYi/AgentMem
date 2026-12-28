@@ -1,0 +1,135 @@
+{
+  "standard": {
+    "seed": 466044,
+    "mission": "go to a door after you go to a ball and go to a box",
+    "with_b": "FFLRRRFRFFFLFFFTFFFRFTFFLFFFRFFFFFTFFLFTFFFFFLTFFLFFFRFFFFFRFFFRFFFFFFFRFFFFFLFFFFRFFFFFRRFFLL",
+    "without_b": "FFRLRRFRFFFLFFFTFFFRFTFFLFFFRFFFFFTFFLFTFFFFFLTFFLFFFRFFFFFRFFFRFFFFFFFRFFFFFLFFFFRFFFFFRRFFLL",
+    "observations": 90,
+    "equal_tail_actions": 90,
+    "position": [
+      10,
+      19
+    ],
+    "direction": 2,
+    "seen": 323,
+    "area": 484,
+    "steps": 94,
+    "limit": 1728,
+    "b_step": 3,
+    "extension": "RFFLL",
+    "certification": {
+      "covered": true,
+      "yes": {
+        "visited": [
+          7,
+          49,
+          112,
+          784,
+          455
+        ],
+        "depth": 2,
+        "first": [
+          "F"
+        ],
+        "solutions": [
+          "FF"
+        ]
+      },
+      "no": {
+        "visited": [
+          7,
+          49,
+          343,
+          2401,
+          5159
+        ],
+        "depth": 4,
+        "first": [
+          "F"
+        ],
+        "solutions": [
+          "FRLF"
+        ]
+      },
+      "disjoint": false,
+      "common_suffix": "FF",
+      "with_memory": {
+        "steps": 2,
+        "success": 1,
+        "reward": 0.95
+      },
+      "without_prior_visit": {
+        "steps": 2,
+        "success": 0,
+        "reward": 0.0
+      }
+    }
+  },
+  "small": {
+    "seed": 470410,
+    "mission": "go to a purple ball and go to the box, then go to the blue door",
+    "with_b": "RFLFFLRRRFFRFLTFFFLFTFFRFLFFRRFRFLFFFFRFFFRFLFLFLLFRR",
+    "without_b": "RFLFFRLRRFFRFLTFFFLFTFFRFLFFRRFRFLFFFFRFFFRFLFLFLLFRR",
+    "observations": 46,
+    "equal_tail_actions": 46,
+    "position": [
+      6,
+      3
+    ],
+    "direction": 3,
+    "seen": 65,
+    "area": 81,
+    "steps": 53,
+    "limit": 300,
+    "b_step": 6,
+    "extension": "LLFRR",
+    "certification": {
+      "covered": true,
+      "yes": {
+        "visited": [
+          7,
+          49,
+          343,
+          700,
+          4900
+        ],
+        "depth": 3,
+        "first": [
+          "F"
+        ],
+        "solutions": [
+          "FLF"
+        ]
+      },
+      "no": {
+        "visited": [
+          7,
+          49,
+          343,
+          2401,
+          16807
+        ],
+        "depth": 5,
+        "first": [
+          "F"
+        ],
+        "solutions": [
+          "FRLLF",
+          "FRRRF"
+        ]
+      },
+      "disjoint": false,
+      "common_suffix": "FLF",
+      "with_memory": {
+        "steps": 3,
+        "success": 1,
+        "reward": 0.832
+      },
+      "without_prior_visit": {
+        "steps": 3,
+        "success": 0,
+        "reward": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "filters": {
+    "4": {
+      "standard": {
+        "seeds": 8192,
+        "shape": 694,
+        "independent_b": 563
+      },
+      "small": {
+        "seeds": 4096,
+        "shape": 344,
+        "independent_b": 224,
+        "shortlist": 4,
+        "poses": 4
+      }
+    },
+    "5": {
+      "standard": {
+        "seeds": 8192,
+        "shape": 694,
+        "independent_b": 563,
+        "shortlist": 1,
+        "poses": 1
+      },
+      "small": {
+        "seeds": 4096,
+        "shape": 344,
+        "independent_b": 224,
+        "shortlist": 9,
+        "poses": 9
+      }
+    }
+  },
+  "pairs": {
+    "standard": [
+      {
+        "seed": 466044,
+        "mission": "go to a door after you go to a ball and go to a box",
+        "with_b": "FFLRRRFRFFFLFFFTFFFRFTFFLFFFRFFFFFTFFLFTFFFFFLTFFLFFFRFFFFFRFFFRFFFFFFFRFFFFFLFFFFRFFFFFR",
+        "without_b": "FFRLRRFRFFFLFFFTFFFRFTFFLFFFRFFFFFTFFLFTFFFFFLTFFLFFFRFFFFFRFFFRFFFFFFFRFFFFFLFFFFRFFFFFR",
+        "observations": 85,
+        "equal_tail_actions": 85,
+        "position": [
+          8,
+          19
+        ],
+        "direction": 3,
+        "seen": 323,
+        "area": 484,
+        "steps": 89,
+        "limit": 1728,
+        "b_step": 3,
+        "attempts": 1,
+        "short_depth": 5,
+        "certification": {
+          "covered": true,
+          "yes": {
+            "visited": [
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            "depth": 1,
+            "first": [
+              "L"
+            ],
+            "solutions": [
+              "L"
+            ]
+          },
+          "no": {
+            "visited": [
+              7,
+              49,
+              343,
+              2401,
+              16807
+            ],
+            "depth": 5,
+            "first": [
+              "R"
+            ],
+            "solutions": [
+              "RFLLF"
+            ]
+          },
+          "disjoint": true,
+          "common_suffix": "L",
+          "with_memory": {
+            "steps": 1,
+            "success": 1,
+            "reward": 0.953125
+          },
+          "without_prior_visit": {
+            "steps": 1,
+            "success": 0,
+            "reward": 0.0
+          }
+        }
+      }
+    ],
+    "small": [
+      {
+        "seed": 470047,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 470410,
+        "mission": "go to a purple ball and go to the box, then go to the blue door",
+        "with_b": "RFLFFLRRRFFRFLTFFFLFTFFRFLFFRRFRFLFFFFRFFFRFLFLF",
+        "without_b": "RFLFFRLRRFFRFLTFFFLFTFFRFLFFRRFRFLFFFFRFFFRFLFLF",
+        "observations": 41,
+        "equal_tail_actions": 41,
+        "position": [
+          6,
+          2
+        ],
+        "direction": 3,
+        "seen": 65,
+        "area": 81,
+        "steps": 48,
+        "limit": 300,
+        "b_step": 6,
+        "attempts": 1,
+        "short_depth": 4,
+        "certification": {
+          "covered": true,
+          "yes": {
+            "visited": [
+              7,
+              49,
+              14,
+              98
+            ],
+            "depth": 2,
+            "first": [
+              "L"
+            ],
+            "solutions": [
+              "LF"
+            ]
+          },
+          "no": {
+            "visited": [
+              7,
+              49,
+              343,
+              2401
+            ],
+            "depth": 4,
+            "first": [
+              "R"
+            ],
+            "solutions": [
+              "RLLF",
+              "RRRF"
+            ]
+          },
+          "disjoint": true,
+          "common_suffix": "LF",
+          "with_memory": {
+            "steps": 2,
+            "success": 1,
+            "reward": 0.85
+          },
+          "without_prior_visit": {
+            "steps": 2,
+            "success": 0,
+            "reward": 0.0
+          }
+        }
+      },
+      {
+        "seed": 470909,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 471517,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 471773,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 472240,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 472863,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 472880,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      },
+      {
+        "seed": 472899,
+        "attempts": 0,
+        "failure": "no matched route within search"
+      }
+    ]
+  }
+}

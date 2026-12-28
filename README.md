@@ -13,6 +13,12 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [BabyAI progress study](docs/research/errands/) exhibits two histories
+with the same map and the same last 85 actions and observations. The unique
+shortest next actions are opposite turns. On 2,048 separate GoToSeq missions,
+remembering early completions saved 459 actions over the official expert.
+Deleting one observation at a time accounted for only 140 of those actions.
+
 The [cross-domain reference study](docs/research/offers/) uses ConvLab-2
 to test when an assistant should reuse an earlier constraint. A learned
 condition repaired 14 of 1,024 simulated dialogues and broke none. A fixed
