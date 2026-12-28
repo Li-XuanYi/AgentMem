@@ -25,6 +25,7 @@ def calls(traj):
 
 def audit(rows):
     matched, raw, failed, all_attempts = [], [], [], []
+    first_by_user = {}
     task58, task0 = [], []
     for sample in rows:
         task = sample["info"]["task"]
@@ -42,6 +43,7 @@ def audit(rows):
                 raw.append(task["user_id"])
             if key(first["name"], first["kwargs"]) == key(name, args):
                 matched.append(task["user_id"])
+                first_by_user.setdefault(task["user_id"], task_id)
         # Pair tool calls with returns by ID. Do not infer commitment from an
         # assistant sentence, a missing result, or a different order's result.
         returns = {t["tool_call_id"]: (j, t) for j, t in enumerate(turns)
@@ -67,6 +69,7 @@ def audit(rows):
                     accepted[ref] = j
     return {"rows": len(rows), "tasks": len({s["task_id"] for s in rows}),
             "exact_first_args": [len(raw), len(set(raw))],
+            "aligned_first_task_ids": list(first_by_user.values()),
             "aligned_first_args": [len(matched), len(set(matched))],
             "task_58_trial_reward_calls_sizes": sorted(task58),
             "task_0_trial_2_call_response_operation_error": task0,

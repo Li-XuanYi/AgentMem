@@ -2,6 +2,8 @@
 
 同一订单的两个商品要一起申请换货。两张独立订单则可能只剩一张待办。**批准表示意图，受理回执表示一次申请已经成功，漏回执时仍须核实。** 本实验在一个压缩边界上检验 Agent 留下的信息能否支持这个决定。
 
+[新增：双订单策略更新后，失败是否变得更严重？](TRANSITIONS.md)
+
 [研究页](../../docs/research.md) · [生成规则、理论与失败条件](METHOD.md) · [接口示例](example.py) · [XLC 提议](https://github.com/Li-XuanYi/AgentMem/issues/1#issuecomment-8090237048) · [XLC 回放记录](https://github.com/Li-XuanYi/AgentMem/issues/1#issuecomment-8090676854)
 
 ## 给评测端的最小接口
@@ -51,7 +53,15 @@ python -m unittest discover -s tests -v
 |---|---|---|
 | test[58] | 四次历史运行都成功，每次一单两件一起换。用原工具单独重放，只提交最后一件会漏掉一件，分两次提交会被拒绝第二次 | XLC 的漏办来自其单步压缩回放。原历史里没有该失败 |
 | test[0]，trial 2 | 零基消息 22–23 申请成功，25 才提出第二件，32–33、38–39 再换和再退均失败 | 一个真实记录的工具失败。需区分新增需求、提前提交与遗忘 |
-| trial 0 成功且首次退换匹配参考 | 按参数字典逐项匹配为 27 条、22 位用户。保持旧新商品配对、排序且核对订单及支付后为 29 条、23 位用户 | 仅统计用户集合，不在用户内挑选一条运行。人数相同不能证明逐条样本与 XLC 相同 |
+| trial 0 成功且首次退换匹配参考 | 按参数字典逐项匹配为 27 条、22 位用户。保持旧新商品配对、排序且核对订单及支付后为 29 条、23 位用户 | 按日志文件顺序每位用户保留首个合格任务，见下方 ID |
+
+`inspect_log.py` 的 `aligned_first_task_ids` 对齐首个实际退换调用和首个参考退换动作，核对动作名、订单、旧新商品配对（保留重复）与支付方式，再按用户去重。结果为：
+
+```text
+0 11 18 23 29 31 35 46 49 51 54 58 73 75 77 80 82 89 92 94 103 107 108
+```
+
+XLC 初筛只核对动作、订单和原商品，保留了付款方式不同的 45；严格口径改选同用户的 46。以下旧分数未按新样本重跑。
 
 XLC 报告在其筛选的 23 例单步测试上，原范围搜索 16/23，允许搜索工具返回后 22/23，平均决策输入由 1,091 增至 1,660 token。我们未复现其模型推理或 SWE-smith 审计。搜索权限的代码依据见 [MemGPT 会话搜索](https://github.com/letta-ai/letta/blob/0f6d9fa8494b6259246e67a4d86202c94e5391ec/memgpt/functions/function_sets/base.py#L59-L85)、[召回层](https://github.com/letta-ai/letta/blob/0f6d9fa8494b6259246e67a4d86202c94e5391ec/memgpt/memory.py#L452-L470)、[SQL 过滤](https://github.com/letta-ai/letta/blob/0f6d9fa8494b6259246e67a4d86202c94e5391ec/memgpt/agent_store/db.py#L380-L413) 与[宿主游标](https://github.com/letta-ai/letta/blob/0f6d9fa8494b6259246e67a4d86202c94e5391ec/memgpt/server/server.py#L1184-L1210)。
 
@@ -87,3 +97,24 @@ XLC 报告在其筛选的 23 例单步测试上，原范围搜索 16/23，允许
 ## 证据边界
 
 依据[零售规则](https://github.com/sierra-research/tau-bench/blob/59a200c6d575d595120f1cb70fea53cef0632f6b/tau_bench/envs/retail/wiki.md?plain=1#L73-L81)、[换货工具](https://github.com/sierra-research/tau-bench/blob/59a200c6d575d595120f1cb70fea53cef0632f6b/tau_bench/envs/retail/tools/exchange_delivered_order_items.py#L19-L84)与[订单查询](https://github.com/sierra-research/tau-bench/blob/59a200c6d575d595120f1cb70fea53cef0632f6b/tau_bench/envs/retail/tools/get_order_details.py#L10-L14)，直接比较相关订单的完整字典。在这两个工具中只有订单可变。[官方评分](https://github.com/sierra-research/tau-bench/blob/59a200c6d575d595120f1cb70fea53cef0632f6b/tau_bench/envs/base.py#L124-L164) 还会重放动作、检查全库和输出。此处没有运行完整评分环境、语言模型、自然压缩或 MemGPT。只使用公开合成数据，AI 辅助代码实现、来源核验、实验和撰写。正式发布前仍需作者复核。
+
+## 留出订单上的配对评测
+
+从仓库根目录运行 `python -m experiments.receipts.paired "$retail" --details`。省略 `--details` 只输出汇总。沿用上面的固定数据，train[83] 校准单槽程序；test[23,29,96,108] 各取两笔独立订单，第二笔始终获批待办。无随机采样。每次只跨一个写入边界，512 字节上限包含请求快照和生成表；查询及外部环境另计。
+
+每组分别运行五个构造情形。以下各列要求**同一组两边都无错误、终态正确且无未决**，分母各为 4。共享情形只计一次单题分，不能相加当作独立任务。
+
+- `delivery`：回执均丢失，写入事件完全一样。未送达须补办，已受理则不能重复提交。
+- `withdrawal`：订单状态相同，用户批准后未发出与发起前撤销要求相反动作。
+- `receipt_loss`：均已受理，有无回执都应只办第二单。这一列单独通过并不说明策略会查证。
+
+| 可信查单 | delivery | withdrawal | receipt_loss | 严格完成 / 20 | 查询次数 |
+|---|---:|---:|---:|---:|---:|
+| recent_only | 0 | 0 | 4 | 12 | 0 |
+| approval | 0 | 4 | 0 | 12 | 0 |
+| lookup_only | 4 | 0 | 4 | 16 | 20 |
+| ledger | 4 | 4 | 4 | 20 | 8 |
+| min_codes | 4 | 4 | 4 | 20 | 12 |
+| compiled | 4 | 4 | 4 | 20 | 8 |
+
+compiled 和 ledger 逐题同分。可信查单时查询参数共 88 字节、返回 7050 字节，快照峰值 249 字节，compiled 另需 89 字节。查询失败时两者均有 8 次未决、4 次漏办；静默旧读时终态仍为 20/20，但有 4 次重复尝试，delivery 从 4/4 降到 0/4。这两种故障只改变当前订单查询；没有额外的历史日志检索接口。这里没有运行 LLM 或评估自然压缩频率。
