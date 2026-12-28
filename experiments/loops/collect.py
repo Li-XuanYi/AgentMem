@@ -85,8 +85,11 @@ def demos(single):
 
 
 def main(label):
+    global OUT
     assert __debug__ and os.environ["PYTHONHASHSEED"] == "0"
-    OUT.mkdir(exist_ok=True)
+    if label == "dev":
+        OUT = Path(".aris/loops47/dev")
+    OUT.mkdir(parents=True, exist_ok=True)
     level, first, size = SETS[label]
     stride = 8
     jobs = [(label, s, min(stride, first+size-s)) for s in range(first, first+size, stride)]

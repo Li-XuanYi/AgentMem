@@ -1,0 +1,484 @@
+{
+  "costs": {
+    "expert_steps": 362,
+    "replay_steps": 1480,
+    "search_steps": 58016
+  },
+  "disjoint": 4,
+  "level": "BabyAI-MiniBossLevel-v0",
+  "selection": "lift flips with <=20 remaining sham keep steps",
+  "train_flips": 13,
+  "trials": [
+    {
+      "active": {
+        "expanded_per_depth": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "expert_remaining": 10,
+        "expert_steps": 27,
+        "first": [
+          1
+        ],
+        "optimal_remaining": 10,
+        "optimal_suffixes": [
+          "1222122213"
+        ],
+        "prefix": "12021252202522341",
+        "replay_steps": 44,
+        "reward": 0.919,
+        "search_steps": 70
+      },
+      "cut": 17,
+      "disjoint": true,
+      "gap": 1,
+      "longest_shared_optimal_prefixes": [
+        ""
+      ],
+      "max_steps": 300,
+      "mission": "go to the green ball and pick up a key, then pick up the purple box in front of you",
+      "moment": 14,
+      "seed": 554900,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          2,
+          2,
+          3,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7,
+          7
+        ],
+        "expert_remaining": 14,
+        "expert_steps": 31,
+        "first": [
+          0
+        ],
+        "optimal_remaining": 14,
+        "optimal_suffixes": [
+          "03002221222413",
+          "03002224122213",
+          "03112221222413",
+          "03112224122213",
+          "03400222122213",
+          "03411222122213"
+        ],
+        "prefix": "12021252202522661",
+        "replay_steps": 203,
+        "reward": 0.907,
+        "search_steps": 469
+      },
+      "shared_steps": 0
+    },
+    {
+      "active": {
+        "expanded_per_depth": [
+          1,
+          4,
+          9,
+          17,
+          29,
+          60,
+          121,
+          212,
+          346,
+          539
+        ],
+        "expert_remaining": 10,
+        "expert_steps": 16,
+        "first": [
+          0,
+          1
+        ],
+        "optimal_remaining": 10,
+        "optimal_suffixes": [
+          "0020225222",
+          "1120225222"
+        ],
+        "prefix": "034034",
+        "replay_steps": 38,
+        "reward": 0.964,
+        "search_steps": 9366
+      },
+      "cut": 6,
+      "disjoint": false,
+      "gap": 3,
+      "longest_shared_optimal_prefixes": [
+        "1"
+      ],
+      "max_steps": 400,
+      "mission": "go to the grey ball and go to a door after you pick up the box and pick up a key",
+      "moment": 1,
+      "seed": 554304,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          4,
+          9,
+          18,
+          32,
+          66,
+          132,
+          225,
+          359,
+          518,
+          701
+        ],
+        "expert_remaining": 12,
+        "expert_steps": 18,
+        "first": [
+          1
+        ],
+        "optimal_remaining": 11,
+        "optimal_suffixes": [
+          "13120225222",
+          "13212025222",
+          "13221205222"
+        ],
+        "prefix": "066034",
+        "replay_steps": 57,
+        "reward": 0.96175,
+        "search_steps": 14455
+      },
+      "shared_steps": 1
+    },
+    {
+      "active": {
+        "expanded_per_depth": [
+          1
+        ],
+        "expert_remaining": 1,
+        "expert_steps": 7,
+        "first": [
+          5
+        ],
+        "optimal_remaining": 1,
+        "optimal_suffixes": [
+          "5"
+        ],
+        "prefix": "034020",
+        "replay_steps": 13,
+        "reward": 0.98425,
+        "search_steps": 7
+      },
+      "cut": 6,
+      "disjoint": true,
+      "gap": 3,
+      "longest_shared_optimal_prefixes": [
+        ""
+      ],
+      "max_steps": 400,
+      "mission": "open the grey door and open a door after you go to a door and pick up the grey box",
+      "moment": 1,
+      "seed": 555919,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          7
+        ],
+        "expert_remaining": 9,
+        "expert_steps": 15,
+        "first": [
+          0,
+          1
+        ],
+        "optimal_remaining": 8,
+        "optimal_suffixes": [
+          "00213125",
+          "02030205",
+          "11213125"
+        ],
+        "prefix": "066020",
+        "replay_steps": 48,
+        "reward": 0.9685,
+        "search_steps": 259
+      },
+      "shared_steps": 0
+    },
+    {
+      "active": {
+        "expanded_per_depth": [
+          1,
+          1
+        ],
+        "expert_remaining": 2,
+        "expert_steps": 21,
+        "first": [
+          2
+        ],
+        "optimal_remaining": 2,
+        "optimal_suffixes": [
+          "23"
+        ],
+        "prefix": "0022131240234021205",
+        "replay_steps": 40,
+        "reward": 0.9369999999999999,
+        "search_steps": 14
+      },
+      "cut": 19,
+      "disjoint": true,
+      "gap": 6,
+      "longest_shared_optimal_prefixes": [
+        ""
+      ],
+      "max_steps": 300,
+      "mission": "open a door and pick up the grey box, then pick up the grey key",
+      "moment": 11,
+      "seed": 551497,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          4,
+          6,
+          6,
+          9,
+          11,
+          10,
+          5
+        ],
+        "expert_remaining": 8,
+        "expert_steps": 27,
+        "first": [
+          0,
+          1
+        ],
+        "optimal_remaining": 8,
+        "optimal_suffixes": [
+          "00314123",
+          "00340023",
+          "00341123",
+          "11314123",
+          "11340023",
+          "11341123"
+        ],
+        "prefix": "0022131240266021205",
+        "replay_steps": 181,
+        "reward": 0.919,
+        "search_steps": 364
+      },
+      "shared_steps": 0
+    },
+    {
+      "active": {
+        "expanded_per_depth": [
+          1,
+          4,
+          5,
+          3,
+          3
+        ],
+        "expert_remaining": 5,
+        "expert_steps": 25,
+        "first": [
+          0,
+          1
+        ],
+        "optimal_remaining": 5,
+        "optimal_suffixes": [
+          "00255",
+          "11255"
+        ],
+        "prefix": "13412202215223112224",
+        "replay_steps": 70,
+        "reward": 0.94375,
+        "search_steps": 112
+      },
+      "cut": 20,
+      "disjoint": true,
+      "gap": 17,
+      "longest_shared_optimal_prefixes": [
+        ""
+      ],
+      "max_steps": 400,
+      "mission": "put the grey box next to the red key and pick up the red key, then open a blue door",
+      "moment": 1,
+      "seed": 550813,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          4,
+          9,
+          17,
+          24,
+          21,
+          19,
+          25,
+          27
+        ],
+        "expert_remaining": 11,
+        "expert_steps": 31,
+        "first": [
+          5
+        ],
+        "optimal_remaining": 9,
+        "optimal_suffixes": [
+          "520302255"
+        ],
+        "prefix": "16612202215223112224",
+        "replay_steps": 49,
+        "reward": 0.93475,
+        "search_steps": 1029
+      },
+      "shared_steps": 0
+    },
+    {
+      "active": {
+        "expanded_per_depth": [
+          1,
+          3,
+          5,
+          10,
+          18,
+          27,
+          36,
+          45,
+          54,
+          62,
+          81,
+          79
+        ],
+        "expert_remaining": 12,
+        "expert_steps": 68,
+        "first": [
+          0,
+          3
+        ],
+        "optimal_remaining": 12,
+        "optimal_suffixes": [
+          "022220302224",
+          "302222403214"
+        ],
+        "prefix": "11340221312402025222022522221312222221222212250412222034",
+        "replay_steps": 192,
+        "reward": 0.8775999999999999,
+        "search_steps": 2947
+      },
+      "cut": 56,
+      "disjoint": false,
+      "gap": 52,
+      "longest_shared_optimal_prefixes": [
+        "30"
+      ],
+      "max_steps": 500,
+      "mission": "pick up the red key and pick up a green key, then put the green box next to the red key and pick up the red key",
+      "moment": 2,
+      "seed": 550535,
+      "sham": {
+        "expanded_per_depth": [
+          1,
+          3,
+          5,
+          11,
+          25,
+          50,
+          84,
+          137,
+          189,
+          231,
+          269,
+          310,
+          359,
+          335,
+          287,
+          284,
+          295,
+          315
+        ],
+        "expert_remaining": 20,
+        "expert_steps": 76,
+        "first": [
+          0,
+          1,
+          3
+        ],
+        "optimal_remaining": 18,
+        "optimal_suffixes": [
+          "003400302222403214",
+          "003411302222403214",
+          "113400302222403214",
+          "113411302222403214",
+          "304034132222403214"
+        ],
+        "prefix": "11660221312402025222022522221312222221222212250412222034",
+        "replay_steps": 426,
+        "reward": 0.8668,
+        "search_steps": 22330
+      },
+      "shared_steps": 2
+    }
+  ],
+  "without_distance_pruning": {
+    "active": {
+      "expanded_per_depth": [
+        1,
+        4,
+        9,
+        18,
+        34
+      ],
+      "expert_remaining": 5,
+      "expert_steps": 0,
+      "first": [
+        0,
+        1
+      ],
+      "optimal_remaining": 5,
+      "optimal_suffixes": [
+        "00255",
+        "11255"
+      ],
+      "prefix": "13412202215223112224",
+      "replay_steps": 70,
+      "reward": 0.94375,
+      "search_steps": 462
+    },
+    "seed": 550813,
+    "sham": {
+      "expanded_per_depth": [
+        1,
+        4,
+        9,
+        18,
+        34,
+        67,
+        130,
+        231,
+        382
+      ],
+      "expert_remaining": 11,
+      "expert_steps": 0,
+      "first": [
+        5
+      ],
+      "optimal_remaining": 9,
+      "optimal_suffixes": [
+        "520302255"
+      ],
+      "prefix": "16612202215223112224",
+      "replay_steps": 49,
+      "reward": 0.93475,
+      "search_steps": 6132
+    }
+  }
+}

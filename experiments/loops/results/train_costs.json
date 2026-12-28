@@ -1,0 +1,161 @@
+{
+  "all_flips": {
+    "below_one_percent": 5,
+    "maximum": 0.03567496146223297,
+    "median": 0.013057671381936899,
+    "minimum": 0.004668049792531067,
+    "n": 13
+  },
+  "rows": [
+    {
+      "beats_best_constant": 0.006000000000000005,
+      "da": 0.01200000000000001,
+      "ds": -0.94,
+      "gap": 5,
+      "op": "look",
+      "seed": 550127,
+      "strict": true,
+      "threshold": 0.012605042016806735,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.016199999999999992,
+      "da": 0.032399999999999984,
+      "ds": -0.8758,
+      "gap": 18,
+      "op": "look",
+      "seed": 550217,
+      "strict": true,
+      "threshold": 0.03567496146223297,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.0035999999999999366,
+      "da": 0.007199999999999873,
+      "ds": -0.8632,
+      "gap": 52,
+      "op": "lift",
+      "seed": 550535,
+      "strict": false,
+      "threshold": 0.008272058823529268,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.006749999999999978,
+      "da": 0.013499999999999956,
+      "ds": -0.93025,
+      "gap": 17,
+      "op": "lift",
+      "seed": 550813,
+      "strict": true,
+      "threshold": 0.014304635761589359,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.009000000000000008,
+      "da": 0.018000000000000016,
+      "ds": -0.946,
+      "gap": 3,
+      "op": "look",
+      "seed": 551251,
+      "strict": true,
+      "threshold": 0.018672199170124498,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.008999999999999952,
+      "da": 0.017999999999999905,
+      "ds": -0.919,
+      "gap": 6,
+      "op": "lift",
+      "seed": 551497,
+      "strict": true,
+      "threshold": 0.0192102454642475,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.0022499999999999742,
+      "da": 0.0044999999999999485,
+      "ds": -0.93025,
+      "gap": 2,
+      "op": "look",
+      "seed": 553143,
+      "strict": true,
+      "threshold": 0.004814121422840277,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.0030000000000000027,
+      "da": 0.006000000000000005,
+      "ds": -0.949,
+      "gap": 5,
+      "op": "look",
+      "seed": 554233,
+      "strict": true,
+      "threshold": 0.006282722513089011,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.0022499999999999742,
+      "da": 0.0044999999999999485,
+      "ds": -0.9595,
+      "gap": 3,
+      "op": "lift",
+      "seed": 554304,
+      "strict": true,
+      "threshold": 0.004668049792531067,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.0022499999999999742,
+      "da": 0.0044999999999999485,
+      "ds": -0.88075,
+      "gap": 31,
+      "op": "look",
+      "seed": 554783,
+      "strict": true,
+      "threshold": 0.005083309799491611,
+      "verb": "goto"
+    },
+    {
+      "beats_best_constant": 0.006000000000000005,
+      "da": 0.01200000000000001,
+      "ds": -0.907,
+      "gap": 1,
+      "op": "lift",
+      "seed": 554900,
+      "strict": true,
+      "threshold": 0.013057671381936899,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.007199999999999984,
+      "da": 0.014399999999999968,
+      "ds": -0.8704000000000001,
+      "gap": 34,
+      "op": "lift",
+      "seed": 555787,
+      "strict": false,
+      "threshold": 0.016274864376130162,
+      "verb": "pickup"
+    },
+    {
+      "beats_best_constant": 0.008999999999999952,
+      "da": 0.017999999999999905,
+      "ds": -0.96625,
+      "gap": 3,
+      "op": "lift",
+      "seed": 555919,
+      "strict": true,
+      "threshold": 0.018288036576073058,
+      "verb": "pickup"
+    }
+  ],
+  "strict_flips": {
+    "below_one_percent": 4,
+    "maximum": 0.03567496146223297,
+    "median": 0.013057671381936899,
+    "minimum": 0.004668049792531067,
+    "n": 11
+  }
+}

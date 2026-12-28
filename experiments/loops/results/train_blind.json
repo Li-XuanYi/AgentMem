@@ -1,0 +1,72 @@
+{
+  "accepted": {
+    "independent": 1702,
+    "paired": 1702,
+    "single": 1702
+  },
+  "different_screen": {
+    "clean": 0,
+    "single": 0
+  },
+  "models": {
+    "independent": {
+      "goto": 1,
+      "open": 1,
+      "pickup": 2
+    },
+    "paired": {
+      "goto": 1,
+      "open": 0,
+      "pickup": 2
+    },
+    "single": {
+      "goto": 1,
+      "open": 1,
+      "pickup": 2
+    }
+  },
+  "old_models": {
+    "demos": {
+      "goto": 1,
+      "open": 4,
+      "pickup": 2
+    },
+    "direct": {
+      "goto": 1,
+      "open": 4,
+      "pickup": 2
+    },
+    "direct_budget": {
+      "goto": 1,
+      "open": 4,
+      "pickup": 2
+    },
+    "hand": {
+      "goto": 1,
+      "open": 4,
+      "pickup": 2
+    },
+    "independent": {
+      "goto": 1,
+      "open": 1,
+      "pickup": 2
+    },
+    "paired": {
+      "goto": 1,
+      "open": 0,
+      "pickup": 2
+    },
+    "single": {
+      "goto": 1,
+      "open": 1,
+      "pickup": 2
+    }
+  },
+  "queries": 1761,
+  "screen": 24666,
+  "steps": {
+    "independent": 641923,
+    "paired": 641923,
+    "single": 317814
+  }
+}

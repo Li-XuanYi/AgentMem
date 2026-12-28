@@ -13,6 +13,11 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [restored histories study](docs/research/loops/) finds two BabyAI histories
+with identical observations and actions for 174 steps. Their unique optimal
+next actions differ. A learned bit saved 271 steps over the official expert on
+3,072 BossLevel missions. Single-goal demonstrations saved 619 steps.
+
 The [daily handover study](docs/research/handover/) follows one payment case
 where changing a single byte on day 10 fixed actions on days 12 and 14. Across
 64 new streams, long-term credit learned the same priorities as one-step

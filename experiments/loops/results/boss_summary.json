@@ -1,0 +1,561 @@
+{
+  "errors": 0,
+  "isolated": {
+    "all": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 218,
+      "mean_value": 4.511553313403101e-05,
+      "n": 669,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "by_op": {
+      "door": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 184,
+        "mean_value": 0.0,
+        "n": 39,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "lift": {
+        "flip": 4,
+        "max_flip_gap": 57,
+        "max_gap": 142,
+        "mean_value": 0.0014105902777777808,
+        "n": 12,
+        "reverse": 0,
+        "success_flip": 4
+      },
+      "look": {
+        "flip": 6,
+        "max_flip_gap": 132,
+        "max_gap": 158,
+        "mean_value": 0.00018410011574074138,
+        "n": 72,
+        "reverse": 0,
+        "success_flip": 6
+      }
+    },
+    "by_verb": {
+      "goto": {
+        "flip": 6,
+        "max_flip_gap": 132,
+        "max_gap": 132,
+        "mean_value": 0.0006976425438596515,
+        "n": 19,
+        "reverse": 0,
+        "success_flip": 6
+      },
+      "open": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 184,
+        "mean_value": 0.0,
+        "n": 59,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "pickup": {
+        "flip": 4,
+        "max_flip_gap": 57,
+        "max_gap": 152,
+        "mean_value": 0.0003761574074074082,
+        "n": 45,
+        "reverse": 0,
+        "success_flip": 4
+      }
+    },
+    "by_verb_op": {
+      "goto": {
+        "look": {
+          "flip": 6,
+          "max_flip_gap": 132,
+          "max_gap": 132,
+          "mean_value": 0.0006976425438596515,
+          "n": 19,
+          "reverse": 0,
+          "success_flip": 6
+        }
+      },
+      "open": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 184,
+          "mean_value": 0.0,
+          "n": 39,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 158,
+          "mean_value": 0.0,
+          "n": 20,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      },
+      "pickup": {
+        "lift": {
+          "flip": 4,
+          "max_flip_gap": 57,
+          "max_gap": 142,
+          "mean_value": 0.0014105902777777808,
+          "n": 12,
+          "reverse": 0,
+          "success_flip": 4
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 152,
+          "mean_value": 0.0,
+          "n": 33,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      }
+    },
+    "clean": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 218,
+      "mean_value": 4.511553313403101e-05,
+      "n": 669,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "clean_other": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 218,
+      "mean_value": 0.0,
+      "n": 546,
+      "reverse": 0,
+      "success_flip": 0
+    },
+    "clean_same": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.0002453844850948516,
+      "n": 123,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "clean_same_gap16": {
+      "flip": 5,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.00031156994047619127,
+      "n": 84,
+      "reverse": 0,
+      "success_flip": 5
+    },
+    "clean_same_gap32": {
+      "flip": 4,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.000425935734463278,
+      "n": 59,
+      "reverse": 0,
+      "success_flip": 4
+    },
+    "clean_same_gap64": {
+      "flip": 1,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 1.6276041666667476e-05,
+      "n": 32,
+      "reverse": 0,
+      "success_flip": 1
+    }
+  },
+  "level": "BabyAI-BossLevel-v0",
+  "measured": 3072,
+  "native": {
+    "audits": 72,
+    "by_verb": {
+      "goto": {
+        "n": 84,
+        "saved": 239,
+        "skips": 29
+      },
+      "open": {
+        "n": 105,
+        "saved": 0,
+        "skips": 0
+      },
+      "pickup": {
+        "n": 123,
+        "saved": 32,
+        "skips": 12
+      }
+    },
+    "eligible": 312,
+    "methods": {
+      "current": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 0,
+        "miss": 67,
+        "repairs": 0,
+        "reward": 0.9419328029572017,
+        "skips": 16,
+        "steps": 260936,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 7
+      },
+      "demos": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 5,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9420026591467479,
+        "skips": 83,
+        "steps": 260331,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 67
+      },
+      "direct": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 5,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9420026591467479,
+        "skips": 83,
+        "steps": 260331,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 67
+      },
+      "direct_budget": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 5,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9420026591467479,
+        "skips": 83,
+        "steps": 260331,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 67
+      },
+      "expert": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 0,
+        "miss": 83,
+        "repairs": 0,
+        "reward": 0.9419308701772539,
+        "skips": 0,
+        "steps": 260950,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 0
+      },
+      "hand": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 5,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9420026591467479,
+        "skips": 83,
+        "steps": 260331,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 67
+      },
+      "independent": {
+        "errors": 0,
+        "false_skip": 3,
+        "harms": 0,
+        "losses": 7,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9419996073889353,
+        "skips": 86,
+        "steps": 260348,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 68
+      },
+      "paired": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 2,
+        "miss": 42,
+        "repairs": 0,
+        "reward": 0.9419600241524834,
+        "skips": 41,
+        "steps": 260679,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 28
+      },
+      "recent32": {
+        "errors": 0,
+        "false_skip": 0,
+        "harms": 0,
+        "losses": 3,
+        "miss": 23,
+        "repairs": 0,
+        "reward": 0.9419561791798424,
+        "skips": 60,
+        "steps": 260716,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 47
+      },
+      "single": {
+        "errors": 0,
+        "false_skip": 3,
+        "harms": 0,
+        "losses": 7,
+        "miss": 0,
+        "repairs": 0,
+        "reward": 0.9419996073889353,
+        "skips": 86,
+        "steps": 260348,
+        "success": 3072,
+        "timeout": 0,
+        "wins": 68
+      }
+    },
+    "n": 3072,
+    "online": 309,
+    "paired_vs_expert": {
+      "ci_high": 5.044143918960796e-05,
+      "ci_low": 1.2260255359467959e-05,
+      "draws": 100000,
+      "exact": 0,
+      "losses": 2,
+      "mean": 2.9153975229414517e-05,
+      "n": 3072,
+      "nonzero": 30,
+      "p": 9.99990000099999e-06,
+      "passed": 1,
+      "ties": 3042,
+      "wins": 28,
+      "won": 1
+    },
+    "reached": 309
+  },
+  "opportunities": 301,
+  "pairs": {
+    "all": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 218,
+      "mean_value": 3.410428436911497e-05,
+      "n": 885,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "by_op": {
+      "door": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 184,
+        "mean_value": 0.0,
+        "n": 52,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "lift": {
+        "flip": 4,
+        "max_flip_gap": 57,
+        "max_gap": 176,
+        "mean_value": 0.0004978553921568638,
+        "n": 34,
+        "reverse": 0,
+        "success_flip": 4
+      },
+      "look": {
+        "flip": 6,
+        "max_flip_gap": 132,
+        "max_gap": 170,
+        "mean_value": 0.0001250491352201262,
+        "n": 106,
+        "reverse": 0,
+        "success_flip": 6
+      }
+    },
+    "by_verb": {
+      "goto": {
+        "flip": 6,
+        "max_flip_gap": 132,
+        "max_gap": 176,
+        "mean_value": 0.00023670014880952463,
+        "n": 56,
+        "reverse": 0,
+        "success_flip": 6
+      },
+      "open": {
+        "flip": 0,
+        "max_flip_gap": null,
+        "max_gap": 184,
+        "mean_value": 0.0,
+        "n": 82,
+        "reverse": 0,
+        "success_flip": 0
+      },
+      "pickup": {
+        "flip": 4,
+        "max_flip_gap": 57,
+        "max_gap": 152,
+        "mean_value": 0.0003134645061728402,
+        "n": 54,
+        "reverse": 0,
+        "success_flip": 4
+      }
+    },
+    "by_verb_op": {
+      "goto": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 102,
+          "mean_value": 0.0,
+          "n": 9,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "lift": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 176,
+          "mean_value": 0.0,
+          "n": 15,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 6,
+          "max_flip_gap": 132,
+          "max_gap": 169,
+          "mean_value": 0.0004142252604166681,
+          "n": 32,
+          "reverse": 0,
+          "success_flip": 6
+        }
+      },
+      "open": {
+        "door": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 184,
+          "mean_value": 0.0,
+          "n": 43,
+          "reverse": 0,
+          "success_flip": 0
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 170,
+          "mean_value": 0.0,
+          "n": 39,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      },
+      "pickup": {
+        "lift": {
+          "flip": 4,
+          "max_flip_gap": 57,
+          "max_gap": 142,
+          "mean_value": 0.0008908991228070194,
+          "n": 19,
+          "reverse": 0,
+          "success_flip": 4
+        },
+        "look": {
+          "flip": 0,
+          "max_flip_gap": null,
+          "max_gap": 152,
+          "mean_value": 0.0,
+          "n": 35,
+          "reverse": 0,
+          "success_flip": 0
+        }
+      }
+    },
+    "clean": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 218,
+      "mean_value": 3.461271980122334e-05,
+      "n": 872,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "clean_other": {
+      "flip": 0,
+      "max_flip_gap": null,
+      "max_gap": 218,
+      "mean_value": 0.0,
+      "n": 680,
+      "reverse": 0,
+      "success_flip": 0
+    },
+    "clean_same": {
+      "flip": 10,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.0001571994357638893,
+      "n": 192,
+      "reverse": 0,
+      "success_flip": 10
+    },
+    "clean_same_gap16": {
+      "flip": 5,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.00021106350806451667,
+      "n": 124,
+      "reverse": 0,
+      "success_flip": 5
+    },
+    "clean_same_gap32": {
+      "flip": 4,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 0.0002761561355311363,
+      "n": 91,
+      "reverse": 0,
+      "success_flip": 4
+    },
+    "clean_same_gap64": {
+      "flip": 1,
+      "max_flip_gap": 132,
+      "max_gap": 184,
+      "mean_value": 1.1081560283688495e-05,
+      "n": 47,
+      "reverse": 0,
+      "success_flip": 1
+    }
+  },
+  "query_steps": 2394853,
+  "screened": 3072,
+  "unequal": 13,
+  "unmatched": 0
+}
