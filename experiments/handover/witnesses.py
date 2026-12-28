@@ -59,7 +59,7 @@ def _compare(a, b, start, tape, source):
                 return _Hit(n, "action", i, answers)
         if ta != tb:
             return _Hit(n, "timer", None, (ta, tb))
-        if ra != rb:
+        if ra != rb and not getattr(source, 'action_only', False):
             return _Hit(n, "report", None, (ra, rb))
         if a == b or a.config.location == source.Situation.RESOLVED:
             return None

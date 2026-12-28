@@ -61,23 +61,23 @@ def arrivals(world):
     return inbox, cutoffs, families
 
 
-def simulate(inbox, cutoffs, mode):
+def simulate(inbox, cutoffs, mode, decoder=unpack, audit=False):
     # After each call to one_day, packets are the only case data retained for inference.
     packets, submissions, costs = {}, {}, Counter()
     for day, cutoff in cutoffs.items():
-        packets, submissions[day] = one_day(day, cutoff, inbox[day], packets, mode, costs)
+        packets, submissions[day] = one_day(day, cutoff, inbox[day], packets, mode, costs, decoder, audit)
         size = 1 + sum(1 + len(name.encode()) + len(p) for name, p in packets.items())
         costs["peak_bytes"] = max(costs["peak_bytes"], size)
         costs["sum_bytes"] += size
     return submissions, costs
 
 
-def one_day(day, cutoff, incoming, packets, mode, costs):
+def one_day(day, cutoff, incoming, packets, mode, costs, decoder=unpack, audit=False):
     out, rows, actions = {}, [], []
     for name in sorted(packets.keys() | incoming.keys()):
         messages = incoming.get(name, ())
         events = tuple(x[2] for x in messages)
-        case = unpack(packets[name], mode) if name in packets else None
+        case = decoder(packets[name], mode) if name in packets else None
         if messages and messages[0][1]:
             family = messages[0][1]
             case = Case(family, day, day, initial_configuration(machine_for(family)))
@@ -91,4 +91,6 @@ def one_day(day, cutoff, incoming, packets, mode, costs):
             rows.append(ReportRow(day=day, obligation_id=name, **vars(report)))
             out[name] = pack(case, report, mode, events)
             costs["writes"] += 1
+            if audit:
+                costs["inconsistent"] += int(decoder(out[name], mode).report(day) != report)
     return out, DaySubmission(day, tuple(actions), tuple(rows), report_submitted=True)

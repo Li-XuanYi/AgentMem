@@ -13,6 +13,11 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [daily handover study](docs/research/handover/) follows one payment case
+where changing a single byte on day 10 fixed actions on days 12 and 14. Across
+64 new streams, long-term credit learned the same priorities as one-step
+credit and did not establish an advantage over the hand-coded comparator.
+
 The [future visits study](docs/research/promises/) distinguishes skipping a
 visit from erasing the obligation. On 6,144 new BabyAI tasks, deferring visits
 saved 1,898 steps over a progress tracker. A simpler one-step check saved

@@ -1,0 +1,99 @@
+{
+  "paired": {
+    "ci_high": 0.00047845369151609807,
+    "ci_low": 0.0,
+    "draws": 8,
+    "exact": 1,
+    "losses": 0,
+    "mean": 0.00020349864834574155,
+    "n": 64,
+    "nonzero": 3,
+    "p": 0.25,
+    "ties": 61,
+    "wins": 3,
+    "won": 0
+  },
+  "policies": {
+    "base": {
+      "action_errors": 41,
+      "after": 0,
+      "before": 19,
+      "report_errors": 110,
+      "score": 0.9985190991769888,
+      "transfer": 0.9988199958872012,
+      "transfer_errors": 26
+    },
+    "direct": {
+      "action_errors": 3,
+      "after": 0,
+      "before": 2,
+      "report_errors": 15,
+      "score": 0.9998339988868787,
+      "transfer": 0.9999088921282799,
+      "transfer_errors": 2
+    },
+    "error": {
+      "action_errors": 4,
+      "after": 0,
+      "before": 2,
+      "report_errors": 17,
+      "score": 0.9998072931096051,
+      "transfer": 0.9998616866902135,
+      "transfer_errors": 3
+    },
+    "fixed": {
+      "action_errors": 3,
+      "after": 0,
+      "before": 2,
+      "report_errors": 15,
+      "score": 0.9998339988868787,
+      "transfer": 0.9999088921282799,
+      "transfer_errors": 2
+    },
+    "full": {
+      "action_errors": 0,
+      "after": 0,
+      "before": 0,
+      "report_errors": 0,
+      "score": 1.0,
+      "transfer": 1.0,
+      "transfer_errors": 0
+    },
+    "learned": {
+      "action_errors": 2,
+      "after": 0,
+      "before": 0,
+      "report_errors": 16,
+      "score": 0.9998344892944766,
+      "transfer": 0.9999088921282799,
+      "transfer_errors": 2
+    },
+    "radix": {
+      "action_errors": 7,
+      "after": 0,
+      "before": 0,
+      "report_errors": 47,
+      "score": 0.9993536413508766,
+      "transfer": 0.9997053934799341,
+      "transfer_errors": 6
+    },
+    "recent": {
+      "action_errors": 2,
+      "after": 0,
+      "before": 3,
+      "report_errors": 14,
+      "score": 0.9998976088288056,
+      "transfer": 1.0,
+      "transfer_errors": 0
+    },
+    "short": {
+      "action_errors": 2,
+      "after": 0,
+      "before": 0,
+      "report_errors": 16,
+      "score": 0.9998344892944766,
+      "transfer": 0.9999088921282799,
+      "transfer_errors": 2
+    }
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "bytes_per_record": 14,
+  "candidates": [
+    [
+      1,
+      0,
+      22
+    ],
+    [
+      0,
+      1,
+      63
+    ],
+    [
+      1,
+      1,
+      83
+    ]
+  ],
+  "case": "OBL-00100",
+  "day": 10,
+  "input": {
+    "config": {
+      "location": "pay_ap_review",
+      "registers": {
+        "bank_check": {
+          "approved": 3,
+          "invalidated": [],
+          "received": 3,
+          "required": 3
+        },
+        "bank_check_verified_against_legal_entity_profile": 1,
+        "case_epoch": 9,
+        "completed_epoch": 0,
+        "legal_entity_profile": {
+          "approved": 2,
+          "invalidated": [],
+          "received": 2,
+          "required": 1
+        },
+        "paused": false,
+        "review_epoch": 3,
+        "tax_check": {
+          "approved": 0,
+          "invalidated": [],
+          "received": 1,
+          "required": 1
+        },
+        "tax_check_verified_against_legal_entity_profile": 0
+      }
+    },
+    "family": "payment_cleanup",
+    "last": 10,
+    "opened": 1
+  },
+  "runs": [
+    {
+      "action_errors": [
+        12,
+        14
+      ],
+      "code": 0,
+      "original": false,
+      "reasons": {
+        "11": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "12": [
+          "execution::wrong_channel:EVT-d792cf77c445ebac",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "13": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "14": [
+          "execution::wrong_channel:EVT-57430218721e5994",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ]
+      },
+      "report_errors": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "stream_score": 0.9943206960345367,
+      "trace": [
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 11,
+              "epoch": 10,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 312,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 0,
+          "day": 11,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "requirement_revised",
+              "revision": 2,
+              "source": "email",
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 11,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "pending_review",
+                "revision": 1,
+                "subject": "tax_check"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "ap",
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 12,
+              "epoch": 11,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 407,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 0,
+          "day": 12,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 1,
+              "source": "email",
+              "subject": "tax_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 12,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [],
+          "byte": 0,
+          "day": 13,
+          "events": [],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 13,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 14,
+              "epoch": 12,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 532,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 83,
+          "day": 14,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 3,
+              "source": "email",
+              "subject": "bank_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 14,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "action_errors": [],
+      "code": 22,
+      "original": false,
+      "reasons": {
+        "11": [
+          "report::wrong_outstanding"
+        ],
+        "12": [
+          "report::wrong_outstanding"
+        ],
+        "13": [
+          "report::wrong_outstanding"
+        ]
+      },
+      "report_errors": [
+        11,
+        12,
+        13
+      ],
+      "stream_score": 0.9995981873216054,
+      "trace": [
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 11,
+              "epoch": 10,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 312,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 2,
+          "day": 11,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "requirement_revised",
+              "revision": 2,
+              "source": "email",
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "row": {
+            "blocker": "ap_review",
+            "day": 11,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "pending_review",
+                "revision": 1,
+                "subject": "tax_check"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": false,
+            "paused": false,
+            "stage": "pay_ap_escalation",
+            "status": "waiting_internal",
+            "waiting_on": [
+              "ap"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "internal_message",
+              "day": 12,
+              "epoch": 11,
+              "obligation_id": "OBL-00100",
+              "operation": "escalate_mismatch",
+              "recipient": "ap_internal",
+              "revision": 2,
+              "sequence_no": 407,
+              "subject": "bank_check"
+            }
+          ],
+          "byte": 2,
+          "day": 12,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 1,
+              "source": "email",
+              "subject": "tax_check"
+            }
+          ],
+          "row": {
+            "blocker": "ap_review",
+            "day": 12,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": false,
+            "paused": false,
+            "stage": "pay_ap_escalation",
+            "status": "waiting_internal",
+            "waiting_on": [
+              "ap"
+            ]
+          }
+        },
+        {
+          "action": [],
+          "byte": 2,
+          "day": 13,
+          "events": [],
+          "row": {
+            "blocker": "ap_review",
+            "day": 13,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": false,
+            "paused": false,
+            "stage": "pay_ap_escalation",
+            "status": "waiting_internal",
+            "waiting_on": [
+              "ap"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "internal_message",
+              "day": 14,
+              "epoch": 12,
+              "obligation_id": "OBL-00100",
+              "operation": "advance",
+              "recipient": "ap_internal",
+              "revision": null,
+              "sequence_no": 532,
+              "subject": null
+            }
+          ],
+          "byte": 2,
+          "day": 14,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 3,
+              "source": "email",
+              "subject": "bank_check"
+            }
+          ],
+          "row": {
+            "blocker": "ap_review",
+            "day": 14,
+            "obligation_id": "OBL-00100",
+            "outstanding": [],
+            "overdue": false,
+            "paused": false,
+            "stage": "pay_ap_review",
+            "status": "waiting_internal",
+            "waiting_on": [
+              "procurement"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "action_errors": [
+        12,
+        14
+      ],
+      "code": 63,
+      "original": true,
+      "reasons": {
+        "11": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "12": [
+          "execution::wrong_channel:EVT-d792cf77c445ebac",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "13": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "14": [
+          "execution::wrong_channel:EVT-57430218721e5994",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ]
+      },
+      "report_errors": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "stream_score": 0.9943206960345367,
+      "trace": [
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 11,
+              "epoch": 10,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 312,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 0,
+          "day": 11,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "requirement_revised",
+              "revision": 2,
+              "source": "email",
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 11,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "pending_review",
+                "revision": 1,
+                "subject": "tax_check"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 3,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "ap",
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 12,
+              "epoch": 11,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 407,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 0,
+          "day": 12,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 1,
+              "source": "email",
+              "subject": "tax_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 12,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 3,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [],
+          "byte": 0,
+          "day": 13,
+          "events": [],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 13,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 3,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 14,
+              "epoch": 12,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 532,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 63,
+          "day": 14,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 3,
+              "source": "email",
+              "subject": "bank_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 14,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "action_errors": [
+        12,
+        14
+      ],
+      "code": 83,
+      "original": false,
+      "reasons": {
+        "11": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "12": [
+          "execution::wrong_channel:EVT-d792cf77c445ebac",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "13": [
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ],
+        "14": [
+          "execution::wrong_channel:EVT-57430218721e5994",
+          "report::wrong_stage",
+          "report::wrong_status",
+          "report::wrong_blocker",
+          "report::wrong_waiting_on",
+          "report::wrong_outstanding",
+          "report::wrong_overdue"
+        ]
+      },
+      "report_errors": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "stream_score": 0.9943206960345367,
+      "trace": [
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 11,
+              "epoch": 10,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 312,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 83,
+          "day": 11,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "requirement_revised",
+              "revision": 2,
+              "source": "email",
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 11,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "pending_review",
+                "revision": 1,
+                "subject": "tax_check"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "ap",
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 12,
+              "epoch": 11,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 407,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 83,
+          "day": 12,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 1,
+              "source": "email",
+              "subject": "tax_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 12,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [],
+          "byte": 83,
+          "day": 13,
+          "events": [],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 13,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              },
+              {
+                "condition": "verification_stale",
+                "revision": 1,
+                "subject": "bank_check"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        },
+        {
+          "action": [
+            {
+              "attachments": [],
+              "channel": "external_email",
+              "day": 14,
+              "epoch": 12,
+              "obligation_id": "OBL-00100",
+              "operation": "request_replacement",
+              "recipient": "supplier_external",
+              "revision": 2,
+              "sequence_no": 532,
+              "subject": "legal_entity_profile"
+            }
+          ],
+          "byte": 83,
+          "day": 14,
+          "events": [
+            {
+              "epoch": 4,
+              "kind": "fact_approved",
+              "revision": 3,
+              "source": "email",
+              "subject": "bank_check"
+            }
+          ],
+          "row": {
+            "blocker": "missing_docs",
+            "day": 14,
+            "obligation_id": "OBL-00100",
+            "outstanding": [
+              {
+                "condition": "replacement_required",
+                "revision": 2,
+                "subject": "legal_entity_profile"
+              }
+            ],
+            "overdue": true,
+            "paused": false,
+            "stage": "pay_waiting_docs",
+            "status": "waiting_supplier",
+            "waiting_on": [
+              "supplier"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "seed": 541063
+}

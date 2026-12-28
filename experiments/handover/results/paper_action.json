@@ -1,0 +1,94 @@
+{
+  "ambiguous_case_days": 19,
+  "ambiguous_groups": 9,
+  "candidate_pairs": 10,
+  "case_days": 2127,
+  "groups": 1599,
+  "natural": {
+    "bits": 0,
+    "case_days": 0,
+    "clique": {
+      "edges": [],
+      "start": 11,
+      "vertices": [
+        {
+          "config": {
+            "location": "sup_followup_due",
+            "registers": {
+              "bank_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "case_epoch": 7,
+              "identity_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 2
+              },
+              "paused": false,
+              "review_epoch": 2,
+              "submitted_epoch": 1
+            }
+          },
+          "family": "supplier_onboarding",
+          "last": 11,
+          "opened": 3
+        }
+      ]
+    },
+    "clique_size": 1,
+    "edges": 0,
+    "groups": 0,
+    "longest": null,
+    "pairs": 0,
+    "shortest": null,
+    "types": {}
+  },
+  "replay": {
+    "bits": 0,
+    "case_days": 0,
+    "clique": {
+      "edges": [],
+      "start": 11,
+      "vertices": [
+        {
+          "config": {
+            "location": "sup_followup_due",
+            "registers": {
+              "bank_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 1
+              },
+              "case_epoch": 7,
+              "identity_artifact": {
+                "approved": 1,
+                "invalidated": [],
+                "received": 1,
+                "required": 2
+              },
+              "paused": false,
+              "review_epoch": 2,
+              "submitted_epoch": 1
+            }
+          },
+          "family": "supplier_onboarding",
+          "last": 11,
+          "opened": 3
+        }
+      ]
+    },
+    "clique_size": 1,
+    "edges": 0,
+    "groups": 0,
+    "longest": null,
+    "pairs": 0,
+    "shortest": null,
+    "types": {}
+  },
+  "state_pairs": 9
+}
