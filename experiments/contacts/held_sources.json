@@ -1,0 +1,26 @@
+{
+  "flash5.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/google/gemini-2.0-flash/qa5_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "b90485f9eb49b11dbc096695a4a92a5ce7af8573ca8edc5e35863313029a6326"
+  },
+  "llama5.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/meta-llama/Meta-Llama-3.1-70B-Instruct/qa5_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "e219e1884acc69c64a988abb47d70508631b8606d8ef212285ab1c386ac54ec2"
+  },
+  "mini5.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4o-mini-2024-07-18/qa5_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "8bff907ff80965533d281dac6edc55136c8cebff77a97572ce852028132b3c73"
+  },
+  "qa5.parquet": {
+    "source": "babilong-1k-samples/resolve/fc4d1a584dfc498c37578753bee4cdd91b987ae2/16k/qa5-00000-of-00001.parquet",
+    "sha256": "e81fd9838fc2f0e2241d910d089761b14ab3d2d4aa22b80f5130b5569a21fe88"
+  },
+  "qa5.json": {
+    "source": "babilong/resolve/ee0d588794c7ac098062ee0d247c733d62e94fe2/data/qa5/16k.json",
+    "sha256": "ebe2b3b7500cb25e623caa664db42f1216f9d59633b2d876b91f2c92e374b96f"
+  },
+  "gpt5ref.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4-0125-preview/qa5_16k_instruction_yes_examples_yes_post_prompt_yes.csv",
+    "sha256": "667f09014cd85de53298c43ca8445086d84c4221b9ada662ccd1ba8a5f61b13f"
+  }
+}
