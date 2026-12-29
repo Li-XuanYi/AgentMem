@@ -36,7 +36,9 @@ def verify(fetch=False):
         for name, expected in checks.items():
             if digest(base/name) != expected:
                 raise ValueError(name)
-    for name, spec in read(HERE/"sources.json").items():
+    sources = read(HERE/"sources.json")
+    sources.update(read(HERE/"transfer_sources.json"))
+    for name, spec in sources.items():
         path = ROOT/name
         if fetch and not path.exists():
             with urlopen("https://huggingface.co/datasets/RMT-team/"+spec["source"],
