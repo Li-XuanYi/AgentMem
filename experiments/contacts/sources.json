@@ -1,0 +1,58 @@
+{
+  "qa7_0k.json": {
+    "source": "babilong/resolve/ee0d588794c7ac098062ee0d247c733d62e94fe2/data/qa7/0k.json",
+    "sha256": "8c717395b0873d7b43ed5d81d7be3c54fd4cd6cef2939b6431808b613e583e9b"
+  },
+  "qa7_0k.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4-0125-preview/qa7_0k_instruction_yes_examples_yes_post_prompt_yes.csv",
+    "sha256": "4a806902741daf1709c146ccd1b1bf7c63ae928684ccc9f2c58c099f38d49c35"
+  },
+  "qa8_0k.json": {
+    "source": "babilong/resolve/ee0d588794c7ac098062ee0d247c733d62e94fe2/data/qa8/0k.json",
+    "sha256": "86e34715bc8bee32ee35c71906c304a50c181ab184fabc654857f89cc77082a1"
+  },
+  "qa8_0k.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4-0125-preview/qa8_0k_instruction_yes_examples_yes_post_prompt_yes.csv",
+    "sha256": "cc8f9fde567e255a07b272606f5e6b1e2dbe253b492eaf2ed53c35b828b9fcdd"
+  },
+  "flash2.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/google/gemini-2.0-flash/qa2_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "882a07728ee9f6411bd41256db5b7ef48a17fc62a4131369e04c84429e70c534"
+  },
+  "llama2.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/meta-llama/Meta-Llama-3.1-70B-Instruct/qa2_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "e79f5dc6e7ae5d5299d400295c2c5443db1ed3223b280c12178d0685c907f78f"
+  },
+  "mini2.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4o-mini-2024-07-18/qa2_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "1042554c23cb208aa04cec6da6783a0ca05aa8e070ffaa44338e83cad8b20d54"
+  },
+  "flash3.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/google/gemini-2.0-flash/qa3_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "608c7745e1f12c6a2a0aaf9c62c4eab64e40f9994d0d84a11e6564f8edd8d89f"
+  },
+  "llama3.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/meta-llama/Meta-Llama-3.1-70B-Instruct/qa3_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "1ad0e4c84a237bc056454bd15f45cfa8a090e54ec8d5274e28c3dd1855b38d17"
+  },
+  "mini3.csv": {
+    "source": "babilong_evals/resolve/0121bf563ee62de9e75ecb4eb0fe4eaebab2b357/openai/gpt-4o-mini-2024-07-18/qa3_16k_instruction_yes_examples_yes_post_prompt_yes_chat_template_yes.csv",
+    "sha256": "1f127bd3ab3130c4d4ae28828e6f99decd098c036bcf84a2ccac29d956b266c7"
+  },
+  "qa7.json": {
+    "source": "babilong/resolve/ee0d588794c7ac098062ee0d247c733d62e94fe2/data/qa7/16k.json",
+    "sha256": "bb08c06bbd1dbbd7d946ae46dea36b6e2f0804d9d6031b8b5c40820e9a6859e9"
+  },
+  "qa8.json": {
+    "source": "babilong/resolve/ee0d588794c7ac098062ee0d247c733d62e94fe2/data/qa8/16k.json",
+    "sha256": "2e13cb21f82f90b686adb3b417dd4474ff784a9f5e1b22ca1d653d7822d0dae6"
+  },
+  "qa2.parquet": {
+    "source": "babilong-1k-samples/resolve/fc4d1a584dfc498c37578753bee4cdd91b987ae2/16k/qa2-00000-of-00001.parquet",
+    "sha256": "7337912491e85f723bc305be1e0315f7bdc5f63425e32ad158c3ea3bbd9d2c04"
+  },
+  "qa3.parquet": {
+    "source": "babilong-1k-samples/resolve/fc4d1a584dfc498c37578753bee4cdd91b987ae2/16k/qa3-00000-of-00001.parquet",
+    "sha256": "84db62a627c50cf33bed43f5e2f6c09f716bf4c15be54a62395f7accc18539f3"
+  }
+}
