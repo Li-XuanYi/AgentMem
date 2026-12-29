@@ -13,6 +13,13 @@ They run separately from the baseline and require the optional studies extra.
 
 ## Research programs
 
+The [handoff rule study](docs/research/contacts/) asks whether a long task
+needs a rule learned from earlier tasks. On BABILong QA7, assuming distinct
+giver and recipient, just five stories identify the complete rule. All 100
+determine the answer without earlier direction examples. The
+[note](paper/contacts.md) measures this gap and the cost of treating two
+contradictions as one bad event.
+
 The [retrospective credit study](docs/research/reserve/) asks which rejected
 records a writer needs to reconstruct a different past. On 84,743 single
 deletions, a compact reserve reproduced the full-scan choices exactly.

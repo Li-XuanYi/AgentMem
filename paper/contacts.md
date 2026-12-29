@@ -1,0 +1,100 @@
+# When remembering the rule cannot change the answer
+
+**Research note.** In 95 of 100 long stories, more than one rule explains which participant hands over an object. Yet every surviving rule yields the same requested count, provided the giver and recipient are distinct and each handoff respects the prior holder. We study what a writer learns from earlier contacts, how much state is needed to diagnose shared errors, and when that diagnosis can change a later answer.
+
+## 1. Learn from later actions
+
+Suppose actions use a central entity a, an object x, and a changing attribute F(a). In short unlabelled stories, collect sets of tokens interchangeable within identical sentence contexts. Use the first and last variable positions as arguments. We assume a star with a shared first type and two other types. Try each side as x. The other side supplies F. We choose the orientation saving the most log loss per contact relative to guessing a central entity uniformly. The architecture supplies equality, dereference and snapshot operations. It provides no verb list or named arguments during the fit.
+
+At a contact with x, a template may store a reference to a, store F(a), or impose no restriction. At the next contact with x, the first choice predicts a as the only possible endpoint. The second permits any b with a matching current F(b). Unknown attributes allow all compatible completions. We allocate probability uniformly within the permitted set, mixed with 5% uniform noise over all endpoints. An empty set reverts to uniform. Each old contact gets exactly one loss at the next contact. A selects the minimum-loss write mode per template from old streams. A separate variant C discards either binary mode upon its first explicit contradiction. For an ambiguous template, ask for one bit of feedback on a historical current-value question where its two answers differ. This suffices if one of them is right.
+
+**A condition on supervision.** Suppose that for each independent binary template, every available current-value question has two known potential answers and depends only on the template that last wrote the queried key. If u bits remain individually unconstrained and every bit has a separating question, the minimum worst-case cost of identifying the complete program is u binary answers. There are $2^u$ possible programs and each response splits at most two ways. One separating test per bit attains the bound. It does not bound the number of labels needed to achieve high average accuracy.
+
+The read interface is supplied. It supports current value, predecessor at the last change into a given value, inverse set, count and projections of a handoff. A live address follows its endpoint, a snapshot remains fixed. **The bridge from legal contacts to read semantics is an assumption.** The same stream can support a question about an original delivery address or a current address. No passive observation separates these intentions if no question or semantic information is ever revealed. A policy can repeatedly choose a single endpoint even if alternatives are legal. In that case empirical frequency and proof of necessity are different.
+
+## 2. Infer who hands off to whom
+
+D extends the language to events mentioning several distinct central entities. We posit that the event consumes one live address and emits another, with a fixed input port and output port per template. Either port may use any of the listed positions. We give single-endpoint contacts their known singleton domain. At consecutive contacts in the same live chain for an object, the output ID of one event should equal the input ID of the next. Arbitrarily many other observations may intervene.
+
+Each check gives a partial bijection between argument positions because names within an event must be distinct. Intersect these matchings over observations for each port pair. In each connected component choose a root. Each possible root value gives at most one assignment by propagation along a spanning tree. It is valid exactly when all the remaining edges also hold. This follows by induction along the tree and checking every non-tree constraint. Isolated ports keep their full domains. Disjoint components combine freely. This is standard constraint propagation. A cycle of total matchings on two choices can have zero or two solutions, never exactly one. With three choices it can have one, for example two identities and a transposition around a triangle. We have no evidence that a cycle of this kind is needed in the public tasks.
+
+## 3. A streaming test for event faults
+
+Fix a candidate program and condition on the sequence of pass/fail checks it induces. For each of m keys, consecutive contact comparisons form a path. We permit at most k *untrusted events*. A check touching an untrusted event can be ignored. Every action participates in at most one key's chain. We seek consistency under this erasure model. It need not be possible to repair all ignored checks by substituting a valid single action.
+
+**Proposition.** Over arbitrary interleavings of key-indexed comparison bits with $m\ge1$ and $k\ge0$, the exact minimum number of deterministic states to decide after any prefix whether the observations can be explained by at most k untrusted events is
+
+$$
+1+\sum_{i=0}^k\sum_{j=0}^{\min(i,m)} {m\choose j}.
+$$
+
+*Upper bound.* On each path the failed comparisons are edges. Each must be covered by at least one untrusted endpoint. Take the first uncovered failed edge and charge its later endpoint. This also covers the next edge on the same path. The selected failed edges form a matching, so every cover needs at least that many vertices. Charge one unit for each selected edge. Keep a count i and a set B of keys whose latest endpoint was just charged. On key a, remove it from B if it was blocked or if the check passed. Otherwise charge the new failed edge and insert a into B. Enter an absorbing reject state on the next charge past k. A chain boundary clears its key without affecting i. At most i keys are blocked.
+
+*Lower bound.* Every feasible pair $(i,B)$ is reachable. Spend $i-|B|$ charges on a single key by separating failures by passes, ending in a pass. Then fail once on each key in B. Different counts are distinguishable by clearing all keys with passing checks, then adding enough separated failures to overflow only the larger count. For distinct blocked sets at equal count, issue a failed check on a key in their symmetric difference. Only one count increases. Apply the preceding suffix if both still accept. The reject state already differs on empty continuation. This proves minimality for this comparison alphabet. Restricted action generators may allow fewer states. The cost does not include computing the checks, endpoint identities or representing the candidate program.
+
+For m = 3 and one bad event this gives six states, compared with a mere violation count that loses incidence. For example two failures followed by a pass and two failures separated by a pass have identical histograms and different answers. Finite automaton minimization independently verified the count on 81 small configurations. The experiment uses a simpler byte per candidate **offline on paths grouped by key**, counting up to three and noting whether two failures shared an event. For six binary ports that summary takes 64 bytes after grouping. The 64 programs and temporary paths are available in training. Online deployment uses a separate fixed state. We do not claim a one-byte bound for learning the whole writer.
+
+The streaming implementation assigns three bits to each six-state machine, since two bits cover only four states. For 64 candidates this takes 24 bytes. This is a per-candidate encoding. We have no joint lower bound for correlated machines. The implementation also needs one pending record per key, the candidate definitions and scratch space. The packed version processed all 124 clean and 124 altered streams in their original interleaving and returned the same feasible sets as offline enumeration on all 248. These checks use the same observations as the experiment below.
+
+## 4. What was measured
+
+We used [BABILong](https://arxiv.org/abs/2406.10149), its [short training text](https://huggingface.co/datasets/RMT-team/babilong-train-5k-samples), [original](https://huggingface.co/datasets/RMT-team/babilong) and [larger](https://huggingface.co/datasets/RMT-team/babilong-1k-samples) test editions, [published predictions](https://huggingface.co/datasets/RMT-team/babilong_evals) and [pinned author scorer](https://github.com/booydar/babilong/blob/7a6efee29f5cac03c3c410e6799c80fd2ffe3610/babilong/metrics.py). Scores are comparisons with archived outputs at their original settings. Rows were checked by index and question. Published predictions have no per-input digest. The specialized writer is given structural assumptions and typed readers. The language models answer from a text prompt. This is not a controlled head-to-head training comparison.
+
+**Initial transfer.** On 4,000 unlabelled QA2 texts the learner saw 62,462 actions and 12,974 completed intervals. On 1,615 contacts in a separate short pool its log loss was 0.330 nats versus 0.600 under a majority-repeat rule. An identity-change test, an odd/even rule and learning only from immediately consecutive contacts all achieved the same 0.330. Under C's assumptions all 12 templates became identifiable without terminal feedback. Endpoint changes alone left four bits. Without any legal constraints, 12 bits were required for complete identification. All 12 could actually be queried in the paid pool. Adjacent observations alone left four bits uncertified. Allowing a single intervening action reduced this to zero. This intervention budget is short, even when the downstream documents are long.
+
+On four original 16k tasks A scored 262/400 versus 247/400 for majority repeat. It repaired 55 and damaged 40, paired two-sided McNemar p = 0.151. It lost to majority repeat on the expanded QA2 and QA3 combined, 1,209 versus 1,396 of 1,998. QA3 omitted a word consistently seen in the source training variants. The exact learned parser missed 868 actions on the original 100 QA3 stories. We retained these outcomes and did not reinterpret the primary test as a win.
+
+**Independent source blocks.** Fit D on the first 4,000 QA5 short inputs without questions or answers. All 19,508 contact constraints identified the six directions for three handoff templates. Using only unary anchors or only neighboring sentences identified the same rule. Removing anchors also sufficed on the complete stream. Among 100 exploratory reshufflings using eight stories, corrupting the first observable internal handoff gave unique correct identification on 96 under F's one-event model versus 80 for minimum failed checks over all 64 programs. The reshuffles reuse data.
+
+We then locked a comparison using 124 disjoint blocks of eight additional QA5 stories, excluding one duplicate of the earlier training set. Each block starts over with all 64 directions possible, while the base lexicon and detectable template family remain fixed. One randomly selected transfer with two observed incident comparisons has its two argument IDs switched. The truth reference is the unique assignment on the large clean pool, checked for compatibility on each block. Complete recovery requires a singleton equal to that assignment.
+
+| Assumed error rule | Clean blocks | One altered handoff | Altered blocks excluding truth |
+|---|---:|---:|---:|
+| All checks mandatory | 122 | 0 | 124 |
+| Local majority on singleton links | 65 | 51 | 6 |
+| Fewest failed checks, retaining ties | 122 | 115 | 2 |
+| Up to two failed checks | 81 | 115 | 0 |
+| One untrusted event | 104 | 120 | 0 |
+
+The paired advantage on altered blocks was five recoveries and zero losses (+4.03 percentage points, p = .0625). This missed both predefined requirements of five points and p < .05. On clean blocks F lost 18 exact recoveries. On the same 100 original QA7 questions reused across blocks, expected correct counts under a uniform choice among surviving programs were 53.95 versus 53.84 on altered blocks. A static last-position rule solves the orientation on the ordinary English surface. Permuting each of the three templates' endpoint orders independently in training and deployment leaves the graph predictions invariant after decoding. It does not test transfer to a changed order without retraining.
+
+**Single deployed writer.** After the first failures we added 4,000 short QA3 training inputs to QA2 and used QA5 for transfers. The resulting writer has 24 learned patterns and a 990-byte serialized specification. Seven central attributes plus three eight-byte object cells take 31 bytes. Five handoff projections take another 97 bytes. All 128 bytes are maintained before the question is consulted. Code, the generated regex, question interpreter, temporary parsing space, training data and the raw input transport are separate. The 16k tests have natural-language distractors surrounding templated actions. Real-user extraction, interactive success and repeated natural-language summarization were not tested.
+
+| Larger 16k test | Unified | Gemini 2.0 Flash | Llama 3.1 70B Instruct |
+|---|---:|---:|---:|
+| Current value, QA2 | 999 / 999 | 556 | 533 |
+| Previous value, QA3 | 999 / 999 | 375 | 371 |
+| Handoff, QA5 | 997 / 999 | 849 | 832 |
+
+The new QA5 read interface was specified from training question forms and frozen before its first scoring. For QA2 and QA3 the revision was informed by failures. After excluding exact event matches to the training pool and original edition, QA5 retained 898 rows. The writer answered 897, Flash 765 and Llama 752. Retaining only the most recent handoff answered 882. A same-capacity FIFO of complete handoffs also answered 897. Ordering actors by the fixed English convention tied the learned orientation. Both expanded QA5 errors involved two different items transferred by the same pair. The writer returned the latest and the reference picked an earlier one. No post hoc repair was applied.
+
+**Metric audit.** On original QA7 the author code scored only 54/100 when given its own references. Every occurrence of the answer word “none” also contains “one”. The substring rule therefore finds two labels. All 46 such rows fail. The unified writer obtains 54 under that metric and 100 under exact string comparison. The initial writer obtains 49 and 80 respectively. We keep native scores for all primary tests. QA8 is set-valued, so exact string order is not the native criterion.
+
+## 5. Which ambiguities survive until the question?
+
+We audited the existing blocks after scoring. All comparisons in this section keep the learned parser, object rules and read function. The treatment concerns only the information required to set the six direction bits. No score or decision threshold above changes.
+
+**Erasing an event is weaker than repairing it.** For a fixed direction assignment and at most one reversed internal transfer, a valid history either has zero failed comparisons or has exactly two failures sharing the transfer. Swapping two distinct names changes the selected identity on both sides, so neither incident comparison can remain true if it was originally true. Conversely, two failures suffice only when reversing their common event restores both. No other reversal could repair this pair. The condition requires two visible incident comparisons and would be false at a boundary.
+
+The audit enumerated every possible reversal independently, including the clean alternative. In the 124 clean blocks the original erasure test left 20 ambiguous. Requiring an actual repair left six. In the 124 altered blocks those counts were four and three. One block (zero-based 79) permits a unique, wrong, zero-error program after corruption. Erasing its conflict alone cannot tell whether to trust the log or the learned rule.
+
+In clean block 0 the second template occurs once. Write its input and output bits as a and b, with f indicating reversal. Both effective indices are unchanged when all three bits are complemented together. The clean program 010101 and program 011001 with one reversal therefore agree on every observable comparison in the block. They give different answers on eight subsequent QA7 stories if frozen. Checking just the contacts within each of those new stories rules out the alternative on all eight. This ambiguity is real at training time and gone by decision time.
+
+**A test for needing old direction examples.** For story h ending in a question q, take the set of programs consistent with its own observed contacts. Project them through the fixed reader. If the set of answers is a singleton, no compatible information about the direction bits can change that answer. If two answers survive, each with a possible world consistent with all available information, a deterministic writer cannot guarantee a correct choice in both. This is an instance-level statement under the assumed language and legal contacts. It does not address out-of-model reader errors.
+
+| Starting directions, reset before every QA7 story | Unique rule | Unique answer |
+|---|---:|---:|
+| 64 programs, independent ports | 1/100 | 74/100 |
+| 8 programs, different input and output positions | 5/100 | 100/100 |
+
+The second assumption leaves each template free to use either order. No historical direction examples, test labels, cross-story pooling or fixed English order enter this calculation. Each story includes the reference assignment among its survivors. Thus the 100 singleton answers equal those of the full writer, whose exact and native scores differ as explained above. The large gap between rule and answer identification makes this a poor test of historical direction learning. The 26 disagreements in the first row depend on allowing the giver to keep the object.
+
+**Sensitivity to corruption frequency.** Let p be the fraction of altered blocks in a mixture of the two empirical conditions. The change in unique recoveries per block of the original event method against minimum violations is (5p − 18(1 − p))/124. It turns positive only above 18/23. This is an empirical crossover for these paired histories, with no estimate of real fault prevalence. See the [replay audit](../experiments/contacts/results/ambiguity.json).
+
+## 6. Position and limitations
+
+[LOCM](https://kti.mff.cuni.cz/~bartak/ICKEPS2009/download/ICKEPS2009_cresswell_p1-7.pdf) learns object-centered models from action traces. [Recurrent Entity Networks](https://arxiv.org/abs/1612.03969) maintain changing entity state for reasoning. The partial matchings here belong to the same constraint family as [unique-label problems](https://cs.uwaterloo.ca/~lapchi/papers/UG-decomposition-conf.pdf). The matching/cover equality on paths and state distinguishability are classical. The narrow candidate contribution is the exact state cost of attributing two neighboring contradictions to a single earlier event in interleaved chains. We have not established priority over the streaming automata literature. The benchmark successes establish feasibility of an unlabelled domain-specific writer. Simple rules tied its main scores, and the mechanism comparisons did not reach their gates.
+
+[Shuffle state complexity](https://arxiv.org/abs/1512.01187) studies automata for interleaving two regular languages. Here the key is observed and the paths share a single budget. [ONCE and ONCE+](https://arxiv.org/abs/1801.09639) count time-constrained serial episodes online. Our acceptance condition asks whether a set of failed comparisons can be covered by a bounded number of events. These related problems give useful context and leave priority unresolved.
+
+[Initial protocol](../experiments/contacts/PLAN.md) · [Transfer protocol](../experiments/contacts/ROLES.md) · [Block protocol](../experiments/contacts/CONFIRM.md) · [Held task](../experiments/contacts/HELD.md) · [Replication](../experiments/contacts/) · [Results](../experiments/contacts/results/)

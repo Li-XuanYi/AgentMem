@@ -2,11 +2,43 @@ import unittest
 from itertools import product
 
 from experiments.contacts.monitor import exact, minimal, required, step
+from experiments.contacts.online import advance, matched_worlds
 from experiments.contacts.language import Lexicon
 from experiments.contacts.unified import Writer
+from experiments.contacts.ambiguity import evidence, explanations, replay
+from experiments.contacts.ports import ANCHOR
+
+
+class ExplanationTests(unittest.TestCase):
+    def test_same_record_two_worlds(self):
+        records = [[(ANCHOR, 0, ((0, 0),)), (1, ANCHOR, ((1, 0),))]]
+        worlds, rejected = explanations(records, (2, 2))
+        self.assertEqual(worlds, {(0, 1): None, (1, 0): (0, 0)})
+        self.assertEqual(rejected, {"one_failed_check": 2})
+        self.assertEqual(worlds, replay(records, (2, 2)))
+
+    def test_adjacent_failures_do_not_imply_repairability(self):
+        records = [[(ANCHOR, 0, ()), (1, ANCHOR, ())]]
+        worlds, rejected = explanations(records, (2, 2))
+        self.assertEqual(worlds, {})
+        self.assertEqual(rejected, {"inconsistent_pair": 4})
+        self.assertEqual(worlds, replay(records, (2, 2)))
+
+    def test_new_task_can_reveal_the_input_without_the_output(self):
+        events = [(0, 3, "A", "x"), (1, 5, "B", "park"), (2, 0, ("A", "B"), "x")]
+        self.assertEqual(evidence(events, 0, {3: "live"}), [(ANCHOR, 0, ((0, 0),))])
 
 
 class StateCountTests(unittest.TestCase):
+    def test_packed_machine_and_matched_worlds(self):
+        self.assertEqual(matched_worlds(), [["live"], ["live", "snap"]])
+        mapping = [(0, 0), (1, 0), (1, 1), (1, 2), (1, 4), (2, 0)]
+        for key, bad, code in product(range(3), range(2), range(6)):
+            update = advance(code, key, [bad], 3)
+            self.assertEqual(mapping[update], step(mapping[code], key, bad, 1))
+        with self.assertRaises(ValueError):
+            advance(0, 0, [True], 6)
+
     def test_all_interleavings(self):
         for n in range(7):
             for stream in product(range(4), repeat=n):
