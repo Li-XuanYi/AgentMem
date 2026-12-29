@@ -38,6 +38,7 @@ def verify(fetch=False):
                 raise ValueError(name)
     sources = read(HERE/"sources.json")
     sources.update(read(HERE/"transfer_sources.json"))
+    sources.update(read(HERE/"held_sources.json"))
     for name, spec in sources.items():
         path = ROOT/name
         if fetch and not path.exists():
@@ -76,6 +77,8 @@ def references(key, rows):
     paths = {}
     if key.startswith("large"):
         paths = {m: ROOT/f"{m}{task}.csv" for m in ("flash", "llama")}
+    elif key == "main5":
+        paths = {"gpt4": ROOT/"gpt5ref.csv", "mini": ROOT/"mini5.csv"}
     elif key.startswith("short"):
         paths["gpt4"] = ROOT/f"qa{task}_0k.csv"
     elif task in (2, 3):
